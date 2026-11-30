@@ -10,6 +10,7 @@ sources:
   - "VisitKorea EN — E-World park page (hours class subject to change; address 200 Duryugongwon-ro, Dalseo-gu)"
   - "eworld.kr official service pages — day-of operating calendar and ticket products win over third-party summaries"
 lastVerified: "2026-11-30"
+koUrl: "https://blog.sigorhaus.com/eworld-illumination-transit/"
 ---
 
 ![AI illustration of a Korean theme-park winter night light tunnel with a tall tower silhouette](/illustrations/eworld-illumination.jpg)
@@ -104,4 +105,5 @@ Season window, charged entry, address, host, and inquiry paraphrased from **Visi
 - VisitKorea EN — E-World Illumination (2026-11-21 ~ 2027-02-28; charged; eworld.kr; +82-70-7549-8112)
 - VisitKorea EN — E-World park basic info (address Duryugongwon-ro 200; hours subject to change)
 - eworld.kr — day-of operating calendar and ticket products (boards win)
+
 

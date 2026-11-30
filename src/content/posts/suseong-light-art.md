@@ -11,6 +11,7 @@ sources:
   - "VisitKorea festival detail — free entry; Suseongmot; organiser Suseong Culture Foundation; inquiry 053-668-1504; updated 2026-11-26"
   - "sslaf.kr directions — Daegu Metro Line 3 Suseongmot Station ~5 min walk; bus list; address class Dusan-dong"
 lastVerified: "2026-11-30"
+koUrl: "https://blog.sigorhaus.com/suseong-light-art-transit/"
 ---
 
 ![AI illustration of a winter lake path lined with glowing paper lanterns and soft media-art cubes](/illustrations/suseong-light-art.jpg)
@@ -98,3 +99,5 @@ If the foundation publishes a tighter **17:00–22:00** (or other) band, **follo
 
 ## Sources note
 Dates, free entry, theme, programme classes, and organiser paraphrased from **sslaf.kr** festival overview and **VisitKorea** festival detail (last update noted **2026-11-26** on VisitKorea). Directions paraphrased from sslaf.kr 오시는 길 (Line 3 Suseongmot Station walk, bus list, Dusan-dong address class). **Lighting end minutes and drone weather calls change** — reconfirm the evening you walk. **lastVerified: 2026-11-30**.
+
+
