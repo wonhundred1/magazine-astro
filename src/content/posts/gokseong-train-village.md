@@ -14,7 +14,7 @@ lastVerified: "2026-11-25"
 koUrl: "https://blog.sigorhaus.com/gokseong-train-village-transit/"
 ---
 
-![AI illustration of a vintage steam train along a green river valley](/illustrations/gokseong-train.png)
+![AI illustration of a vintage steam train along a green river valley](/illustrations/gokseong-train-compact.jpg)
 
 *Illustration (AI): steam train along a soft river valley — not a photograph.*
 

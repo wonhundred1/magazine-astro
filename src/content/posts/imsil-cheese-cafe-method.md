@@ -14,7 +14,7 @@ lastVerified: "2026-11-25"
 koUrl: "https://blog.sigorhaus.com/imsil-cheese-jeonju-daytrip-transit/"
 ---
 
-![AI illustration of a pastoral hillside dairy village in soft light](/illustrations/imsil-cheese.png)
+![AI illustration of a pastoral hillside dairy village in soft light](/illustrations/imsil-cheese-compact.jpg)
 
 *Illustration (AI): soft pastoral dairy hillside — not a photograph.*
 

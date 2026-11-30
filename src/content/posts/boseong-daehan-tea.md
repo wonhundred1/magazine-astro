@@ -14,7 +14,7 @@ lastVerified: "2026-11-26"
 koUrl: "https://blog.sigorhaus.com/boseong-daehan-tea-daytrip-transit/"
 ---
 
-![AI illustration of rolling green tea terraces with a cedar path](/illustrations/boseong-tea.png)
+![AI illustration of rolling green tea terraces with a cedar path](/illustrations/boseong-tea-compact.jpg)
 
 *Illustration (AI): misty tea terraces and cedar windbreak — not a photograph.*
 

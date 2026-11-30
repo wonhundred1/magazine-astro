@@ -14,7 +14,7 @@ lastVerified: "2026-11-27"
 koUrl: "https://blog.sigorhaus.com/busan-daytrip-geoje-maemiseong-transit/"
 ---
 
-![AI illustration of Maemiseong arch and bridge view](/illustrations/maemiseong.png)
+![AI illustration of Maemiseong arch and bridge view](/illustrations/maemiseong-compact.jpg)
 
 *Illustration (AI): arch-window view toward the bridge — not a photograph.*
 

@@ -14,7 +14,7 @@ lastVerified: "2026-11-26"
 koUrl: "https://blog.sigorhaus.com/daegu-buncheon-santa-train-transit/"
 ---
 
-![AI illustration of a snowy mountain station with Christmas lights and a red train](/illustrations/buncheon-santa.png)
+![AI illustration of a snowy mountain station with Christmas lights and a red train](/illustrations/buncheon-santa-compact.jpg)
 
 *Illustration (AI): snowy station lights and a red train silhouette — not a photograph.*
 

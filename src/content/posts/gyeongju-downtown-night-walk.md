@@ -14,7 +14,7 @@ lastVerified: "2026-11-25"
 koUrl: "https://blog.sigorhaus.com/gyeongju-downtown-night-walk-transit/"
 ---
 
-![AI illustration of a Silla palace pond with pavilion lights at night](/illustrations/gyeongju-night-walk.png)
+![AI illustration of a Silla palace pond with pavilion lights at night](/illustrations/gyeongju-night-walk-compact.jpg)
 
 *Illustration (AI): cool night lights on a palace pond pavilion — not a photograph.*
 

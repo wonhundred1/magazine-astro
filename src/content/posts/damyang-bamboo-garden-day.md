@@ -14,7 +14,7 @@ lastVerified: "2026-11-25"
 koUrl: "https://blog.sigorhaus.com/damyang-bamboo-gwangju-daytrip-transit/"
 ---
 
-![AI illustration of a dense bamboo forest path with soft light](/illustrations/damyang-bamboo.png)
+![AI illustration of a dense bamboo forest path with soft light](/illustrations/damyang-bamboo-compact.jpg)
 
 *Illustration (AI): soft light through a dense bamboo path — not a photograph.*
 

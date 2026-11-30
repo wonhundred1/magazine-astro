@@ -14,7 +14,7 @@ lastVerified: "2026-11-26"
 koUrl: "https://blog.sigorhaus.com/andong-hahoe-day-transit/"
 ---
 
-![AI illustration of a traditional riverside village with curved river](/illustrations/andong-hahoe.png)
+![AI illustration of a traditional riverside village with curved river](/illustrations/andong-hahoe-compact.jpg)
 
 *Illustration (AI): hanok roofs inside a river bend — not a photograph.*
 

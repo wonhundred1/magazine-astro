@@ -14,7 +14,7 @@ lastVerified: "2026-11-27"
 koUrl: "https://blog.sigorhaus.com/andong-hub-stay-transit/"
 ---
 
-![AI illustration of a curved wooden moon bridge lit at night over a river](/illustrations/andong-hub.png)
+![AI illustration of a curved wooden moon bridge lit at night over a river](/illustrations/andong-hub-compact.jpg)
 
 *Illustration (AI): moon bridge lights on a winter river — not a photograph.*
 

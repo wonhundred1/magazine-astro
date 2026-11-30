@@ -14,7 +14,7 @@ lastVerified: "2026-11-25"
 koUrl: "https://blog.sigorhaus.com/jindo-mokpo-daytrip-transit/"
 ---
 
-![AI illustration of a narrow swirling sea strait under a long bridge](/illustrations/jindo-uldolmok.png)
+![AI illustration of a narrow swirling sea strait under a long bridge](/illustrations/jindo-uldolmok-compact.jpg)
 
 *Illustration (AI): swirling strait under a long coastal bridge — not a photograph.*
 

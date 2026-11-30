@@ -14,7 +14,7 @@ lastVerified: "2026-11-27"
 koUrl: "https://blog.sigorhaus.com/busan-daytrip-tongdosa-transit/"
 ---
 
-![AI illustration of Tongdosa pine approach](/illustrations/tongdosa.png)
+![AI illustration of Tongdosa pine approach](/illustrations/tongdosa-compact.jpg)
 
 *Illustration (AI): pine approach to temple halls — not a photograph.*
 

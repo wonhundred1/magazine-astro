@@ -14,7 +14,7 @@ lastVerified: "2026-11-25"
 koUrl: "https://blog.sigorhaus.com/gwangbok-ro-winter-lights-busan-night-transit/"
 ---
 
-![AI illustration of a winter old-downtown street under warm tree lights](/illustrations/gwangbok-ro-lights.png)
+![AI illustration of a winter old-downtown street under warm tree lights](/illustrations/gwangbok-ro-lights-compact.jpg)
 
 *Illustration (AI): warm tree lights on an old-downtown winter street — not a photograph.*
 

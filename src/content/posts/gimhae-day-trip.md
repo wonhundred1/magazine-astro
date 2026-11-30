@@ -15,7 +15,7 @@ lastVerified: "2026-11-27"
 koUrl: "https://blog.sigorhaus.com/busan-daytrip-gimhae-royal-tombs/"
 ---
 
-![AI illustration of Gimhae tumuli park](/illustrations/gimhae.png)
+![AI illustration of Gimhae tumuli park](/illustrations/gimhae-compact.jpg)
 
 *Illustration (AI): burial-mound park under soft winter light — not a photograph.*
 

@@ -14,7 +14,7 @@ lastVerified: "2026-11-27"
 koUrl: "https://blog.sigorhaus.com/busan-daytrip-tongyeong-dongpirang/"
 ---
 
-![AI illustration of Dongpirang stairs and harbour](/illustrations/dongpirang.png)
+![AI illustration of Dongpirang stairs and harbour](/illustrations/dongpirang-compact.jpg)
 
 *Illustration (AI): mural stairs over the harbour — not a photograph.*
 

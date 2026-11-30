@@ -14,7 +14,7 @@ lastVerified: "2026-11-27"
 koUrl: "https://blog.sigorhaus.com/busan-daytrip-jinhae-yeojwacheon/"
 ---
 
-![AI illustration of Yeojwacheon canal](/illustrations/jinhae.png)
+![AI illustration of Yeojwacheon canal](/illustrations/jinhae-compact.jpg)
 
 *Illustration (AI): canal walk under soft spring light — not a photograph.*
 

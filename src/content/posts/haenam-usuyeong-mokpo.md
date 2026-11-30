@@ -16,7 +16,7 @@ lastVerified: "2026-11-26"
 koUrl: "https://blog.sigorhaus.com/haenam-usuyeong-mokpo-daytrip-transit/"
 ---
 
-![AI illustration of a coastal history park overlooking a swirling strait and bridge](/illustrations/haenam-usuyeong.png)
+![AI illustration of a coastal history park overlooking a swirling strait and bridge](/illustrations/haenam-usuyeong-compact.jpg)
 
 *Illustration (AI): coastal memorial park over a swirling strait — not a photograph.*
 

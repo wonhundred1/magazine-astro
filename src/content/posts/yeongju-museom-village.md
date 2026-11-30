@@ -14,7 +14,7 @@ lastVerified: "2026-11-26"
 koUrl: "https://blog.sigorhaus.com/yeongju-museom-village-transit/"
 ---
 
-![AI illustration of a narrow wooden single-log bridge over a quiet river bend](/illustrations/yeongju-museom.png)
+![AI illustration of a narrow wooden single-log bridge over a quiet river bend](/illustrations/yeongju-museom-compact.jpg)
 
 *Illustration (AI): single-log bridge over a misted river bend — not a photograph.*
 
