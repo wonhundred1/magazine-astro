@@ -104,6 +104,35 @@ drift by model. Keep using:
 - `koUrl` front-matter field set whenever a KO sibling exists.
 - `lastVerified` front-matter field set to the actual verification date, not the publish date.
 
+## 6a. Critical: Gutenberg block comments are mandatory (found 2026-11-30)
+
+Having the right CSS class (`wp-block-table`, `wp-block-image size-large`) is **not enough**. WordPress
+conditionally enqueues block-library CSS only for blocks it detects via **block comments** in
+`post_content`. A `<figure class="wp-block-table">` with no surrounding `<!-- wp:table -->` /
+`<!-- /wp:table -->` comment gets ZERO border/layout CSS loaded on the page — it silently renders as
+plain unstyled text columns, and an image figure without `<!-- wp:image {...} -->` comments can render
+at native pixel size (overflowing the column, showing only a zoomed-in crop) because the responsive
+`max-width:100%` rule never loads either. This exact bug shipped silently across every KO post from
+2026-11-25 onward until caught by user screenshot on 2026-11-30.
+
+**Every table must be wrapped exactly like this:**
+```html
+<!-- wp:table -->
+<figure class="wp-block-table"><table>...</table></figure>
+<!-- /wp:table -->
+```
+
+**Every image must be wrapped exactly like this:**
+```html
+<!-- wp:image {"id":MEDIAID,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="..." alt="..." class="wp-image-MEDIAID"/><figcaption class="wp-element-caption">CAPTION</figcaption></figure>
+<!-- /wp:image -->
+```
+
+**Editor gate check:** count `<table` tags vs `<!-- wp:table -->` comments — they must match. Count
+`<figure class="wp-block-image` vs `<!-- wp:image` comments — they must match. A mismatch is an
+automatic FAIL regardless of numeric minima being otherwise satisfied.
+
 ## 6. Non-negotiable regardless of model
 
 Whoever/whatever executes the writer or editor role (Claude, GPT, Grok, or any other model) must:

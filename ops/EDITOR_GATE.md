@@ -67,3 +67,7 @@ Reject if map count &lt; 3 **`<iframe>` embeds** (`google.com/maps?...&output=em
 
 ## Image-size fail (new 2026-11-30)
 Reject if a body/featured image exceeds ~600KB or is not landscape at a moderate size (target 1024–1280px long edge). Oversized AI illustrations (e.g. 3MB+ 1536×1024 PNG) slow mobile load and burn image-generation credit for no visible gain at blog width.
+
+## Block-comment fail (new 2026-11-30, critical — found via user screenshot)
+WordPress only loads block-library CSS (table borders, responsive image sizing) for blocks it detects via `<!-- wp:table -->` / `<!-- wp:image {...} -->` comments in `post_content`. A `class="wp-block-table"` or `class="wp-block-image size-large"` WITHOUT the matching comment wrapper gets **zero styling on the live page** — tables render as plain unstyled text, images render at native pixel size (overflowing, showing only a cropped corner). This silently shipped on every KO post from 11-25 onward.
+**Check:** count of `<table` must equal count of `<!-- wp:table -->`; count of `<figure class="wp-block-image` must equal count of `<!-- wp:image`. Any mismatch = automatic FAIL even if every numeric minimum passes. See `ops/JINHAE_STANDARD.md` §6a for the exact required markup.
