@@ -10,6 +10,7 @@ sources:
   - "Yuseong-gu public notice class — festival hours 11:00~21:00; opening 12/4 18:00 celebration + drone light show (1,500 units class)"
   - "Korea Tourism / regional transit context — Daejeon Station / Yuseong as lodging-rich gate for same-day Jeolla-Gyeongsang legs"
 lastVerified: "2026-12-01"
+koUrl: "https://blog.sigorhaus.com/yuseong-christmas-festival-transit/"
 ---
 
 ![AI illustration of a winter Korean park plaza Christmas market with warm stall lights and soft drone-show sky](/illustrations/yuseong-christmas-festival.jpg)

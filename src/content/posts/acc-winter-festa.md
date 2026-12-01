@@ -10,6 +10,7 @@ sources:
   - "ACC public volunteer/notice class — local market, food trucks, pop-up booths, outdoor performances; outdoor plaza belt"
   - "ACC Instagram / market recruitment class — two market sessions (12/18–22 and 12/23–27) with local small-business booths"
 lastVerified: "2026-12-01"
+koUrl: "https://blog.sigorhaus.com/acc-winter-festa-transit/"
 ---
 
 ![AI illustration of a modern cultural plaza Christmas market with giant tree lights and warm stall glow](/illustrations/acc-winter-festa.jpg)
