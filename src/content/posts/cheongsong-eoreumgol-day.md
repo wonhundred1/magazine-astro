@@ -1,9 +1,9 @@
-﻿---
+---
 title: "Cheongsong Eoreumgol day — winter ice wall from an Andong stay"
 description: "Day trip to Cheongsong Eoreumgol Valley (UNESCO Global Geopark): free 24h outdoor ice-wall season honesty, Andong hub stay, intercity bus patterns, multi-maps — not a Busan same-day."
 pubDate: 2026-12-03
 updatedDate: 2026-12-03
-draft: true
+draft: false
 region: Cheongsong
 tags: ["gyeongsang", "cheongsong", "eoreumgol", "winter", "geopark", "andong-hub", "public-transit"]
 sources:
@@ -11,7 +11,7 @@ sources:
   - "Cheongsong UNESCO Global Geopark (csgeop.cs.go.kr) / Cheongsong-gun tourism contact class"
   - "Intercity coach pattern boards Andong↔Cheongsong / Dongdaegu↔Cheongsong (reconfirm day-of on terminal apps)"
 lastVerified: "2026-12-03"
-koUrl: ""
+koUrl: "https://blog.sigorhaus.com/cheongsong-eoreumgol-daytrip-transit/"
 ---
 
 ![AI illustration of a tall winter ice wall in a mountain gorge](/illustrations/cheongsong-eoreumgol.jpg)
@@ -78,4 +78,4 @@ Cheongsong **Eoreumgol** (얼음골) sits under **Juwangsan** as a UNESCO Global
 - Cheongsong UNESCO Global Geopark / county tourism contact class (csgeop.cs.go.kr) — checked **2026-12-03**
 - Intercity coach pattern aggregators for Andong↔Cheongsong and Dongdaegu↔Cheongsong (boards change — terminal app wins) — checked **2026-12-03**
 
-**Writer staging note:** `draft: true` only. No production push. Pair KO pending separately.
+**Pair:** Korean version at [https://blog.sigorhaus.com/cheongsong-eoreumgol-daytrip-transit/](https://blog.sigorhaus.com/cheongsong-eoreumgol-daytrip-transit/).

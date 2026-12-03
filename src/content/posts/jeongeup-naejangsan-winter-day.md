@@ -3,7 +3,7 @@ title: "Jeongeup Naejangsan winter day — quiet park from a Jeonju stay"
 description: "Post-foliage Naejangsan National Park / Naejangsa day trip: winter quiet, temple + cable-car honesty, Jeonju hub stay, Jeongeup bus 171-class last mile — not autumn peak, not Busan same-day."
 pubDate: 2026-12-03
 updatedDate: 2026-12-03
-draft: true
+draft: false
 region: Jeongeup
 tags: ["jeolla", "jeongeup", "naejangsan", "naejangsa", "winter", "national-park", "jeonju-hub", "public-transit"]
 sources:
@@ -12,7 +12,7 @@ sources:
   - "Naejangsan cable car operator notices (winter hours class weekdays 10:00–17:00 / weekends 09:00–17:00; adult round-trip fare band ~₩8,000–11,000 — ticket window +82-63-538-8120)"
   - "Intercity coach pattern boards Jeonju Terminal ↔ Jeongeup Terminal; Jeongeup city bus 171-class toward Naejangsan (sparse — reconfirm day-of)"
 lastVerified: "2026-12-03"
-koUrl: ""
+koUrl: "https://blog.sigorhaus.com/jeongeup-naejangsan-winter-daytrip-transit/"
 ---
 
 ![AI illustration of a quiet snowy Naejangsan valley with temple roofs and bare winter maples](/illustrations/naejangsan-winter.jpg)
@@ -84,4 +84,4 @@ koUrl: ""
 - Naejangsan cable car public notices (winter weekday/weekend hour class; adult round-trip fare band ~₩8,000–11,000; inquiry +82-63-538-8120; weather holds) — checked **2026-12-03**
 - Intercity coach aggregators Jeonju↔Jeongeup (~₩5,500 class) and Jeongeup city bus 171-class toward Naejangsan (sparse — terminal/app wins) — checked **2026-12-03**
 
-**Writer staging note:** `draft: true` only. No production push. Pair KO pending separately.
+**Pair:** Korean version at [https://blog.sigorhaus.com/jeongeup-naejangsan-winter-daytrip-transit/](https://blog.sigorhaus.com/jeongeup-naejangsan-winter-daytrip-transit/).

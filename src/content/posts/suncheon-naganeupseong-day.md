@@ -3,7 +3,7 @@ title: "Suncheon Naganeupseong day — fortress village from a Suncheon stay"
 description: "Day trip to Naganeupseong Folk Village (living Joseon fortress town): seasonal ticket hours, adult ₩4,000 class fee, city buses 63/68 from Suncheon hub — manners first, not a Busan same-day force."
 pubDate: 2026-12-03
 updatedDate: 2026-12-03
-draft: true
+draft: false
 region: Suncheon
 tags: ["jeolla", "suncheon", "naganeupseong", "folk-village", "fortress", "suncheon-hub", "public-transit"]
 sources:
@@ -11,7 +11,7 @@ sources:
   - "VisitKorea destination class — Naganeupseong Folk Village / 순천 낙안읍성 (hours, fees, address 30 Chungmin-gil)"
   - "Suncheon Naganeupseong city-bus page (routes 16/61/63/68 pattern class — reconfirm on bis.sc.go.kr day-of)"
 lastVerified: "2026-12-03"
-koUrl: ""
+koUrl: "https://blog.sigorhaus.com/suncheon-naganeupseong-daytrip-transit/"
 ---
 
 ![AI illustration of thatched roofs inside a stone fortress wall](/illustrations/naganeupseong.jpg)
@@ -97,4 +97,4 @@ We do not invent café or restaurant names in this magazine. Official Nagan page
 - VisitKorea destination class — Naganeupseong Folk Village / 순천 낙안읍성 (address **30 Chungmin-gil**, seasonal hours, fee class) — checked **2026-12-03**
 - Suncheon Naganeupseong city-bus information (routes **16 / 61 / 63 / 68** trip-count class; live times via bis.sc.go.kr) — checked **2026-12-03**
 
-**Writer staging note:** `draft: true` only. No production push. Pair KO pending separately.
+**Pair:** Korean version at [https://blog.sigorhaus.com/suncheon-naganeupseong-daytrip-transit/](https://blog.sigorhaus.com/suncheon-naganeupseong-daytrip-transit/).

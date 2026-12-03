@@ -3,7 +3,7 @@ title: "Changnyeong Upo Wetland day — winter waterfowl from a Daegu stay"
 description: "Day trip to Changnyeong Upo Wetland (Ramsar / Korea's largest inland natural wetland): outdoor boardwalk vs Eco Center hours honesty, Daegu hub stay, Seobu coach patterns, sparse rural last mile — not a Busan same-day."
 pubDate: 2026-12-03
 updatedDate: 2026-12-03
-draft: true
+draft: false
 region: Changnyeong
 tags: ["gyeongsang", "changnyeong", "upo-wetland", "winter", "ramsar", "daegu-hub", "public-transit", "birdwatching"]
 sources:
@@ -11,7 +11,7 @@ sources:
   - "Changnyeong-gun tourism (cng.go.kr) — Upo trails 24h open with sunset safety; Eco Center 09:00–18:00 last entry 17:00, closed Mondays & Jan 1; county fee listing free class for Eco Center (reconfirm vs VisitKorea EN fee table)"
   - "Intercity coach pattern boards Daegu Seobu ↔ Changnyeong (~40 min; adult ~₩4,300–5,600 class) + Changnyeong rural bus 14-class toward Upo/Sejin (very sparse — reconfirm day-of)"
 lastVerified: "2026-12-03"
-koUrl: ""
+koUrl: "https://blog.sigorhaus.com/changnyeong-upo-wetland-daytrip-transit/"
 ---
 
 ![AI illustration of a wide winter wetland with reeds and migratory waterfowl under pale sky](/illustrations/upo-wetland.jpg)
@@ -78,4 +78,4 @@ koUrl: ""
 - Changnyeong-gun tourism (cng.go.kr) — Upo trail safety (24h open, sunset finish); Eco Center 09:00–18:00 last entry 17:00, closed Mondays & Jan 1; Eco Center fee listed free on county page (reconfirm vs VisitKorea EN fee table) — checked **2026-12-03**
 - Intercity coach pattern aggregators for Daegu Seobu ↔ Changnyeong; Changnyeong rural bus 14-class toward Upo/Sejin (boards change — terminal / county bus notice wins) — checked **2026-12-03**
 
-**Writer staging note:** `draft: true` only. No production push. Pair KO pending separately.
+**Pair:** Korean version at [https://blog.sigorhaus.com/changnyeong-upo-wetland-daytrip-transit/](https://blog.sigorhaus.com/changnyeong-upo-wetland-daytrip-transit/).
