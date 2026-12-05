@@ -10,6 +10,7 @@ sources:
   - "Gyeongnam Province official Kakao/X December festival zip — same Goseong light festival dates and Dongoe Plaza geography"
   - "Public data / standard festival dataset class — organizer Goseong Tree Festival Committee; venue Dongoe Plaza; exhibition type; Goseong-gun culture/tourism phones 055-670-2201 (culture arts) · 055-670-2806 (tourism promotion) · main 055-670-2114"
 lastVerified: "2026-12-05"
+koUrl: "https://blog.sigorhaus.com/goseong-dongoe-lights-transit/"
 ---
 
 ![AI illustration of glowing winter light sculptures in a small Korean town plaza with soft blue-gold night sky](/illustrations/goseong-dongoe-lights.jpg)

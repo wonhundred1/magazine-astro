@@ -10,6 +10,7 @@ sources:
   - "Gyeongnam Province official blog (gnfeel) Dec 2026 pack — same dates/venue; opening 18:00; artificial snow note class (hourly on-the-hour 15 min — reconfirm day-of board)"
   - "Gyeongnam Province official Kakao/X December festival zip — Geochang tree festival 2026-12-13~12-25 County Office plaza/rotary"
 lastVerified: "2026-12-05"
+koUrl: "https://blog.sigorhaus.com/geochang-christmas-tree-transit/"
 ---
 
 ![AI illustration of a tall Christmas tree glowing over a Korean county-office plaza at dusk with soft snow sparkle](/illustrations/geochang-christmas-tree.jpg)
