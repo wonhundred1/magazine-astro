@@ -11,7 +11,7 @@ sources:
   - "VisitKorea / Korea tourism destination pages — Namhae German Village / Namhae German Exhibition Hall (hours·fee class paraphrase)"
   - "Intercity coach pattern boards Jinju↔Namhae Terminal (reconfirm day-of on terminal apps / Namhae-gun traffic notices)"
 lastVerified: "2026-12-05"
-koUrl: ""
+koUrl: "https://blog.sigorhaus.com/namhae-german-village-day/"
 ---
 
 ![AI illustration of hillside German-style houses above a Namhae bay](/illustrations/namhae-german-village.jpg)

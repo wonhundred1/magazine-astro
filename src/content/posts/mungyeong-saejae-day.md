@@ -11,7 +11,7 @@ sources:
   - "VisitKorea / Mungyeong tourism — Mungyeongsaejae Open Set (Nov–Feb 09:00–17:00 / Mar–Oct 09:00–18:00; Adults ₩2,000 / teens ₩1,000 / children ₩500; closed Jan 1 / Seollal / Chuseok / filming; inquiry +82-54-571-4357)"
   - "Intercity coach pattern boards Andong↔Jeomchon(Mungyeong) / local bus toward Saejae (reconfirm day-of on terminal apps)"
 lastVerified: "2026-12-05"
-koUrl: ""
+koUrl: "https://blog.sigorhaus.com/mungyeong-saejae-day/"
 ---
 
 ![AI illustration of a historic mountain pass gate on a forested trail](/illustrations/mungyeong-saejae.jpg)

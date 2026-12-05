@@ -11,7 +11,7 @@ sources:
   - "Gochang-gun tourism / Visit Gochang — Dolmen Museum fee class; Seonunsa free-admission class on county tourism boards (reconfirm; VisitKorea may still list temple fee bands)"
   - "Intercity coach pattern boards Gwangju (U-Square) ↔ Gochang Terminal (~40–55 min class; adult fare band ~₩4,500–7,000 by grade — reconfirm day-of)"
 lastVerified: "2026-12-05"
-koUrl: ""
+koUrl: "https://blog.sigorhaus.com/gochang-dolmen-day/"
 ---
 
 ![AI illustration of Bronze Age dolmens under wide Jeolla sky at Gochang](/illustrations/gochang-dolmen.jpg)

@@ -11,7 +11,7 @@ sources:
   - "Miryang-si tourism (miryang.go.kr) — Yeongnamnu hours 09:00–18:00 year-round, free admission, office +82-55-359-5590; paid public parking class"
   - "Korail / rail pattern boards Daegu·Dongdaegu ↔ Miryang (frequent Mugunghwa/ITX class — reconfirm day-of); optional Busan/Gupo rail note only"
 lastVerified: "2026-12-05"
-koUrl: ""
+koUrl: "https://blog.sigorhaus.com/miryang-yeongnamnu-day/"
 ---
 
 ![AI illustration of a wooden pavilion on a river cliff](/illustrations/miryang-yeongnamnu.jpg)
