@@ -3,7 +3,7 @@ title: "Namhae German Village day — living returnee lanes from a Jinju stay"
 description: "Day trip to Namhae German Village (독일마을): free living village + Paidok Exhibition Hall hours/fee class, Jinju hub stay, honest coach Jinju↔Namhae + local hop — not a Busan same-day force."
 pubDate: 2026-12-05
 updatedDate: 2026-12-05
-draft: true
+draft: false
 region: Namhae
 tags: ["gyeongsang", "namhae", "german-village", "paidok", "jinju-hub", "public-transit", "day-trip"]
 sources:

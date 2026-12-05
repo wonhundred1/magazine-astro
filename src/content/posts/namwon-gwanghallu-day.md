@@ -3,7 +3,7 @@ title: "Namwon Gwanghalluwon day — Chunhyang garden from a Jeonju stay"
 description: "Day trip to Gwanghalluwon Garden in Namwon: Joseon pavilion + pond walk, hours and fee honesty including free after 18:00, Jeonju hub stay, intercity ~1h patterns — not a Busan same-day."
 pubDate: 2026-12-05
 updatedDate: 2026-12-05
-draft: true
+draft: false
 region: Namwon
 tags: ["jeolla", "namwon", "gwanghalluwon", "chunhyang", "garden", "jeonju-hub", "public-transit"]
 sources:

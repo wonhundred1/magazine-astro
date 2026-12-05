@@ -3,7 +3,7 @@ title: "Goheung Naro Space Center day — Space Science Museum from a Yeosu stay
 description: "Day trip to Naro Space Center Space Science Museum (Goheung): hours, Monday closure, fee class, Yeosu hub coach + rural last mile, optional Launch Observatory — not a Busan same-day."
 pubDate: 2026-12-05
 updatedDate: 2026-12-05
-draft: true
+draft: false
 region: Goheung
 tags: ["jeolla", "goheung", "naro", "space-science-museum", "kari", "yeosu-hub", "public-transit"]
 sources:

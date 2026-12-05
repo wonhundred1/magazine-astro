@@ -3,7 +3,7 @@ title: "Mungyeong Saejae day — Yeongnam pass gates from an Andong stay"
 description: "Day trip to Mungyeongsaejae Provincial Park: free 24h historic Yeongnam pass with three gates, paid Open Set hours honesty, Andong hub stay, sparse intercity + local bus — not a Busan same-day."
 pubDate: 2026-12-05
 updatedDate: 2026-12-05
-draft: true
+draft: false
 region: Mungyeong
 tags: ["gyeongsang", "mungyeong", "saejae", "yeongnam-daero", "provincial-park", "andong-hub", "public-transit"]
 sources:

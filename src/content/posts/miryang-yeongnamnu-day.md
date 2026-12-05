@@ -3,7 +3,7 @@ title: "Miryang Yeongnamnu day — National Treasure pavilion from a Daegu stay"
 description: "Day trip to Miryang Yeongnamnu Pavilion over the Miryang River: free 09:00–18:00 class honesty, Daegu hub stay, frequent rail/coach patterns, short station walk — downtown pavilion day, not Miryang Eoreumgol."
 pubDate: 2026-12-05
 updatedDate: 2026-12-05
-draft: true
+draft: false
 region: Miryang
 tags: ["gyeongsang", "miryang", "yeongnamnu", "pavilion", "national-treasure", "daegu-hub", "public-transit"]
 sources:

@@ -3,7 +3,7 @@ title: "Gochang Dolmen Site day — UNESCO park from a Gwangju stay"
 description: "Day trip to Gochang Dolmen Site (UNESCO): free outdoor park class, museum hours and fees, optional Seonunsa honesty, Gwangju hub stay, intercity coach + sparse last-mile buses — not a Busan same-day."
 pubDate: 2026-12-05
 updatedDate: 2026-12-05
-draft: true
+draft: false
 region: Gochang
 tags: ["jeolla", "gochang", "dolmen", "unesco", "seonunsa", "gwangju-hub", "public-transit", "day-trip"]
 sources:
