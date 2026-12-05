@@ -89,4 +89,3 @@ Carry water and a snack into the pass. Rural last-mile food density is thin on w
 - VisitKorea / Mungyeong municipal tourism — Mungyeongsaejae Open Set (Nov–Feb 09:00–17:00 / Mar–Oct 09:00–18:00; Adults ₩2,000 / teens ₩1,000 / children ₩500; closed Jan 1 / Seollal / Chuseok / filming; inquiry +82-54-571-4357) — checked **2026-12-05**
 - Intercity coach pattern aggregators for Andong↔Jeomchon(Mungyeong) and local Saejae bus boards (boards change — terminal app wins) — checked **2026-12-05**
 
-**Writer staging note:** `draft: true` only. No production push. Pair KO pending separately.

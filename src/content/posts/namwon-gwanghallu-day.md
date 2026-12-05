@@ -91,4 +91,3 @@ Parking exists on public tourism pages (paid band class) if a companion drives; 
 - Namwon-si tourism / namwon.go.kr tour pages (evening free window; inquiry class +82-63-625-4861) — checked **2026-12-05**
 - Intercity coach pattern aggregators Jeonju↔Namwon (~1h frequent daytime class — terminal app wins) — checked **2026-12-05**
 
-**Writer staging note:** `draft: true` only. No production push. Pair KO pending separately.

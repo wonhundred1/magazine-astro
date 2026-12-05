@@ -84,4 +84,3 @@ We name **zones and search methods**, not unverified restaurant brands. If a hal
 - VisitKorea / Korea tourism destination paraphrases — Namhae German Village / Namhae German Exhibition Hall (address **89-7 Dogil-ro**; ~09:00–18:00; ~₩1,000; closed-day class reconfirm) — checked **2026-12-05**
 - Intercity coach pattern aggregators and Namhae-gun traffic notices for Jinju↔Namhae (boards change — terminal app wins) — checked **2026-12-05**
 
-**Writer staging note:** `draft: true` only. No production push. Pair KO pending separately.

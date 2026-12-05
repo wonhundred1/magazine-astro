@@ -99,4 +99,3 @@ We do **not** invent a Gochang “must restaurant” list.
 - Gochang-gun tourism / Visit Gochang fee boards (Dolmen Museum; Seonunsa free-admission class on county tourism — reconfirm against VisitKorea temple fee bands) — checked **2026-12-05**
 - Intercity coach aggregators Gwangju (U-Square) ↔ Gochang Terminal (~40–55 min; adult fare band ~₩4,500–7,000 by grade — terminal app wins) — checked **2026-12-05**
 
-**Writer staging note:** `draft: true` only. No production push. Pair KO pending separately.

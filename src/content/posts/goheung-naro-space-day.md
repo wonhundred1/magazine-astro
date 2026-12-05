@@ -87,4 +87,3 @@ koUrl: "https://blog.sigorhaus.com/goheung-naro-space-day/"
 - Intercity coach pattern aggregators Yeosu ↔ Narodo / Goheung (fare/time boards change — terminal app wins) — checked **2026-12-05**
 - Goheung Space Launch Observatory tourism notices (optional; separate hours/fee — reconfirm) — checked **2026-12-05**
 
-**Writer staging note:** `draft: true` only. No production push. Pair KO pending separately.

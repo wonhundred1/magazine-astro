@@ -83,4 +83,3 @@ koUrl: "https://blog.sigorhaus.com/miryang-yeongnamnu-day/"
 - Miryang-si tourism (miryang.go.kr) — Yeongnamnu 09:00–18:00 year-round, free admission, management office +82-55-359-5590; paid Yeongnamnu public parking class — checked **2026-12-05**
 - Korail / rail pattern aggregators for Daegu·Dongdaegu ↔ Miryang; optional Busan/Gupo rail note (boards change — Korail app wins) — checked **2026-12-05**
 
-**Writer staging note:** `draft: true` only. No production push. Pair KO pending separately.
