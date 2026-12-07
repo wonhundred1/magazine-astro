@@ -12,7 +12,7 @@ sources:
   - "Intercity coach pattern boards Yeosu ↔ Narodo / Goheung corridor; local transfer to the museum (reconfirm day-of on terminal apps)"
   - "Goheung Space Launch Observatory (Yeongnam-myeon) — optional second stop; separate hours/fee — reconfirm"
 lastVerified: "2026-12-05"
-# koUrl pending — Korean version not published yet: https://blog.sigorhaus.com/goheung-naro-space-day/
+koUrl: "https://blog.sigorhaus.com/goheung-naro-space-day/"
 ---
 
 ![AI illustration of a coastal space science museum with rocket models under a clear southern sky](/illustrations/goheung-naro.jpg)

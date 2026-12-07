@@ -11,7 +11,7 @@ sources:
   - "Namwon-si tourism / namwon.go.kr tour pages (hours, free evening window, inquiry +82-63-625-4861)"
   - "Intercity coach pattern boards Jeonju ↔ Namwon (~1h, frequent daytime — reconfirm day-of on terminal apps)"
 lastVerified: "2026-12-05"
-# koUrl pending — Korean version not published yet: https://blog.sigorhaus.com/namwon-gwanghallu-day/
+koUrl: "https://blog.sigorhaus.com/namwon-gwanghallu-day/"
 ---
 
 ![AI illustration of Gwanghallu pavilion over a pond garden in soft light](/illustrations/namwon-gwanghallu.jpg)
