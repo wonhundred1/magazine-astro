@@ -2,7 +2,7 @@
 title: "Namwon Gwanghalluwon day — Chunhyang garden from a Jeonju stay"
 description: "Day trip to Gwanghalluwon Garden in Namwon: Joseon pavilion + pond walk, hours and fee honesty including free after 18:00, Jeonju hub stay, intercity ~1h patterns — not a Busan same-day."
 pubDate: 2026-12-05
-updatedDate: 2026-12-05
+updatedDate: 2026-12-07
 draft: false
 region: Namwon
 tags: ["jeolla", "namwon", "gwanghalluwon", "chunhyang", "garden", "jeonju-hub", "public-transit"]
@@ -22,7 +22,7 @@ koUrl: "https://blog.sigorhaus.com/namwon-gwanghallu-day/"
 
 **Gwanghalluwon** (광한루원) is Namwon’s signature Joseon garden — pavilion, bridges, and pond landscape tied to the **Chunhyang** story setting. Sleep in lodging-rich **Jeonju**. Treat Namwon as a clean **~1 hour** day radius, not a Busan round trip and not a forced multi-attraction stack with Jirisan the same evening.
 
-This piece is a **writer-staging day plan**: honest hours, ticket bands labeled *class / reconfirm*, multi-maps, and a food method that refuses invented shop names. If you only want evening lights and a short stroll, the **free after 18:00** window is real on current public boards — still leave enough buffer for the last comfortable coach back to Jeonju.
+If you only want evening lights and a short stroll, the **free after 18:00** window is real on current public boards — still leave enough buffer for the last comfortable coach back to Jeonju.
 
 ## Who it is for
 - Travelers already on a **Jeonju hub** (Hanok village night) who want a second Jeolla culture day without inventing a festival ticket
