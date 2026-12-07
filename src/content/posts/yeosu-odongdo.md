@@ -1,6 +1,6 @@
 ---
 title: "Yeosu Odongdo from Busan — long day-trip tables, breakwater maps, food clusters"
-description: "Honest long day trip (or overnight) from Busan to Yeosu Odongdo: intercity bus logic, local buses, Dongbaek Train notes, multi-maps, and food-search method without inventing shop names."
+description: "Yeosu's Odongdo island as a long day or a night from Busan: intercity buses, local routes, the Dongbaek train, and where to eat."
 pubDate: 2026-11-24
 updatedDate: 2026-11-24
 draft: false
@@ -26,17 +26,17 @@ This is a **Jeolla coast** guide written for people based around Busan. Yeosu is
 ## Who it is for
 - Gyopo / Korean-capable travelers who can book intercity buses
 - Visitors who want a **story island** (camellia paths, breakwater walk) more than nightlife first
-- People willing to recheck same-day bus times on the terminal board or app
+- People willing to recheck same-day bus times on the terminal notice or app
 
-## Honest distance note
+## A note on distances
 
 City tourism materials place the **Busan–Gyeongnam driving corridor** toward Yeosu around the **~3 hour** band. Public intercity buses are often in a similar multi-hour range depending on traffic and route. Build **large buffers**. If you only have one free day and dislike rushing, prefer Geoje/Tongyeong from this magazine’s earlier posts and save Yeosu for a longer window.
 
-## Transit table (pattern — reconfirm same day)
+## Getting there
 
 | Leg | Mode | Notes |
 |---|---|---|
-| Busan stay → western / express bus gate | Metro + walk/taxi | Many southbound coaches leave from **Busan Seobu (Sasang)** style terminals — verify the exact gate the night before |
+| Busan stay → western / express bus station | Metro + walk/taxi | Many southbound coaches leave from **Busan Seobu (Sasang)** style terminals — verify the exact station the night before |
 | Busan area → Yeosu Integrated Bus Terminal | Intercity / express coach | Multi-hour ride; buy return early on busy weekends |
 | Yeosu terminal → Odongdo entrance area | City bus (examples in public guides include routes toward **Odongdo entrance**; numbers change) | Use Kakao/Naver with destination **오동도입구**; VisitKorea course notes have cited buses such as **333** / **2** / **555** in different write-ups — **do not memorize one number forever** |
 | Entrance parking area → island | **~15 min walk** on the **~768 m breakwater**, or **Dongbaek Train** | Train is a short paid hop; walking is free and scenic |
@@ -62,7 +62,7 @@ From Yeosu city facility pages (verify on visit day):
 
 Island access itself is widely described as **free / open**; lighthouse or special indoor spots may differ.
 
-## Hourly outline (long day)
+## Hour-by-hour plan (long day)
 
 | Time | Plan |
 |---|---|
@@ -75,15 +75,15 @@ Island access itself is widely described as **free / open**; lighthouse or speci
 
 **Overnight upgrade:** cable car / Dolsan views are easier without racing the last bus. Public course samples pair Odongdo with plaza and night food streets across 1N2D.
 
-## Food cluster method (no invented shops)
+## Where to eat
 
-We do **not** invent restaurant names here. Use clusters that public tourism pages already push:
+We do **not** make up restaurant names here. Use clusters that public tourism pages already push:
 
 1. **Yi Sun-sin Plaza / central waterfront** — many seafood and snack options; save 2–3 places in Naver the morning you go and call if language allows.
 2. **Terminal area** — emergency kimbap/convenience if arrival is late.
 3. Avoid trusting random ranking blogs for “must eat” without hours.
 
-## Manners
+## Manners and safety
 - National park / coastal island manners: pack out trash; stay on paths.
 - Wind on the breakwater can be strong — secure hats; watch kids near edges.
 - Tourism info patterns: Odongdo-related city lines around **+82-61-659-1822** / guide posts near **+82-61-659-5708** (confirm on yeosu.go.kr).

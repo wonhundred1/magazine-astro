@@ -1,6 +1,6 @@
 ---
-title: "Jeonju Hanok Village from Busan — long-day coach tables, village maps, overnight honesty"
-description: "Honest long day or overnight from Busan to Jeonju Hanok Village: Nopo express patterns, local transfers, multi-maps, etiquette, and food-search method without inventing shops."
+title: "Jeonju Hanok Village from Busan — long-day coach tables, village maps, and whether to stay the night"
+description: "Jeonju Hanok Village as a long day or a night away from Busan: Nopo express coaches, local transfers, maps, etiquette, and dinner without a made-up list."
 pubDate: 2026-11-24
 updatedDate: 2026-11-24
 draft: false
@@ -18,27 +18,27 @@ koUrl: "https://blog.sigorhaus.com/jeonju-hanok-busan-long-day-transit/"
 
 *Illustration (AI): tiled hanok roofs and soft evening glow — not a photograph.*
 
-**Hub:** Busan · **Car:** no · **Hotel:** **recommended** · **Mode:** long day trip or 1 night
+**Hub:** Busan · **Car:** no · **Hotel:** recommended · **Mode:** long day trip or 1 night
 
-Jeonju is **Jeolla gravity**, not a casual Busan suburb hop. Frame it as a **long day** or a **relaxed overnight**. Anything else becomes a terminal sport.
+Jeonju pulls the whole of Jeolla around it; it is not a casual hop from a Busan suburb. Treat it as a **long day** or a **relaxed overnight**. Anything less turns into a race between terminals.
 
 ## Who it is for
 - Travelers who want alley atmosphere more than a single photo spot
 - Visitors willing to recheck express-bus seats both ways
 - People who can keep voices down in a **lived-in village**
 
-## Distance honesty
+## How far to go
 
-Busan city transport pages list **Jeonju** among express/intercity destinations (often via **Nopo**-class gates). Door-to-door commonly lands in a **multi-hour** band once you add metro, boarding, and the walk into the village. Rail itineraries from Busan may involve **transfers** — never assume a one-seat KTX the way Seoul–Jeonju marketing sometimes reads.
+Busan city transport pages list **Jeonju** among express/intercity destinations (often via **Nopo**-transport hubs). Door-to-door commonly lands in a **multi-hour** band once you add metro, boarding, and the walk into the village. Rail itineraries from Busan may involve **transfers** — never assume a one-seat KTX the way Seoul–Jeonju marketing sometimes reads.
 
-## Transit table (pattern — reconfirm same day)
+## Getting there
 
 | Leg | Mode | Notes |
 |---|---|---|
-| Busan stay → **Nopo Express Bus Terminal** | Metro | Classic long-haul gate; verify platform the night before |
+| Busan stay → **Nopo Express Bus Terminal** | Metro | Classic long-haul station; verify platform the night before |
 | Nopo → **Jeonju Express Bus Terminal** | Express coach | Buy **return** early on weekends and kimchi-season peaks |
 | Terminal → **Hanok Village / Jeondong** area | City bus or taxi | Official village maps mark approaches; Kakao/Naver destination **전주한옥마을** |
-| Village loop | Walk | Alleys are the product — schedule idle time |
+| Village loop | Walk | Alleys are the trip — schedule idle time |
 | Optional museums / walls | Local bus | Only if overnight or very early start |
 | Return | Reverse | Last coaches matter more than Instagram sunsets |
 
@@ -47,7 +47,7 @@ Busan city transport pages list **Jeonju** among express/intercity destinations 
 - Official map PDF entry points: Jeonju hanok portal map downloads (hanok.jeonju.go.kr)
 - Hub: [Google Jeonju Express Bus Terminal](https://www.google.com/maps/search/?api=1&query=Jeonju+Express+Bus+Terminal)
 
-## Hourly outline (long day)
+## Hour-by-hour plan (long day)
 
 | Time | Plan |
 |---|---|
@@ -59,9 +59,9 @@ Busan city transport pages list **Jeonju** among express/intercity destinations 
 
 **Overnight upgrade:** evening lanes without racing the last bus; morning second loop before checkout.
 
-## Food cluster method (no invented shops)
+## Where to eat
 
-Jeonju’s reputation food list changes weekly in blogs. This magazine uses method only:
+Jeonju’s reputation food list changes weekly in blogs. This magazine uses phone search only:
 
 | Zone | Method |
 |---|---|
@@ -69,14 +69,14 @@ Jeonju’s reputation food list changes weekly in blogs. This magazine uses meth
 | Side alleys | Quieter; still verify hours on Naver |
 | Terminal | Safe fallback before boarding |
 
-We do **not** invent bibimbap shop names or freeze prices.
+We do **not** make up bibimbap shop names or cram prices.
 
-## Manners
-- Hanok village is residential + commercial — **quiet nights**, no blocking gates.
+## Manners and safety
+- Hanok village is residential + commercial — **quiet nights**, no blocking stations.
 - Drones and tripods often restricted; follow signs.
 - Weekends are dense; weekdays feel more like a neighborhood.
 - 1330; city/village info desks on official maps.
 
 ## Pair with
-- Same Jeolla window: Yeosu / Suncheon posts already in the archive — do **not** force Jeonju + Yeosu in one Busan-based day.
+- Same Jeolla window: Yeosu / Suncheon posts already in the archive — do **not** cram Jeonju + Yeosu in one Busan-based day.
 - Winter festival note: local kimchi-sharing events appear on national calendars around late November — verify dates if that is your hook.

@@ -1,6 +1,6 @@
 ---
 title: "Christmas Village Busan 2026 — Cinema Center tickets, Centum Metro, evening plan"
-description: "Ticketed Christmas market under Busan Cinema Center (26 Nov–25 Dec 2026): YES24 fare bands, weekday vs weekend hours, Line 2 Centum City walk, multi-maps, and food-search rules without fake shops."
+description: "Busan's ticketed Christmas Village under Cinema Center, 26 November – 25 December 2026: YES24 prices, weekday and weekend hours, and a Line 2 walk from Centum City."
 pubDate: 2026-11-24
 updatedDate: 2026-11-26
 draft: false
@@ -33,7 +33,7 @@ Unlike the **free Haeundae Light Festival**, Christmas Village Busan is a **paid
 |---|---|
 | Dates | **2026-11-26 – 2026-12-25** |
 | Venue | **Busan Cinema Center** outdoor plaza (Haeundae-gu, Centum area) |
-| Tickets | **YES24 Perf/60679** (mobile ticket); 1 person max 10 tickets / 4 per session class limits on listing |
+| Tickets | **YES24 Perf/60679** (mobile ticket); 1 person max 10 tickets / 4 per session limits on listing |
 | Hours (YES24 performance guide) | Weekday **16:00–22:00** · weekend daytime **11:00–22:00** · weekend night **16:00–22:00** · Christmas-season block **11:00–22:00** |
 | Fare bands (YES24 grade list 11-26) | **Weekday ₩5,900** · **weekend daytime ₩5,900** · **weekend night ₩7,900** · **Christmas-season ₩14,900** — **buy live; grades can sell out by slot** |
 | Same-day rules | Listing notes same-day purchase possible until session time, with tight cancel rules — read the checkout fine print |
@@ -41,33 +41,33 @@ Unlike the **free Haeundae Light Festival**, Christmas Village Busan is a **paid
 
 Opening week still means queues at Centum exits. Always open the live ticket page the morning you go.
 
-## Transit table (pattern — reconfirm same day)
+## Getting there
 
 | Leg | Mode | Notes |
 |---|---|---|
-| Busan stay → **Centum City Station** | Metro **Line 2** | Primary public-transit gate for Cinema Center |
-| Station → Cinema Center plaza | Walk | Follow plaza signs / Naver walking line; 10–20 min class depending on exit |
+| Busan stay → **Centum City Station** | Metro **Line 2** | Primary public-transit station for Cinema Center |
+| Station → Cinema Center plaza | Walk | Follow plaza signs / Naver walking line; 10–20 min depending on exit |
 | Optional same-stay pairing | Metro | Haeundae Light Festival is **another stop east** — do one properly rather than both rushed |
 | Return | Metro reverse | Leave before last trains; weekend exit queues are real |
 
 ## Maps
 - Venue: [Naver 부산영화의전당](https://map.naver.com/v5/search/%EB%B6%80%EC%82%B0%EC%98%81%ED%99%94%EC%9D%98%EC%A0%84%EB%8B%B9) · [Google Busan Cinema Center](https://www.google.com/maps/search/?api=1&query=Busan+Cinema+Center)
 - Station: [Google Centum City Station](https://www.google.com/maps/search/?api=1&query=Centum+City+Station+Busan)
-- Food belt: [Naver 센텀시티](https://map.naver.com/v5/search/%EC%84%BC%ED%85%80%EC%8B%9C%ED%8B%B0) · [Google Centum City Busan restaurants](https://www.google.com/maps/search/?api=1&query=Centum+City+Busan+restaurants)
+- Food area: [Naver 센텀시티](https://map.naver.com/v5/search/%EC%84%BC%ED%85%80%EC%8B%9C%ED%8B%B0) · [Google Centum City Busan restaurants](https://www.google.com/maps/search/?api=1&query=Centum+City+Busan+restaurants)
 
-## Hourly outline (ticketed night)
+## Hour-by-hour plan (ticketed night)
 
 | Time | Plan |
 |---|---|
 | 15:00–15:30 | Confirm ticket QR + last-train plan |
 | 15:30–16:00 | Metro to Centum; walk in before peak |
 | 16:00–18:30 | Loop stalls slowly; kids’ photo spots first if queues grow |
-| 18:30–20:00 | Simple dinner **outside** the paid gate if market food lines are long |
+| 18:30–20:00 | Simple dinner **outside** the paid station if market food lines are long |
 | 20:00–21:30 | Optional second short loop; exit buffer |
 
 Weekend **daytime** tickets (when sold separately) are better for families who dislike cold nights.
 
-## Food cluster method (no invented shops)
+## Where to eat
 
 | Zone | Method |
 |---|---|
@@ -75,7 +75,7 @@ Weekend **daytime** tickets (when sold separately) are better for families who d
 | Centum mall / station cluster | Map-search open kitchens after exit; verify last order times |
 | Avoid | Copying last year’s blog “top 10” as if still true |
 
-## Manners
+## Manners and safety
 - Keep ticket QR ready; follow staff one-way paths.
 - Outdoor heaters help — still dress for wind under the cantilever.
 - Do not block photo spots; no climbing installations.

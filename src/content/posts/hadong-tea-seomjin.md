@@ -1,6 +1,6 @@
 ---
-title: "Hadong tea & Seomjin — local stay when possible, river maps, honest buses"
-description: "Hadong as a Namhae inland stop: Hwagae tea culture, Tea Cultural Center hours, Seomjin and pine-forest maps, hub stay in Hadong or nearest lodging-rich town — no Busan same-day force."
+title: "Hadong tea & Seomjin — local stay when possible, river maps, reliable buses"
+description: "Hadong as an inland stop on a Namhae trip: Hwagae tea culture, the Tea Cultural Center hours, Seomjin river and pine forest maps, and where to sleep."
 pubDate: 2026-11-25
 updatedDate: 2026-11-25
 draft: false
@@ -18,37 +18,37 @@ koUrl: "https://blog.sigorhaus.com/hadong-tea-seomjin-transit/"
 
 *Illustration (AI): soft tea slopes above a river in morning mist — not a photograph.*
 
-**Hub stay: Hadong** if lodging works · else **Jinju** (nearest strong base) · **Not** a forced Busan same-day
+**Stay:** Hadong if lodging works · else **Jinju** (nearest strong base) · **Not:** a day trip from Busan
 
-Hadong sits on the **Namhae inland belt** — wild tea slopes, **Hwagae**, and the **Seomjin** river plain under Jirisan’s fringe. Prefer sleeping close. A long Busan round trip eats the daylight you came for.
+Hadong sits in inland Namhae — wild tea slopes, **Hwagae**, and the **Seomjin** river plain under Jirisan’s fringe. Prefer sleeping close. A long Busan round trip eats the daylight you came for.
 
 ## Who it is for
 - Slow travelers who want tea landscape more than checklist temples
 - People OK with fewer English signs and more map literacy
 - Anyone pairing later **Jirisan foothill** days from a nearer bed
 
-## Place facts (official / VisitKorea paraphrase)
+## Key facts (official / VisitKorea paraphrase)
 
 | Spot | Anchors |
 |---|---|
 | **Hadong Tea Cultural Center / Tea Museum** | 571-25 Ssanggye-ro, Hwagae-myeon · VisitKorea: **Mar–Oct 10:00–18:00**, **Nov–Feb 10:00–17:00**, closed Mondays + 1 Jan + Seollal/Chuseok days · +82-55-884-2955 · hadongteamuseum.org |
-| **Hwagae Market** | Traditional market at Seomjin/Hwagae stream meeting · VisitKorea hours class **09:00–18:00**, daily · tea shops + regional produce · + pins on tour.hadong.go.kr |
-| **Tea field / Hwagae dongcheon belt** | Municipal “ten views” include wild tea fields and Seomjin lookouts — treat as **landscape walks**, not a single ticket gate |
+| **Hwagae Market** | Traditional market at Seomjin/Hwagae stream meeting · VisitKorea hours **09:00–18:00**, daily · tea shops + regional produce · + spots on tour.hadong.go.kr |
+| **Tea field / Hwagae dongcheon area** | Municipal “ten views” include wild tea fields and Seomjin lookouts — treat as **landscape walks**, not a single ticket station |
 | **Hadong Pine Forest Park** | Seomjin + pine + sand edge near Hadong-eup (VisitKorea nearby list) — open-year orientation; confirm any local notices |
 | **Inquiry** | Hadong culture/tourism **055-880-2375** · tourist call center **1588-3186** · Hwagae info patterns around **055-883-5722** |
 
-Tea **experience programs** (etiquette, harvest-season picking) are often **reservation-only** — do not assume walk-in English classes in November.
+Tea **experience programs** (etiquette, harvest-season picking) are often **reservation-only** — do not assume walk-in English-language sessions in November.
 
-## Transit table (patterns — boards win)
+## Getting there
 
 | Leg | Mode | Notes |
 |---|---|---|
-| Jinju / Suncheon / western Busan belt → **Hadong** | Intercity bus | Multi-leg possible; **terminal boards** beat blog memories |
-| Hadong Terminal → Hwagae / tea museum belt | Local bus / taxi | Save Hwagae + museum pins morning-of; winter daylight is short |
+| Jinju / Suncheon / western Busan area → **Hadong** | Intercity bus | Multi-leg possible; **terminal boards** beat blog memories |
+| Hadong Terminal → Hwagae / tea museum cluster | Local bus / taxi | Save Hwagae + museum spots morning-of; winter daylight is short |
 | Optional river plain (pine forest / town) | Local hop | Do this **or** Hwagae deep — stacking both without a car is ambitious |
 | Return | Reverse | Build **early** return buffer; last coaches thin out |
 
-Municipal tourism lists **Hadong / Hwagae / Jingyo** terminal pages under traffic guides — open those the morning you move rather than freezing one PDF timetable here.
+Municipal tourism lists **Hadong / Hwagae / Jingyo** terminal pages under traffic guides — check those the morning you travel rather than trusting a timetable frozen into this page.
 
 ## Maps
 - Town: [Naver 하동](https://map.naver.com/v5/search/%ED%95%98%EB%8F%99) · [Google Hadong Bus Terminal](https://www.google.com/maps/search/?api=1&query=Hadong+Bus+Terminal)
@@ -56,18 +56,18 @@ Municipal tourism lists **Hadong / Hwagae / Jingyo** terminal pages under traffi
 - Tea center: [Google Hadong Tea Museum](https://www.google.com/maps/search/?api=1&query=Hadong+Tea+Museum)
 - River: [Google Seomjin River Hadong](https://www.google.com/maps/search/?api=1&query=Seomjin+River+Hadong) · pine park search [Naver 하동송림](https://map.naver.com/v5/search/%ED%95%98%EB%8F%99%EC%86%A1%EB%A6%BC)
 
-## Hourly outline (tea-forward day)
+## Hour-by-hour plan (tea-forward day)
 
 | Time | Plan |
 |---|---|
 | Morning | Arrive Hadong; taxi/bus toward Hwagae |
 | Late morning | Tea Cultural Center / museum block (check Monday closure) |
-| Midday | Hwagae Market walk + simple lunch via open pins |
+| Midday | Hwagae Market walk + simple lunch via open spots |
 | Afternoon | Short tea-field viewpoint walk **or** return toward Seomjin pine edge if energy remains |
 | Late afternoon | Begin return toward Hadong lodging or Jinju base before dark |
 
-## Food method (no invented “best matcha cafe” list)
-Hadong municipal pages list **food categories** (green-tea cold noodles, river eel, marsh clam soups, etc.) without forcing one shop name into this guide.
+## Where to eat
+Hadong municipal pages list **food categories** (green-tea cold noodles, river eel, marsh clam soups, etc.) without pushing one shop name into this guide.
 
 | Zone | How to choose |
 |---|---|
@@ -77,19 +77,19 @@ Hadong municipal pages list **food categories** (green-tea cold noodles, river e
 
 If a cafe inside the tea center is open, treat it as **on-site convenience**, not a ranked review.
 
-## Hub stay honesty
+## Where to stay
 - **Hadong lodging works** → sleep here; roam Hwagae and river edges.
-- **Thin dates / full inns** → **Jinju** is the practical lodging-rich fallback, then day-bus in.
-- **Busan same-day** is possible only as a long grind — we do **not** recommend it as the default frame.
+- **Thin dates / full inns** → **Jinju** is the practical hotel-rich fallback, then day-bus in.
+- **a day trip from Busan** is possible only as a long grind — we do **not** recommend it as the default frame.
 
-## Manners
+## Manners and safety
 - Tea fields are working landscapes — stay on public paths; no trampling rows for photos.
 - Jirisan fringe weather flips fast; pack a shell even on “clear” apps.
 - **1330** for English help; municipal tourist lines above for Korean-first detail.
 
 ## Pair with
-- West Namdo contrast: [Mokpo hub stay](/posts/mokpo-hub-stay/)
-- Later foothill days can branch from Hadong/Gurye/Namwon when sources are ready — not forced into this single day.
+- West Namdo contrast: [Mokpo base](/posts/mokpo-hub-stay/)
+- Later foothill days can branch from Hadong/Gurye/Namwon when sources are ready — not crammed into this single day.
 
 ## Sources note
 Hours and addresses paraphrased from VisitKorea Hadong Tea Cultural Center materials and Hadong-gun tourism public pages on **2026-11-25**. Programs and last buses change — reconfirm morning-of.

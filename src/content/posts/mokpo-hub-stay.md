@@ -1,6 +1,6 @@
 ---
-title: "Mokpo as a stay hub — station tables, harbor maps, not a Busan same-day"
-description: "Treat Mokpo as the lodging base for west Jeolla coast: rail/coach arrival patterns, in-city maps, and honest day-trip radius (Jindo/Haenam) without forcing a Busan return."
+title: "Mokpo as a stay hub — station tables, harbor maps, not a day trip from Busan"
+description: "Mokpo as the place to sleep on the west Jeolla coast: how to arrive by rail or coach, what sits inside the walkable centre, and a realistic day radius to Jindo and Haenam."
 pubDate: 2026-11-25
 updatedDate: 2026-11-25
 draft: false
@@ -18,9 +18,9 @@ koUrl: "https://blog.sigorhaus.com/mokpo-hub-stay-transit/"
 
 *Illustration (AI): port city under a low mountain at dusk — not a photograph.*
 
-**Hub stay: Mokpo** · **Car:** no · **Airport note:** Muan (MWX) → ground transfer into Mokpo · **Not:** Busan same-day sightseeing
+**Stay:** Mokpo · **Car:** no · **Airport note:** Muan (MWX) → ground transfer into Mokpo · **Not:** a day trip from Busan
 
-Mokpo is a **lodging-rich port city** on the west Jeolla coast. Stay here and move nearby. Do not burn a full day on a rushed Busan round trip just to “check” the harbor.
+Mokpo is a **hotel-rich port city** on the west Jeolla coast. Stay here and move nearby. Do not burn a full day on a rushed Busan round trip just to “check” the harbor.
 
 ## Who it is for
 - Travelers entering west Jeolla by KTX/SRT or express coach
@@ -30,22 +30,22 @@ Mokpo is a **lodging-rich port city** on the west Jeolla coast. Stay here and mo
 ## Why Mokpo is the hub (not a satellite)
 City tourism materials treat Mokpo as a **walkable cluster**: Yudalsan, modern-history streets, North Port cable, Gatbawi sea walk, markets. Hotels and stations sit inside that cluster. That is the opposite of a thin-lodging satellite that forces you back to another metro every night.
 
-## Arrival table (patterns — reconfirm same day)
+## Getting there
 
 | Leg | Mode | Notes |
 |---|---|---|
-| Seoul area → **Mokpo Station** | KTX/SRT class | Public course examples often land in a **~2–2.5 h** band from Yongsan/Suseo-class gates — **board times change** |
+| Seoul area → **Mokpo Station** | KTX/SRT | Public course examples often land in a **~2–2.5 h** band from Yongsan/Suseo-side terminals — **timetables change** |
 | Seoul area → **Mokpo Bus Terminal** | Express / intercity coach | Multi-hour; use terminal inquiry boards the morning you go |
 | **MWX** (Muan) → Mokpo | Airport bus / taxi | Build buffer; you do not walk out of the terminal into the harbor |
-| Station or terminal → hotel | Taxi / city bus | Save the hotel pin the night before |
+| Station or terminal → hotel | Taxi / city bus | Save the hotel the night before |
 | Busan → Mokpo | Long coach or rail | Treat as a **relocation day**, not a sightseeing day |
-| Mokpo → Jindo / Haenam | Day coach / local links | Return to the **Mokpo bed** unless you planned an honest overnight |
+| Mokpo → Jindo / Haenam | Day coach / local links | Return to **Mokpo for the night** unless you planned a proper overnight |
 
-## Maps (hub + harbor + food method zone)
+## Maps
 - Hub rail: [Google Mokpo Station](https://www.google.com/maps/search/?api=1&query=Mokpo+Station)
 - Hub coach: [Google Mokpo Bus Terminal](https://www.google.com/maps/search/?api=1&query=Mokpo+Bus+Terminal)
 - Harbor / Yudalsan cluster: [Naver 유달산](https://map.naver.com/v5/search/%EC%9C%A0%EB%8B%AC%EC%82%B0) · [Google Yudalsan Mokpo](https://www.google.com/maps/search/?api=1&query=Yudalsan+Mokpo)
-- Food-search belt: [Naver 목포 원도심](https://map.naver.com/v5/search/%EB%AA%A9%ED%8F%AC%20%EC%9B%90%EB%8F%84%EC%8B%AC) · [Naver 목포종합수산시장](https://map.naver.com/v5/search/%EB%AA%A9%ED%8F%AC%EC%A2%85%ED%95%A9%EC%88%98%EC%82%B0%EC%8B%9C%EC%9E%A5)
+- Food area: [Naver 목포 원도심](https://map.naver.com/v5/search/%EB%AA%A9%ED%8F%AC%20%EC%9B%90%EB%8F%84%EC%8B%AC) · [Naver 목포종합수산시장](https://map.naver.com/v5/search/%EB%AA%A9%ED%8F%AC%EC%A2%85%ED%95%A9%EC%88%98%EC%82%B0%EC%8B%9C%EC%9E%A5)
 
 ## What to do from this hub (index)
 1. **In-city half-days:** Yudalsan + modern history street; marine cable to Gohado; Gatbawi + skywalk evening (separate deep pieces on this site).
@@ -53,28 +53,28 @@ City tourism materials treat Mokpo as a **walkable cluster**: Yudalsan, modern-h
 3. **Day radius:** Jindo, Haenam Usuyeong — return to Mokpo unless lodging is intentionally elsewhere.
 4. **Ferries / weather holds:** only with same-day timetable proof; west-coast wind cancels plans without apology.
 
-## Soft first-day hourly outline
+## First day, hour by hour
 
 | Time | Plan |
 |---|---|
 | Morning | Arrive station/terminal; hotel drop; short rest |
 | Late morning | One low-stress walk block (history street **or** Yudalsan foot of the hill) |
-| Lunch | Map method near old downtown / market edges |
+| Lunch | Search the map near old downtown / market edges |
 | Afternoon | Either cable–Gohado **or** rest + laundry — do not stack both with jet lag |
 | Evening | Harbor lights or Gatbawi walk if wind is kind; early sleep |
 
-## Food method (no invented shops)
-We do **not** invent bakery rankings or “must” restaurants here.
+## Where to eat
+We do **not** make up bakery rankings or “must” restaurants here.
 
 | Zone | How to choose |
 |---|---|
 | Old downtown / Sihwa edges | High turnover; save 2–3 open places day-of |
-| Fish market belt | Good for simple bowls; check closing hours early |
+| Fish market area | Good for simple bowls; check closing hours early |
 | Hotel corridor | Indoor fallback when wind is harsh |
 
 Call ahead only when language allows. Freeze no ranking.
 
-## Manners
+## Manners and safety
 - Coastal wind and stairs on Yudalsan — layers, non-slip shoes.
 - National-park manners on island legs later in the trip.
 - Korea Travel Hotline **1330** for English help.

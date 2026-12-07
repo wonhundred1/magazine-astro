@@ -1,6 +1,6 @@
 ---
 title: "Mokpo Marine Cable Car & Gohado — stay in Mokpo, sunset buffers, multi-maps"
-description: "In-city Mokpo lodging base: North Port–Yudalsan–Gohado marine cable (about 3.23 km), verified fare bands, observatory walk, hourly plan, and food-search method."
+description: "Mokpo's North Port cable car to Gohado, 3.23 km over the water: fares, the Yudalsan observatory walk, and an in-city evening plan."
 pubDate: 2026-11-25
 updatedDate: 2026-11-25
 draft: false
@@ -18,7 +18,7 @@ koUrl: "https://blog.sigorhaus.com/mokpo-marine-cable-gohado-transit/"
 
 *Illustration (AI): long sea cable cabins over islands at golden hour — not a photograph.*
 
-**Hub stay: Mokpo** (in-city) · **Car:** no · **Mode:** half-day to full day from the hotel
+**Stay:** Mokpo (in-city) · **Car:** no · **Mode:** half-day to full day from the hotel
 
 Public operator and city materials describe Korea’s **longest marine cable** run: about **3.23 km**, **North Port → Yudalsan bend → Gohado** (a bent line over city hill and open water).
 
@@ -32,12 +32,12 @@ Public operator and city materials describe Korea’s **longest marine cable** r
 | Item | Public listing |
 |---|---|
 | Route idea | Bukhang (North Port) · Yudalsan · Gohado |
-| Length class | **3.23 km** marine + hill line |
-| Typical hours band | City/operator materials commonly show **09:00–20:00** class days — **today’s board can differ**; weather can cut early with little notice |
+| Length | **3.23 km** marine + hill line |
+| Typical hours band | City/operator materials commonly show **09:00–20:00** days — **today’s notice can differ**; weather can cut early with little notice |
 | Ticketing cutoff | Operator: tickets stop **1 hour before** end of operation |
 | Inquiry | **061-244-2600** (operator footer) · [mmcablecar.com](http://www.mmcablecar.com/) |
 
-### Fare board (operator table — reconfirm at window)
+### Fare notice (operator table — reconfirm at window)
 
 | Cabin | Round-trip adult | Round-trip child | One-way adult | One-way child |
 |---|---:|---:|---:|---:|
@@ -49,38 +49,38 @@ Stations (operator):
 - **Yudalsan:** no private-car approach / no parking noted
 - **Gohado:** 186 Gohadoan-gil, Mokpo (parking noted)
 
-Always prefer the **live board** over this table if they disagree the day you go.
+Always prefer the **live departure notice** over this table if they disagree the day you go.
 
-## Transit table (from a Mokpo hotel)
+## Getting there
 
 | Leg | Mode | Notes |
 |---|---|---|
-| Hotel → North Port station | City bus / taxi | Kakao/Naver day-of; save North Port cable station pin |
-| North Port ↔ Yudalsan ↔ Gohado | Marine cable | Segment choice; operator marketing often cites a **~40 min** class round experience — **field time wins** |
-| Gohado station → observatory walk | Foot | VisitKorea-style notes often put the walk in a **10–15 min** class — wear shoes for wind |
+| Hotel → North Port station | City bus / taxi | Kakao/Naver day-of; save the North Port cable station |
+| North Port ↔ Yudalsan ↔ Gohado | Marine cable | Segment choice; operator marketing often cites a **~40 min** round experience — **the clock in the field decides** |
+| Gohado station → observatory walk | Foot | VisitKorea-style notes often put the walk in a **10–15 min** — wear shoes for wind |
 | Return | Cable reverse + city hop | Do **not** cut sunset to the absolute last cabin |
 
 ## Maps
 - Cable search: [Google Mokpo Marine Cable Car](https://www.google.com/maps/search/?api=1&query=Mokpo+Marine+Cable+Car)
 - Gohado side: [Google Gohado Observatory Mokpo](https://www.google.com/maps/search/?api=1&query=Gohado+Observatory+Mokpo)
-- North Port food belt: [Naver 목포 북항](https://map.naver.com/v5/search/%EB%AA%A9%ED%8F%AC%20%EB%B6%81%ED%95%AD)
-- Hub stay pin: [Google Mokpo Station](https://www.google.com/maps/search/?api=1&query=Mokpo+Station)
+- North Port food area: [Naver 목포 북항](https://map.naver.com/v5/search/%EB%AA%A9%ED%8F%AC%20%EB%B6%81%ED%95%AD)
+- Base save: [Google Mokpo Station](https://www.google.com/maps/search/?api=1&query=Mokpo+Station)
 
-## Hourly outline
+## Hour-by-hour plan
 
 | Time | Plan |
 |---|---|
 | 10:00–11:00 | Hotel → North Port; tickets (remember the 1-hour cutoff rule later) |
 | 11:00–13:00 | Cable + Gohado walk / viewpoint |
-| 13:00–14:30 | Lunch via map method near port or old downtown |
-| 14:30–16:30 | Optional Yudalsan footpaths or modern-history street (do not force if wind is mean) |
+| 13:00–14:30 | Lunch: search the map near port or old downtown |
+| 14:30–16:30 | Optional Yudalsan footpaths or modern-history street (do not cram if wind is mean) |
 | 16:30–18:00 | Second cable or waterfront light if hours and energy allow |
 
-## Food method (no invented shops)
+## Where to eat
 
 | Zone | How to choose |
 |---|---|
-| North Port edges | Quick meals after landing; check open pins only |
+| North Port edges | Quick meals after landing; check open spots only |
 | Old downtown | Better indoor density if you taxi one hop |
 | Hotel area | Backup when you are cold and done |
 
