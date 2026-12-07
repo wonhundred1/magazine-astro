@@ -12,7 +12,7 @@ sources:
   - "Korail KTX patterns Daejeon Station to Gyeongju / other GS legs (reconfirm)"
   - "Daejeon Tourism / public metro notes near station and Yuseong"
 lastVerified: "2026-11-27"
-koUrl: "https://blog.sigorhaus.com/daejeon-hub-station-transit/"
+koUrl: "https://blog.sigorhaus.com/daejeon-hub-gate-transit/"
 ---
 
 ![AI illustration of a modern station plaza at dusk with buses and winter travelers](/illustrations/daejeon-hub-station.jpg)
