@@ -1,6 +1,11 @@
 ---
 import '../styles/global.css';
-const { title = 'Sigorhaus Magazine', description = 'Place with accuracy. Stories with warmth. Sources made clear.' } = Astro.props;
+const {
+  title = 'Sigorhaus Magazine',
+  description = 'Place with accuracy. Stories with warmth. Sources made clear.',
+  image = '/illustrations/maemiseong-compact.jpg',
+} = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://magazine.sigorhaus.com').toString();
 ---
 <!doctype html>
 <html lang="en">
@@ -10,8 +15,17 @@ const { title = 'Sigorhaus Magazine', description = 'Place with accuracy. Storie
     <meta name="description" content={description} />
     <meta name="generator" content={Astro.generator} />
     <meta name="google-site-verification" content="qI-cpuucg7zYE8szHQvyh1HWnVmg67oW2e_CbV4-POU" />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={new URL(image, Astro.site ?? 'https://magazine.sigorhaus.com').toString()} />
+    <meta property="og:site_name" content="Sigorhaus Magazine" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/png" href="/favicon-sigorhaus.png" sizes="64x64" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="sitemap" href="/sitemap.xml" />
     <title>{title}</title>
   </head>
   <body>
