@@ -18,7 +18,7 @@ koUrl: "https://blog.sigorhaus.com/daegu-buncheon-santa-train-transit/"
 
 *Illustration (AI): snowy station lights and a red train silhouette — not a photograph.*
 
-**Stay:** Daegu · **Car:** no · **Product:** the **train + village window** · **Not:** a day trip from Busan
+**Stay:** Daegu · **Car:** no · **What it is:** the train-plus-village window · **Not:** a day trip from Busan
 
 Buncheon’s Santa station is a **winter rail trip**. Sleep in **Daegu** (hotel-rich metro), ride the tourist/theme trains that actually stop at Buncheon, walk the village, ride back. Do not make up a Busan dawn departure.
 

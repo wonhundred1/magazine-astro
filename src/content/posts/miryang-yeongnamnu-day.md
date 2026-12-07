@@ -54,7 +54,7 @@ lastVerified: "2026-12-05"
 1. **Yeongnamnu main pavilion** — Miryang tourism: **09:00–18:00**, **free**, year-round, office **+82-55-359-5590**; VisitKorea inquiry **1330** / **+82-55-356-1355**. River cliff view toward Sammun riverside park across the water
 2. **Annex / station area** — VisitKorea lists Neungpagak, Chimnyugak, Sajumun, Iljumun, and Cheonjingung in the pavilion area; treat names as orientation spots, not a crammed checklist race
 3. **Calligraphy plaques / stone flower courtyard** — Joseon-era hanging boards and carved courtyard details; quiet shoes-off rules if floors open that day
-4. **Honesty split** — this is a **downtown Miryang pavilion day**. **Miryang Eoreumgol** (얼음골) is a different mountain/geology angle farther from the station; do not paste Eoreumgol hours or cable-car tickets into this plan
+4. **Two different days** — this is a **downtown Miryang pavilion day**. **Miryang Eoreumgol** (얼음골) is a different mountain/geology angle farther from the station; do not paste Eoreumgol hours or cable-car tickets into this plan
 5. Optional same-day add only if train timing allows: short riverside walk below the cliff — never cram a second county attraction after a late return rail
 
 ## Maps
