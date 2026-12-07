@@ -86,7 +86,7 @@ We do **not** make up restaurant names here. Use clusters that public tourism pa
 ## Manners and safety
 - National park / coastal island manners: pack out trash; stay on paths.
 - Wind on the breakwater can be strong — secure hats; watch kids near edges.
-- Tourism info patterns: Odongdo-related city lines around **+82-61-659-1822** / guide posts near **+82-61-659-5708** (confirm on yeosu.go.kr).
+- Tourism inquiry: Odongdo-related city lines around **+82-61-659-1822** / guide posts near **+82-61-659-5708** (confirm on yeosu.go.kr).
 - 1330 Korea Travel Hotline for English help.
 
 ## Pair with

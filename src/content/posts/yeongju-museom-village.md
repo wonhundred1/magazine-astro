@@ -8,7 +8,7 @@ region: Yeongju
 tags: ["gyeongsang", "yeongju", "museom", "hub-stay", "public-transit", "day-trip"]
 sources:
   - "Yeongju-si culture tourism — Museom Village (Sudo-ri) national folk heritage overview"
-  - "Yeongju city bus public patterns — local routes toward Museom; weekend tourist-bus notes (reconfirm)"
+  - "Yeongju city bus public listings — local routes toward Museom; weekend tourist-bus notes (reconfirm)"
   - "VisitKorea / heritage summaries of Museom single-log bridge landscape"
 lastVerified: "2026-11-26"
 koUrl: "https://blog.sigorhaus.com/yeongju-museom-village-transit/"
@@ -46,7 +46,7 @@ Museom is the **water-island village** south of Yeongju: a free outdoor heritage
 | Rail into **Yeongju Station** | KTX-Ieum / ITX / Mugunghwa | Soft landing for the inland spine |
 | Hotel → Yeongju Passenger / Terminal / Station stops | Walk / taxi | Confirm which stop your Museom bus actually uses |
 | Yeongju → Museom | Local bus (commonly discussed **no. 20** toward Munsu) | **Few trips/day** — screenshot the same-day city PDF or app |
-| Weekend boost | Tourist-style buses (public notes cite **28-2** weekend patterns linking station/terminal ↔ Museom) | **Weekend/holiday only** on many writeups — verify Yeongju passenger info |
+| Weekend boost | Tourist-style buses (public notes cite **28-2** weekend service linking station/terminal ↔ Museom) | **Weekend/holiday only** on many writeups — verify Yeongju passenger info |
 | Inside / bridge | Walk | Allow 1.5–3 h without rushing |
 | Return | Reverse bus | Miss it and taxis get expensive in thin evening service |
 

@@ -31,7 +31,7 @@ Maemiseong is a **personal construction opened to visitors** — free entry wall
 
 | Spot | Anchors |
 |---|---|
-| **Maemiseong** | Jangmok / Sibang area, Geoje · free outdoor walls · low railings — watch kids · tourism desk patterns **+82-55-639-4178** |
+| **Maemiseong** | Jangmok / Sibang area, Geoje · free outdoor walls · low railings — watch kids · tourism inquiry **+82-55-639-4178** |
 | **Bokhang village lanes** | Walk 5-10 min from Daekeum- stops |
 | **Cafe Sibang-ri (Maemiseong)** | VisitKorea-listed branch · address **1216 Okpodaecheop-ro, Jangmok-myeon** · ocean/bridge views · hours often shown ~10:00-22:00 — **reconfirm** |
 | **Other Sibang cafes** | Large waterfront and hillside cafes appear on maps — verify open shutters; not a fixed ranking |

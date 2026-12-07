@@ -31,7 +31,7 @@ Tongdosa is the **pine-path temple** you can reach most easily from Busan’s no
 
 | Spot | Anchors |
 |---|---|
-| **Tongdosa** | Yangsan Habuk · tongdosa.or.kr · open **08:30-17:30** · **entry free** (from 2023-05-04) · dawn chant from ~04:00 when joining · desk patterns **055-382-7182** |
+| **Tongdosa** | Yangsan Habuk · tongdosa.or.kr · open **08:30-17:30** · **entry free** (from 2023-05-04) · dawn chant from ~04:00 when joining · inquiry **055-382-7182** |
 | **Parking (if car)** | Official bands: compact 3000 KRW / mid 6000 / large 15000 — ignore if on bus |
 | **UNESCO context** | Mountain monasteries (Sansa) listing — cultural framing, not a ticket tier |
 | **Seongbo Museum** | On-site Buddhist museum · public winter hours often **09:30-16:30** with earlier last entry · **Monday closed** — **reconfirm museum site** (2026 renovation notices appear) |

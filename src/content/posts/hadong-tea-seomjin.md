@@ -35,7 +35,7 @@ Hadong sits in inland Namhae — wild tea slopes, **Hwagae**, and the **Seomjin*
 | **Hwagae Market** | Traditional market at Seomjin/Hwagae stream meeting · VisitKorea hours **09:00–18:00**, daily · tea shops + regional produce · + spots on tour.hadong.go.kr |
 | **Tea field / Hwagae dongcheon area** | Municipal “ten views” include wild tea fields and Seomjin lookouts — treat as **landscape walks**, not a single ticket station |
 | **Hadong Pine Forest Park** | Seomjin + pine + sand edge near Hadong-eup (VisitKorea nearby list) — open-year orientation; confirm any local notices |
-| **Inquiry** | Hadong culture/tourism **055-880-2375** · tourist call center **1588-3186** · Hwagae info patterns around **055-883-5722** |
+| **Inquiry** | Hadong culture/tourism **055-880-2375** · tourist call center **1588-3186** · Hwagae inquiry around **055-883-5722** |
 
 Tea **experience programs** (etiquette, harvest-season picking) are often **reservation-only** — do not assume walk-in English-language sessions in November.
 

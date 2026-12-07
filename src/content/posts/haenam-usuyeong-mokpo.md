@@ -33,7 +33,7 @@ Usuyeong is the **Haenam-side Myeongnyang** day: free outdoor park, battle memor
 
 | Spot | Anchors |
 |---|---|
-| **Usuyeong Tourist Site** | Munnae-myeon, Haenam · VisitKorea / county tourism: Myeongnyang memorial park · **09:00–18:00** day window · **free entry** (open-tourism notes) · desk patterns **061-530-5541** / tourism **061-532-1330** |
+| **Usuyeong Tourist Site** | Munnae-myeon, Haenam · VisitKorea / county tourism: Myeongnyang memorial park · **09:00–18:00** day window · **free entry** (open-tourism notes) · inquiry **061-530-5541** / tourism **061-532-1330** |
 | **Myeongnyang naval history exhibition** | Turtle-ship-shaped museum block inside the park area — elevators/ramps noted on open-tourism pages |
 | **Skywalk / overlook** | County lists a skywalk inside the Usuyeong cluster — treat as outdoor wind exposure |
 | **Myeongnyang Maritime Cable Car** | Haenam station: **Gwangwang leisure-ro 12-20**, Munnae · inquiry **061-535-9900** · ~1 km over Uldolmok · public fare boards commonly list **general cabin adult round-trip ~₩15,000** / crystal higher · weekday open often **10:00–18:00** (ticket cut ~**17:30**); weekend open often **09:30** — **the operator page is the one to trust; wind stops service** |

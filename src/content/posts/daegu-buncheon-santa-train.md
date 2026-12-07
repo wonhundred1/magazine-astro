@@ -7,7 +7,7 @@ draft: false
 region: Bonghwa
 tags: ["gyeongsang", "daegu-hub", "buncheon", "santa-train", "korail", "winter", "event"]
 sources:
-  - "Bonghwa festival public-data / foundation contact patterns — winter Buncheon Santa Village window"
+  - "Bonghwa festival public-data / foundation inquiry — winter Buncheon Santa Village window"
   - "Korail theme-train public timetables — Baekdudaegan Gorge Train & East Sea Santa Train stop patterns at Buncheon (reconfirm live)"
   - "Bonghwa-gun tourism / Buncheon Santa Village standing attraction notes"
 lastVerified: "2026-11-26"
@@ -27,7 +27,7 @@ Buncheon’s Santa station is a **winter rail trip**. Sleep in **Daegu** (hotel-
 - Travelers willing to **book Korail theme seats early** and reconfirm the morning-of
 - People who accept that some on-site experiences stay “announced later” until the foundation posts fees
 
-## Event & place facts (public patterns — 2026-11-26)
+## Event & place facts (public listings — 2026-11-26)
 
 | Item | Anchor |
 |---|---|
@@ -86,4 +86,4 @@ If your ticket only gives a short dwell, **one** village loop beats racing paid 
 - **1330** · foundation **054-674-3053** · Korail app for disruptions.
 
 ## Sources note
-Festival window paraphrased from public Bonghwa festival dataset / foundation contact patterns; train examples from Korail theme-train public pages (checked late Nov 2026). **Reconfirm seats, dwell times, and on-site fees the week you go.**
+Festival window paraphrased from public Bonghwa festival dataset / foundation inquiry; train examples from Korail theme-train public pages (checked late Nov 2026). **Reconfirm seats, dwell times, and on-site fees the week you go.**
