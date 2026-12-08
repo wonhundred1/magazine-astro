@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { adsense, adsenseEnabled } from '../data/monetization';
 const {
   title = 'Sigorhaus Magazine',
   description = 'Place with accuracy. Stories with warmth. Sources made clear.',
@@ -15,6 +16,15 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://magazine.si
     <meta name="description" content={description} />
     <meta name="generator" content={Astro.generator} />
     <meta name="google-site-verification" content="qI-cpuucg7zYE8szHQvyh1HWnVmg67oW2e_CbV4-POU" />
+    {adsenseEnabled && <meta name="google-adsense-account" content={adsense.client} />}
+    {adsenseEnabled && (
+      <script
+        is:inline
+        async
+        src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsense.client}`}
+        crossorigin="anonymous"
+      ></script>
+    )}
     <link rel="canonical" href={canonical} />
     <meta property="og:type" content="article" />
     <meta property="og:title" content={title} />
@@ -48,6 +58,9 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://magazine.si
         <a href="https://sigorhaus.com/en/">sigorhaus.com/en</a>
         · <a href="/">Magazine home</a>
         · <a href="https://blog.sigorhaus.com/">Korean blog</a>
+        · <a href="/about/">About</a>
+        · <a href="/privacy/">Privacy &amp; disclosure</a>
+        · <a href="/contact/">Contact</a>
         · <a href="mailto:sigorhaus@gmail.com">sigorhaus@gmail.com</a>
       </p>
     </footer>
