@@ -1,0 +1,43 @@
+---
+import { disclosure, offersForRegion } from '../data/monetization';
+
+interface Props {
+  region: string;
+  /** 'note' sits at the top of the article, 'box' after the body. */
+  variant?: 'note' | 'box';
+}
+
+const { region, variant = 'box' } = Astro.props;
+const offers = offersForRegion(region);
+---
+
+{offers.length > 0 && variant === 'note' && (
+  <p class="aff-note">
+    <strong>Affiliate disclosure:</strong> {disclosure.en}
+  </p>
+)}
+
+{offers.length > 0 && variant === 'box' && (
+  <aside class="aff-box" aria-label="Booking links">
+    <p class="aff-box__eyebrow">Planning this trip</p>
+    <p class="aff-box__disclosure">{disclosure.short}</p>
+    <ul class="aff-box__list">
+      {offers.map((offer) => (
+        <li>
+          <a
+            class="aff-box__link"
+            href={offer.url}
+            target="_blank"
+            rel="sponsored nofollow noopener"
+          >
+            {offer.label} →
+          </a>
+          <span class="aff-box__network">{offer.network}</span>
+        </li>
+      ))}
+    </ul>
+    <p class="aff-box__small">
+      {disclosure.en}
+    </p>
+  </aside>
+)}

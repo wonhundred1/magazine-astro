@@ -168,3 +168,78 @@ main img {
   max-width: 100%;
   overflow-x: auto;
 }
+/* --- advertising & affiliate (see src/data/monetization.ts) --- */
+.ad-slot {
+  margin: 2rem 0;
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.ad-slot__label {
+  margin: 0 0 0.5rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.article .aff-note {
+  margin: 1.25rem 0 0;
+  padding: 0.85rem 1rem;
+  background: #fff7ea;
+  border-left: 4px solid var(--accent);
+  font-size: 0.95rem;
+}
+
+.aff-box {
+  margin: 2.25rem 0 1rem;
+  padding: 1.25rem 1.4rem 1.4rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.aff-box__eyebrow {
+  margin: 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.article .aff-box__disclosure {
+  margin: 0.35rem 0 0.9rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.aff-box__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+.aff-box__list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  border-top: 1px solid var(--line);
+  padding-top: 0.6rem;
+}
+.aff-box__list li:first-child { border-top: none; padding-top: 0; }
+.aff-box__link {
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent);
+}
+.aff-box__link:hover { color: var(--ink); }
+.aff-box__network {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.article .aff-box__small {
+  margin: 1rem 0 0;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--muted);
+}

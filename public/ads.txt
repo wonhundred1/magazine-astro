@@ -1,0 +1,4 @@
+# ads.txt for magazine.sigorhaus.com
+# Publisher id is the AdSense account that already serves bowani.tistory.com.
+# Replace the line below if this site is reviewed under a different AdSense account.
+google.com, pub-1164265543802641, DIRECT, f08c47fec0942fa0
