@@ -84,3 +84,43 @@ No “secret bakery” claims without same-week verification.
 ## Pair with
 - Longer Gyeongsang east coast: Pohang Homigot winter guide in this batch — **not** the same day.
 - Shorter Busan-hub loops remain better if you only have a half day.
+
+## Fares, and why the temple is free
+
+Gyeongju is the cheapest of the long day trips from Busan, and the temple itself stopped charging admission years ago.
+
+| Leg | Mode | Fare (per person) | Time / frequency |
+|---|---|---|---|
+| Busan Seobu (Sasang) → Gyeongju | Intercity coach, premium | 10,300 won | About 1 hour, roughly 20 a day (07:00–20:00) |
+| Gyeongju terminal → Bulguksa | City bus 10 / 11 series | Local fare | 30–40 minutes |
+| Bulguksa admission | — | Free since 4 May 2023 | Last entry 17:00 from November to January |
+| Bulguksa museum | Separate ticket | 2,000 won adult | Closes earlier than the temple grounds |
+| Donggung Palace and Wolji | Night ticket | 3,000 won | Ticket window closes 21:30 |
+
+Two people on the premium coach pay 41,200 won for the round trip, which leaves the day's budget to food and the night stop. Weekend seats on this corridor go early; for a holiday, book the outbound before you book anything else.
+
+## Adding the night, or not
+
+The gap between a day trip and an overnight is one ticket window. If you want Wolji under lights, the 21:30 ticket cutoff means leaving Bulguksa by mid-afternoon and eating early, and a city hotel removes the last-coach anxiety entirely.
+
+| Band (2 people, 1 night) | Type | Location | Note |
+|---|---|---|---|
+| 30,000–50,000 won | Guesthouse, motel | Gyeongju Station / terminal | Best for the night walk |
+| Around 80,000 won | Business hotel | Hwangnidan-gil outskirts, downtown | Check parking and breakfast |
+| Around 150,000 won | Hotel, resort | Bomun lake district | Quiet, but a taxi to downtown |
+
+For a night plan, downtown is the correct choice: Bomun has better rooms, but you pay two taxi fares to Wolji and face a queue after the last bus.
+
+## A winter order that fits the light
+
+| Time | Move | Note |
+|---|---|---|
+| 08:00–09:00 | Sasang → Gyeongju | On weekends take the 07:00 hour |
+| 09:00–09:30 | Terminal → hotel bag drop | Then bus 10/11 toward Bulguksa |
+| 10:00–12:30 | Bulguksa | No admission fee; museum 2,000 won |
+| 14:00–15:00 | Check in | Hwangnidan-gil after check-in, not before |
+| 17:30–21:30 | Woljeonggyo → Cheomseongdae → Wolji | Wolji ticket window shuts at 21:30 |
+
+Winter light is gone by 17:00, so the temple has to be a morning stop. Bulguksa in snow is worth the early alarm; Hwangnidan-gil cafés queue from about 16:00, which is another reason to walk that street before the night circuit rather than after.
+
+**Verification scope, 9 December 2026:** the free temple admission dates from 4 May 2023 and the 17:00 winter last entry is the temple's own notice; the museum charges separately. Seobu–Gyeongju fares and the 20-a-day frequency are booking-lookup values from this date. Photography rules inside the temple grounds follow signage, and the [downtown night walk piece](/posts/gyeongju-downtown-night-walk/) covers the Wolji circuit in detail.

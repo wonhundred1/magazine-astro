@@ -91,3 +91,36 @@ No made-up “best light-festival café.”
 
 ## Sources note
 Dates, free entry, 16:00–21:00 window, and lights-to-Jan-17 note paraphrased from Hampyeong Festival Foundation and VisitKorea festival detail **2026-11-26**.
+
+## Dates, hours and what stays lit
+
+The 2026 Hampyeong Winter Light Festival runs 18–31 December for 14 days, 16:00–21:00 daily, at Hampyeong Expo Park and the town centre. Entry is free, and the landscape lighting stays on until 17 January 2027 even after the programme ends.
+
+| Item | Detail |
+|---|---|
+| Dates | 18–31 December 2026 (14 days) |
+| Hours | 16:00–21:00 |
+| Venue | Expo Park and Hampyeong town streets |
+| Entry | Free |
+| Lights kept on | Until 17 January 2027 |
+| Contact | Hampyeong Festival Tourism Foundation 061-320-2247 |
+
+The centrepiece is the light structures on the main plaza and the large tree on the lawn, with a light street through the town. The park is wide enough that walking from gate to far end takes over 40 minutes, and standing in winter wind that long makes gloves and hand warmers effectively mandatory.
+
+## The 20:05 coach is the whole plan
+
+| Leg | Fare (per person) | Time / frequency |
+|---|---|---|
+| Gwangju U-Square → Hampyeong | 4,500 won (premium 5,800 won) | 30–35 minutes, 14–15 a day |
+| First and last coach | — | 07:10 and 20:05 |
+| Hampyeong terminal → Expo Park | Walk / taxi | 15–20 minutes on foot |
+
+Miss the 20:05 and there is no bus back to Gwangju that night. Since the festival closes at 21:00, anyone travelling by public transport has to leave the park before 19:30; staying to the end means a taxi to Gwangju with a long post-closing wait. By car, the car park empties through one exit and jams between 21:00 and 21:30 — better to take a last look at 20:40 and drive out early.
+
+Crowds peak on opening day and on weekends at 18:00–19:00. Weekday 16:00–17:00 is nearly empty and good for photographs, though the lights are not fully on yet.
+
+## Getting in without a wrong turn
+
+The walk from Hampyeong terminal to Expo Park takes 15–20 minutes but looks shorter on a map because the county office junction forces a wide detour; follow the main road toward the county office and the park gate appears. Eat in the town first rather than at park booths, because town kitchens also queue after 19:00. Rain makes the paving slippery and improves the reflections; snow closes parts of the internal walking route.
+
+**Verification scope, 9 December 2026:** dates, hours, free entry and the retained-lighting date come from the national regional festival listing and the Hampyeong foundation; fares and the 14–15-a-day frequency were looked up on this date, and the first and last coach times are the constraint that shapes the evening. For another free Gwangju-area night, see [Yangnim Christmas lights](/posts/yangnim-christmas-lights/).

@@ -95,3 +95,42 @@ Geoje tourism + VisitKorea Sibang-ri listing paraphrased (checked 2026-11-27). B
 - [Tongyeong Dongpirang day](/posts/tongyeong-dongpirang/)
 - [Jinhae Yeojwacheon](/posts/jinhae-yeojwacheon/)
 - [Gimhae royal tombs by BGL](/posts/gimhae-day-trip/)
+
+## Fare, bus and the one rule
+
+Maemiseong is free: a stone-and-shell structure one man built on his own land above the sea. The only house rule is that you carry your rubbish out and do not climb the walls. The day's cost is the bus and the coffee.
+
+| Leg | Mode | Fare (per person) | Time / frequency |
+|---|---|---|---|
+| Busan Hadan Station → Daekeum intersection | City bus 2000 | Standard city fare | 20–30 minute headway; reconfirm on the day |
+| Daekeum → Maemiseong | Walk 5–10 minutes | 0 won | Village lanes; slippery after rain |
+| Maemiseong entry | — | Free | Open outdoor site |
+| Sidang / Bokhang café | Espresso and cake | 6,000–9,000 won typical | Winter weekday hours can be short |
+
+Bus 2000 is the whole plan: it leaves Hadan and drops you at Daekeum, and weekend afternoon returns fill up, so fix your departure before lunch rather than after it.
+
+## A tide-and-light order
+
+Morning is the better half: 09:00–10:00 has the thinnest crowd and the softest light on the seaward face.
+
+| Time | Move | Note |
+|---|---|---|
+| 09:00–10:00 | Hadan → Daekeum on bus 2000 | Sit on the right for the bridge view |
+| 10:30–12:30 | Walls and arches | Weekend noon brings a line at the main arch |
+| 12:30–14:00 | Sidang / Bokhang café and a light meal | Judge waits by the map app's live queue |
+| 14:00–16:00 | Okpo direction, or the same corridor back | One ticket, two possible endings |
+| 16:00–18:00 | Return buffer | Weekend afternoon seats are the constraint |
+
+## Staying the night in Geoje
+
+A day trip covers Maemiseong alone; add Okpo and a night makes more sense, because the second morning has the best light.
+
+| Band (2 people, 1 night) | Type | Location | Note |
+|---|---|---|---|
+| 40,000–50,000 won | Motel, guesthouse | Gohyeon / Okpo | Walkable to the terminal; soundproofing varies |
+| Around 90,000 won | Business hotel | Central Gohyeon | Confirm parking and breakfast |
+| Around 150,000 won | Resort, hotel | Haegeumgang / Hakdong | Hard without a car |
+
+Geoje doubles in July and August and roughly halves in winter, so a winter night is good value; over the year-end, Friday and Saturday go first, so book two weeks out and plan a departure before 15:00.
+
+**Verification scope, 9 December 2026:** the 2000 bus and its headway, and café hours, are public information checked on this date and can change with the season. Maemiseong charges nothing and is private land opened to visitors, which is the reason for the carry-out rule rather than any ticket condition. For the harbour-and-market alternative, see [Tongyeong's Dongpirang lanes](/posts/tongyeong-dongpirang/).

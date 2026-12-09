@@ -86,3 +86,34 @@ Museom is the **water-island village** south of Yeongju: a free outdoor heritage
 
 ## Sources note
 Village overview paraphrased from Yeongju-si culture tourism materials; bus frequencies from public city-bus discussions (reconfirm live PDF/app). Weather can close the log bridge experience even when the village is “open.”
+
+## The bus that sets the whole day
+
+Museom Village is 30 minutes from Yeongju by bus, but only a few times a day, so the round trip dictates the schedule and everything else fills the gaps.
+
+| Leg | Mode | Fare (per person) | Time / frequency |
+|---|---|---|---|
+| Andong → Yeongju | Intercity coach | 7,800 won | 40 minutes–1 hour, 30 a day |
+| Yeongju Station → Museom Village | City bus 220 | Around 1,500 won | 28 minutes plus walking, a few times daily |
+| Museom → Yeongju | Same route | Around 1,500 won | Confirm the last bus at the terminal |
+| Two people, round trip | Bus | Around 40,000 won | — |
+
+Allow about 45 minutes door to door from Yeongju Station, because the walk from the bus stop to the village entrance adds time. Missing the return bus costs more than 20,000 won in taxi fare.
+
+## Where to stay, and the order of the day
+
+There is almost nowhere to sleep inside Museom itself, so the base is Yeongju town or Andong.
+
+| Band (1 night) | What you get | Watch for |
+|---|---|---|
+| Around 30,000 won | Motel near Yeongju Station or terminal | Easiest for the bus |
+| Around 80,000 won | Hotel twin in Yeongju town | Works with a Buseoksa or Sosuseowon day |
+| Around 150,000 won | Hanok stay or pension near Buseoksa | Hard without a car |
+
+See Museom before checking in: an hour is enough, and crossing the single-log bridge with luggage is unsafe. After check-in, eat in Yeongju town and attach Sosuseowon the next morning.
+
+## Finding the bridge
+
+The village sits inside a bend of a Nakdong tributary, so the approach is narrow and the sign at the bus stop is small. Follow the riverside path and the log bridge appears. Winter mornings freeze the bridge and the dirt lanes, which matters most with children; after snow, the car park at the entrance is slippery, so 10:00 is safer than an early start. If rain raises the water, the bridge can be closed, so check the city notice before travelling.
+
+**Verification scope, 9 December 2026:** the 7,800-won Andong–Yeongju fare and 30-a-day frequency, and the 220 bus, were looked up on this date; the returning 220 runs only a few times, and the terminal board is the final word. Museom is a lived-in village on private lanes, and the [Andong Hahoe day](/posts/andong-hahoe-day/) is the larger traditional village if you have only one such day in the region.

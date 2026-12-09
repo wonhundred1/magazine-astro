@@ -111,3 +111,18 @@ Date/place/program from **Gyeongnam official blog (gnfeel)** December 2026 pack 
 - Gyeongnam official Kakao/X — December festival zip
 - Public data festival row — Goseong Tree Festival Committee / Dongoe Plaza
 - Goseong-gun — main 055-670-2114; culture arts 055-670-2201; tourism 055-670-2806
+
+## The gap in the evening buses
+
+The Dongoe Plaza light display runs 25 November 2026 to 31 January 2027. The switch-on time is not published in public material, so check the county notice before you go.
+
+| Window | Situation | Advice |
+|---|---|---|
+| 17:00–18:00 | Families arrive right after lighting | Photograph the tree first |
+| 18:00–19:00 | Busiest at the plaza | Loop the outer sculptures |
+| After 20:00 | Empties quickly | Walk it a second time |
+| After 21:00 | Most shops shut | Eat before this |
+
+From Tongyeong the coach takes 21–23 minutes for 2,900 won, 42 or more a day, last at 21:20 — but between 19:17 and 20:35 there is a gap over an hour, so aim before 19:00 or after 20:35.
+
+**Verification scope, 9 December 2026:** the 25 November 2026–31 January 2027 period comes from provincial and county event notices; the 2,900-won fare, the 21–23 minute run and the 42-a-day frequency are from the Tongyeong–Goseong timetable as consulted on this date. The unpublished switch-on time is the one detail this page cannot settle. For the neighbouring harbour, see [Tongyeong's Dongpirang](/posts/tongyeong-dongpirang/).

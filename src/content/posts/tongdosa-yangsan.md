@@ -94,3 +94,31 @@ Entry/open hours paraphrased from **tongdosa.or.kr** admission page; Yangsan tou
 - [Gimhae royal tombs by BGL](/posts/gimhae-day-trip/)
 - [Gyeongju Bulguksa day](/posts/gyeongju-bulguksa-daytrip/)
 - [Jinhae Yeojwacheon](/posts/jinhae-yeojwacheon/)
+
+## What the temple costs (almost nothing)
+
+Tongdosa charges no admission: temple cultural-heritage fees have been waived since 4 May 2023. Driving in adds a parking fee — 3,000 won for a compact car, 6,000 for a mid-size, 15,000 for a large vehicle — which public transport avoids entirely.
+
+| Leg | Mode | Fare (per person) | Time |
+|---|---|---|---|
+| Busan → Nopo Station | Metro Line 1 | 1,600 won | By zone |
+| Nopo Station → Tongdosa direction | Intercity or direct bus | Terminal tariff | Around 30 minutes |
+| Tongdosa stop → temple grounds | Walk, pine path | 0 won | 15–20 minutes |
+| Temple admission | — | Free | 08:30–17:30 |
+| Two people, round trip | Metro and bus only | Around 10,000 won | — |
+
+Gates are open 08:30–17:30, and the dawn service lets people in from 04:00. Winter light fades inside the grounds after 16:00, so if the pine path photograph matters, arrive before 15:00. Allow 30–40 minutes of walking between the stop and the grounds, return included.
+
+## One night, or a station-side morning
+
+| Band (1 night) | What you get | Watch for |
+|---|---|---|
+| Around 30,000 won | Motel, dormitory near Nopo or Yangsan Station | Weekend early sell-outs from dawn hikers |
+| Around 80,000 won | Business hotel twin in Yangsan | 10 minutes on foot from terminal or station is ideal |
+| Around 150,000 won | Hotel or condo near Tongdosa, parking included | Weekend car parks fill, so check in early |
+
+Because the temple schedule is a morning one, pick the room by the return axis toward Nopo rather than by proximity to the temple. Carrying a suitcase up the pine path is a mistake — the grounds have stairs and slopes, so a backpack is the right luggage. If you stay, eat dinner in Habuk-myeon and come up again the next morning; for a single day, 09:30 at Nopo, lunch at 13:00 and departure at 15:00 is the comfortable line.
+
+Rain makes the pine path slippery and the photographs flat, so switch to Yangsan's indoor sites or simply turn the day into a Busan city day from Nopo. Weekday mornings bring tour groups, with the main hall busiest between 10:30 and 12:00; the first half hour after opening is the quiet one.
+
+**Verification scope, 9 December 2026:** free admission follows the waiver in force since 4 May 2023 and the 08:30–17:30 hours are the temple's own notice; parking fees are the temple's tariff. Metro fares are the operator's current rate, and the Nopo-side bus tariff should be read at the terminal. For the Jirisan-side temple, compare [Hwaeomsa](/posts/gurye-hwaeomsa-day/).

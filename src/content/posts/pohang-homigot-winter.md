@@ -87,3 +87,38 @@ No made-up “best gwamegi house” ranking.
 ## Pair with
 - Year-end: Homigot sunrise festival listings on VisitKorea winter guides.
 - Same batch west-side fortress day: Jinju — pick one long day, not both.
+
+## Fares, and the bus that stops early
+
+Pohang is a coach ride from Busan, but the last mile to Homigot is where the day is won or lost.
+
+| Leg | Mode | Fare (per person) | Time / frequency |
+|---|---|---|---|
+| Busan Seobu (Sasang) → Pohang | Intercity, premium | 16,300 won | 20 a day (07:00–20:00) |
+| Pohang terminal → Guryongpo | City bus, 200-series | Local fare | Search by destination, not number |
+| Guryongpo → Homigot | Same corridor | Local fare | Frequency drops sharply after 16:00 |
+| Homigot entry | — | Free | Outdoor site, open access |
+
+Bus numbers in the 200 series are reorganised periodically, so search the destination name in the map app rather than memorising a number. After 16:00 the Homigot direction thins to the point where a taxi is the honest assumption for the return.
+
+## One night instead of two half-days
+
+Cramming Homigot and Guryongpo into one day means spending it on buses. A night splits the coast and the market, and the bands for two people in Pohang look like this.
+
+| Band (2 people, 1 night) | Type | Location | Note |
+|---|---|---|---|
+| 30,000–40,000 won | Motel, guesthouse | Pohang Station, Jukdo | Market and downtown on foot |
+| Around 80,000 won | Business hotel | Jukdo, Jungang | Breakfast makes the morning easier |
+| Around 150,000 won | Hotel, resort | Yeongildae, Songdo | Sea view; 40 minutes by car to Guryongpo |
+
+| Time | Move | Note |
+|---|---|---|
+| 11:00–12:30 | Arrive Pohang, drop bags | Eat at the market first |
+| 13:00–15:00 | Guryongpo modern street and gwamegi lanes | Winter is the season; ask prices per person before sitting |
+| 15:30–16:00 | Check in | Go back out to Homigot at dusk |
+| 16:30–18:00 | Homigot shore and Hands of Harmony | Winter sunset is early, so do not linger |
+| 07:20 next day | Sunrise, if wanted | Leave the hotel 30–40 minutes before |
+
+Pohang closes out first for the year-end sunrise: the night of 31 December fills one to two months ahead and costs more than double. For this daylight route, the second week of January onward on a weekday is the quietest and cheapest, and even 150,000-won hotels can drop toward 100,000 won. Restaurants toward Guryongpo and Homigot close early on winter weekdays, so eat dinner in the city.
+
+**Verification scope, 9 December 2026:** the 16,300-won premium fare and the 20-a-day frequency are booking-lookup values from this date; the 200-series numbers are subject to reorganisation, which is why destination search is safer. Winter sunrise around 07:20 is seasonal and should be confirmed against the meteorological service if it is the reason for the trip. For the New Year version with the festival, use the [Homigot sunrise overnight plan](/posts/pohang-homigot-nye-overnight/).

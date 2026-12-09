@@ -90,3 +90,33 @@ County pages mention river-fish and local produce categories — choose by **ope
 
 ## Sources note
 Admission and ride tables paraphrased from Gokseong-gun culture tourism fee pages (including steam winter-slot notes). Reconfirm the morning you travel — steam suspensions are common in cold months.
+
+## Park entry, rides and the real total
+
+At the train village, admission and rides are separate, and what you board doubles the total.
+
+| Item | One person | Two people | Note |
+|---|---|---|---|
+| Park admission | 5,000 won | 10,000 won | Children and seniors 4,500 won |
+| Village rail bike | About 10,000 won per four-seat car | 10,000 won | Two people still pay for one car |
+| Steam locomotive round trip | Around 10,000 won | Around 20,000 won | Winter slots are often marked as not running |
+| Gwangju → Gokseong coach | 5,500 won | 11,000 won | 19 a day (06:35–20:35), 1 hour 10 minutes |
+| Total (admission, rail bike, coach) | — | About 32,000 won | Add 20,000 won for steam |
+
+## Two places people lose time
+
+First, the terminal is farther from the park than it looks: about five minutes by taxi from Gokseong terminal, but over 25 minutes on foot, along a road that is nearly empty in winter, with sparse county buses. Call a taxi on arrival or read the county bus times at the terminal before you move. Second, winter steam is close to certain to be off. Notices commonly mark November to March as not running while booking pages still show summer photographs, so plan the rail bike as the main event and treat steam as a bonus. The park's number is 061-363-6174 for the day's running status.
+
+## A winter half-day that still works
+
+| Time | Move | Note |
+|---|---|---|
+| Morning | Gwangju → Gokseong coach | 19 departures, so an early one is easy |
+| Late morning | Terminal → park by taxi | Do not plan the 25-minute walk |
+| Midday | Rail bike and park loop | Confirm the next slot the moment you arrive; weekend afternoons sell out |
+| Afternoon | Seomjin riverside walk | Free, and empty in winter |
+| Early evening | Gokseong market lunch or early dinner, then coach | Village kitchens close early |
+
+With children, start with the indoor exhibition hall and keep one ride for a cold day. If steam is the reason for coming, move the visit to April through October. Gokseong pairs badly with Suncheon Bay in a single day, so keep the [Suncheon garden day](/posts/suncheon-bay-garden/) separate.
+
+**Verification scope, 9 December 2026:** admission and ride prices follow the county tourism notice checked on 25 November 2026; winter steam operation is decided on site and the board at the gate overrides anything printed. The two-person total covers admission, one rail bike car and the coach, with steam added separately. Dining in Gokseong closes early, so if you take the last ride, eat in Suncheon or Gwangju.

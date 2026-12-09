@@ -100,4 +100,17 @@ If the foundation publishes a tighter **17:00–22:00** (or other) band, **follo
 ## Sources note
 Dates, free entry, theme, programme items, and organiser paraphrased from **sslaf.kr** festival overview and **VisitKorea** festival detail (last update noted **2026-11-26** on VisitKorea). Directions paraphrased from sslaf.kr 오시는 길 (Line 3 Suseongmot Station walk, bus list, Dusan-dong address). **Lighting end minutes and drone weather calls change** — reconfirm the evening you walk. **lastVerified: 2026-11-30**.
 
+## Timing, and the drone nights
 
+Suseong Light Art runs 24 December 2026 to 3 January 2027, 17:00–22:00 daily around Suseong pond, free.
+
+| Window | Situation | Advice |
+|---|---|---|
+| 17:00–18:00 | Opening hour, comparatively quiet | Photograph the lit works first |
+| 18:00–20:00 | Busiest; the path stalls | Use the far side of the lake |
+| 20:00–21:00 | Performance slot | Drones concentrate on opening night and Christmas |
+| 21:00–22:00 | Empties fast | Best for retaking photographs |
+
+On 24 December and Christmas evening 400 drones fly, and those are the nights to arrive before 17:00 for a spot. Weekdays are easier, with 20:00 onward the comfortable walk. Daegu Metro is 1,500 won on a card and 1,700 for a single ride; Suseong pond is a 15-minute walk from Suseong-gu Office Station, and a taxi to Daegu Station is around 10,000 won. When the lights go off at 22:00 the crowd leaves at once, so step out at 21:40 and switch to the bus stop on the far side.
+
+**Verification scope, 9 December 2026:** the 24 December 2026–3 January 2027 period, 17:00–22:00 hours and free entry come from the Suseong Cultural Foundation and city notices; metro fares are the operator's current rate, and drone nights are confirmed in the daily programme. For a paid alternative in the same city, see [E-World](/posts/eworld-illumination/).

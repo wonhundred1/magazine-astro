@@ -106,4 +106,21 @@ Season window, charged entry, address, host, and inquiry paraphrased from **Visi
 - VisitKorea EN — E-World park basic info (address Duryugongwon-ro 200; hours subject to change)
 - eworld.kr — day-of operating calendar and ticket options (check the venue notice)
 
+## Crowd timing, and the walk back out
 
+The crowd peaks at switch-on. Saturday programmes open around 17:25, which makes 17:00–19:00 the slowest stretch at the tunnel entrance and the photo zones.
+
+| Window | Crowd | Note |
+|---|---|---|
+| 17:00–18:00 | Very heavy | Entry rush right after switch-on; gate queues form |
+| 18:00–19:30 | Heavy | Longest lines at the main tunnel and photo spots |
+| 19:30–20:30 | Moderate | Families start leaving; easiest photography |
+| 20:30 to close | Light | Lights unchanged, people gone |
+
+For photographs, 19:30 onward is the answer; for the switch-on show, be inside by 16:50.
+
+E-World is five minutes from Duryu Station exit 15 on Line 2, and that exit is the most crowded after closing — exit 14 or 16 clears the gates faster. Last trains run in the 23:00 hour, so a 21:00–22:00 close leaves room, but check the platform notice if you add the 83 Tower deck. Taxis queue 20–30 minutes at the main gate; an app call is sometimes quicker. For dinner, park food corners run about 8,000–12,000 won per person, while Duryu Station exit 15 offers 10,000–15,000 won, five minutes from the gate.
+
+For the free Daegu alternative, see [Suseong Light Art](/posts/suseong-light-art/), and for a rail day out of the city, [Buncheon Santa Village](/posts/daegu-buncheon-santa-train/).
+
+**Verification scope, 9 December 2026:** crowd windows are derived from the published switch-on time and weekend patterns, not a timed count; restaurant figures are zone-level bands, not named shops. Last-train times belong to the metro operator's notice on the night.

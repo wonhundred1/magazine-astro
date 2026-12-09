@@ -78,3 +78,21 @@ koUrl: "https://blog.sigorhaus.com/changnyeong-upo-wetland-daytrip-transit/"
 - Changnyeong-gun tourism (cng.go.kr) — Upo trail safety (24h open, sunset finish); Eco Center 09:00–18:00 last entry 17:00, closed Mondays & Jan 1; Eco Center fee listed free on county page (reconfirm vs VisitKorea EN fee table) — checked **2026-12-03**
 - Intercity coach pattern aggregators for Daegu Seobu ↔ Changnyeong; Changnyeong rural bus 14- toward Upo/Sejin (boards change — terminal / county bus the notice is the one to follow) — checked **2026-12-03**
 
+## Free entry, and the coach that reaches it
+
+Upo Wetland charges nothing: the trail is open around the clock and the ecology centre is free. The only cost is the coach from Daegu.
+
+| Leg | Mode | Fare (per person) | Time / frequency |
+|---|---|---|---|
+| Daegu Seobu → Changnyeong | Intercity coach | 4,700 won (premium 6,100 won) | 44 minutes, 18 a day |
+| Changnyeong terminal → Upo | County bus | Confirm locally | 22 minutes |
+| Ecology centre | — | Free | 09:00–18:00, last entry 17:00 |
+| Reed-boat ride | April–November only | 5,000 won | Five times a day |
+
+The centre closes Mondays and 1 January, and when a Monday is a holiday it closes the next day instead.
+
+## When the birds actually move
+
+Activity peaks two hours after sunrise and two hours before sunset, which in winter means 08:00–10:00 and 16:00–17:00. Between 12:00 and 15:00 the wetland rests, so use the centre then. The reed boat does not run in winter, parts of the trail close when they freeze, and winter mornings here are genuinely cold — non-slip shoes and a proper layer are the entry fee.
+
+**Verification scope, 9 December 2026:** the 4,700-won standard and 6,100-won premium fares and the 18-a-day frequency are from the intercity timetable as consulted on this date; free entry, hours and the seasonal boat operation follow the county's Upo notice, and county bus times into the wetland are not reliably published. For a wetland-and-garden day instead, see [Suncheon Bay](/posts/suncheon-bay-garden/).

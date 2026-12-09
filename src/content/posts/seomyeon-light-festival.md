@@ -88,3 +88,37 @@ We do **not** make up a “best cafe under the lights” list.
 
 ## Sources note
 Dates/venue paraphrased from Busan Metropolitan Government EN event calendar and Busanjin-gu / Busan culture portal public festival notices. Lighting end minutes can differ by channel — recheck the evening you walk.
+
+## Crowd timing on 1st Street
+
+Seomyeon's light band runs 18:00–24:00, long enough that the crowd is a matter of choosing an hour rather than missing out.
+
+| Window | State | Note |
+|---|---|---|
+| 18:00–19:00 | Moderate | Office crowd overlaps, but the lighting photographs cleanest |
+| 19:00–21:00 | Peak | Bottleneck in the middle of 1st Street; photographs are hard |
+| 21:00–22:30 | Easing | Dinner crowd gone; the easiest walking |
+| After 22:30 | Quiet | Shops closing, lights alone |
+
+Seomyeon is a transfer hub, which makes it tempting to combine with another light route, but two in one evening spends more time moving than looking. One place plus an early dinner is the higher-return version.
+
+## Last train, taxi, and the exit that matters
+
+| Mode | Where | Note |
+|---|---|---|
+| Line 1 and 2, Seomyeon Station | 3–5 minutes from 1st Street | Last trains in the late 23:00 hour; transfer last trains are earlier |
+| Taxi | Underground rank at Seomyeon, 1st Street entrance | 10–20 minute waits on weekend nights |
+| Bujeon Market side | Opposite the station | Fewer people, easier to catch a car |
+
+If you are sleeping in Haeundae or Gwangalli, leave Seomyeon before 22:00. The Line 1 and Line 2 last trains differ, and missing the connection turns a metro fare into a taxi fare. The 1st Street entrance stairs jam on weekend nights; exit 7 is calmer.
+
+## Where to eat, and when
+
+| Zone | Price (per person) | Wait | Note |
+|---|---|---|---|
+| Bujeon Market alleys | 8,000–15,000 won | 10–20 minutes at dinner | Fast turnover, 5 minutes from 1st Street |
+| 1st Street food alleys, Jeonpo cafés | 12,000–25,000 won | 20–40 minutes at weekends | Attached to the lit stretch |
+
+Eat at 17:30 and move to the lights at 19:00: that single change removes most of the waiting. Tripods are impractical because shop displays spill into the walkway, so shoot handheld.
+
+**Verification scope, 9 December 2026:** the 29 October 2026–14 February 2027 period, the 18:00–24:00 band and free entry come from city and district public material, with the actual switch-on confirmed daily; Seomyeon's last trains differ by line, so check the line you are returning on. Restaurant figures are zone-level bands. For the beach version, see the [Haeundae light festival](/posts/haeundae-light-festival/); for the old downtown, [Gwangbok-ro winter lights](/posts/gwangbok-ro-winter-lights/).

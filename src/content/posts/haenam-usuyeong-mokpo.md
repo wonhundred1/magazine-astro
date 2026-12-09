@@ -88,3 +88,30 @@ Skip the cable if the queue will kill your last coach — the free park already 
 
 ## Sources note
 Park free-entry and 09:00–18:00 hours paraphrased from VisitKorea / Haenam tourism and open-tourism notes. Cable fares/hours from public operator boards (reconfirm **mrcablecar.com** or phone). Coaches change — morning terminal inquiry beats any frozen blog table.
+
+## Coaches, and the stop you have to ask about
+
+Usuyeong has almost no lodging of its own, so Mokpo is the base and the coach timetable is the frame.
+
+| Leg | Fare (per person) | Time / frequency |
+|---|---|---|
+| Mokpo → Haenam town | Around 9,500 won | About 7 a day |
+| Mokpo → Jindo (some stop at Usuyeong) | 9,000 won standard | 8 a day, 1 hour 1 minute |
+| Usuyeong tourist site | Free entry | 09:00–18:00 |
+| Myeongnyang marine cable car | Separate ticket | Often closed in strong wind |
+
+Some Jindo-bound coaches stop at Usuyeong, but the ticket window has to confirm it — this is not a route to assume from a map.
+
+## A winter day, in order
+
+| Time | Move | Note |
+|---|---|---|
+| Previous evening | Arrive Mokpo, check in | Confirm the 08:00-hour coach at the window |
+| 08:30–10:00 | Mokpo → Haenam or Usuyeong | Ask about the direct stop |
+| 10:00–12:00 | Usuyeong site and exhibition | Free; hold the rail on windy days |
+| 12:00–13:30 | Lunch | Many belt restaurants close in winter |
+| 15:00–16:30 | Back to Mokpo | Winter sunset starts around 16:30 |
+
+Two nights make a steadier sequence: Friday and Saturday in Mokpo with Haenam or Jindo on the Saturday, home Sunday; washing up on a crowded Sunday morning coach is the alternative. Winter weekdays are the cheapest window, when 150,000-won hotels drop toward 100,000 won.
+
+**Verification scope, 9 December 2026:** the Haenam and Jindo fares and frequencies, including the eight-a-day Jindo service at 9,000 won, are booking-lookup values from this date; which Jindo coaches stop at Usuyeong must be asked at the window. Free entry and 09:00–18:00 hours are the site's notice. For the tower and tidal-race day, see [Jindo from Mokpo](/posts/jindo-mokpo-daytrip/).

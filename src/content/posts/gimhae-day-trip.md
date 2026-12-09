@@ -93,3 +93,24 @@ Hours/fees paraphrased from **Gimhae tourism portal** (Suro tomb) and **Gimhae N
 - [Tongdosa from Nopo](/posts/tongdosa-yangsan/)
 - [Jinhae Yeojwacheon](/posts/jinhae-yeojwacheon/)
 - [Maemiseong Geoje day](/posts/maemiseong/)
+
+## Fares that stay under 10,000 won
+
+Gimhae is the one trip in this series you can make without buying a single intercity ticket. Busan metro's first zone is 1,600 won, and the Busan–Gimhae light rail is 1,600 won for one zone and 1,800 won for two on a transit card.
+
+| Leg | Mode | Fare (per person) | Time |
+|---|---|---|---|
+| Sasang Station → Royal Tomb Station | Busan–Gimhae light rail | 1,600 won | 31 minutes, 16 stops |
+| Royal Tomb Station → Tomb of King Suro | Walk, 640 m | 0 won | 11 minutes |
+| Tomb → National Gimhae Museum | Walk | 0 won | Around 20 minutes |
+| Two people, round trip | Light rail only | 6,400 won | — |
+
+Transfers are free up to twice within 30 minutes of tapping out, and since 19 September 2025 the 500-won Busan–Gimhae–Yangsan transfer surcharge is gone. Anyone working from an old fare table will pay less than expected, not more.
+
+## Two free sites, and their clocks
+
+The royal tomb is free and opens 09:00–18:00 from November to February (08:00–19:00 in March and October, 08:00–20:00 April to September). The National Gimhae Museum is free for the permanent collection, 09:00–18:00, closed Mondays. See both and the day's spending is transport plus lunch, which is why this is the gentlest first day trip from Busan for anyone unsure about coach timetables.
+
+Monday changes the plan: the museum shuts, so shift to the tomb and the Bonghwang-dong archaeological walk in the morning and use a paid indoor option such as the Gaya Theme Park in the afternoon. On rain, weight the day toward the museum and you can fill two hours without an umbrella.
+
+**Verification scope, 9 December 2026:** fares come from the operator's revised table (22 September 2025) and hours from Gimhae city tourism and the National Gimhae Museum; the light rail fare and 31-minute run were rechecked on this date. For the neighbouring coast, compare [Jinhae's Yeojwacheon](/posts/jinhae-yeojwacheon/) on a quiet-season day.

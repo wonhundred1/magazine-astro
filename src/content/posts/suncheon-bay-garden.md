@@ -86,3 +86,48 @@ We skip named “top 10 café” lists without same-week verification.
 ## Pair with
 - Same Jeolla window: Yeosu Odongdo (harbor/island) vs Suncheon (garden/wetland) — do **not** cram both into one day from Busan.
 - Shorter Busan-hub days: Maemiseong, Tongyeong, Jinhae, Gimhae posts in this archive.
+
+## Tickets, and the two clocks
+
+The garden and the wetland keep separate timetables, and the gap between them is what ruins a rushed day.
+
+| Item | Price | Hours |
+|---|---|---|
+| National Garden, adult day | 10,000 won | Ticket 09:00–19:00, grounds 09:00–20:00 |
+| National Garden, night ticket | 5,000 won | From 17:00; same-day re-entry terms apply |
+| Wetland, November–February | Standard ticket | Desk closes 17:00 |
+| Closed day | — | Last Monday of each month |
+
+That rule catches people: 28 December and 25 January fall on it this winter.
+
+## The coach, and whether to sleep in Suncheon
+
+| Leg | Mode | Fare (per person) | Time / frequency |
+|---|---|---|---|
+| Busan Seobu → Suncheon | Intercity coach, standard | 17,000 won | 2 hours 30–55 minutes, 13 a day (07:05–19:10) |
+| Suncheon terminal → garden west gate | City bus, 52-series | Local fare | About 20 minutes |
+| Round trip for two | Standard coach | 68,000 won | Plus local fares |
+
+Round trip is five to six hours of sitting, so seeing both properly argues for a night. Bands for two people:
+
+| Band (2 people, 1 night) | Type | Location | Note |
+|---|---|---|---|
+| 30,000–40,000 won | Guesthouse, motel | Station / terminal | Fastest return to Busan |
+| Around 80,000 won | Business hotel | Sindae, Jorye | One bus to the garden |
+| Around 150,000 won | Hotel, resort | Toward the garden or wetland | A morning walk comes free |
+
+Suncheon sells out first for May and October weekends; elsewhere the same room is often 30% cheaper. Book the return coach with the outbound — Sunday afternoon departures sell out first.
+
+## Order of play
+
+| Time | Move | Note |
+|---|---|---|
+| 10:30–11:00 | Terminal → hotel bag drop | Then the 52-series to the west gate |
+| 11:00–14:00 | National Garden loop | 20,000 won for two; re-entry until 17:00 |
+| 14:00–15:00 | Lunch, then check in | Eating outside is faster |
+| 15:00–16:30 | Suncheon Bay wetland | Winter ticket desk shuts at 17:00 |
+| 17:00 onward | Night ticket re-entry, or the hotel | 5,000 won; confirm re-entry terms |
+
+Food and drink inside the garden cluster at the entrance, so buy water first. To split Suncheon and Yeosu across two days, see the [Hyangiram sunrise plan](/posts/yeosu-hyangiram-sunrise/).
+
+**Verification scope, 9 December 2026:** garden and wetland prices and hours are the city's official notice as consulted on this date; the night ticket starts at 17:00 and re-entry closes at 17:00. The 17,000-won coach fare and 13-a-day frequency are booking-lookup values. Check the last-Monday closure first, then the weather, then the ticket.

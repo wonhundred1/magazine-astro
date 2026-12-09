@@ -90,3 +90,39 @@ No made-up “best sunrise crab house.”
 
 ## Sources note
 Festival window, venue, and inquiry paraphrased from VisitKorea Yeosu Hyangiram Sunrise Festival **2026-11-26**. City bus clocks change — Yeosu boards beat this page.
+
+## Dawn transport, honestly
+
+Hyangiram is reachable by city bus — just not at the hour that matters. Buses over Dolsan Bridge stop after the last evening departure, and immediately after sunrise the downhill crowd arrives at the stop in one wave. The timetable below is built from a Yeosu city hotel.
+
+| Leg | Mode | Leave by | Note |
+|---|---|---|---|
+| Expo Station / terminal → hotel | Walk / taxi | On arrival | Yeosu's station sits away from the old town; sort bags first |
+| Hotel → Dolsan | City bus | Before 21:00 | After the last Dolsan bus, only taxis |
+| Dolsan → Hyangiram entrance | City bus / taxi | Before 22:00 | Festival extras and closures follow city notices |
+| Entrance → Sunrise Park | On foot, stairs and slope | Allow 30–40 minutes | Lighting is sparse; a torch is effectively required |
+| Hyangiram → hotel | Taxi / bus | 30 minutes after sunrise | The descent queue can be long |
+| Yeosu → Busan | Express coach / rail | Next morning | 2 hours 30–50 minutes; a same-night return is a bad idea |
+
+Busan Seobu to Yeosu runs ten times a day, 07:30 to 20:30, premium 23,000–26,000 won for 2 hours 30–50 minutes. A 31 December afternoon departure barely reaches the evening programme; go down on the 30th instead.
+
+## What the cliff demands
+
+Hyangiram faces the open sea from a rock face, so the wind is a step stronger than downtown Yeosu and the stone stairs are slick when wet.
+
+| Item | Why | Note |
+|---|---|---|
+| Non-slip shoes | Stone stairs and ramps | Dress shoes and slippers are not usable |
+| Torch or headlamp | Sparse lighting on the stair sections | A phone light drains fast in the cold |
+| Gloves, hat, neck warmer | Sea wind | Thin photo gloves plus insulated over-gloves |
+| Hand warmers | Two to three hours of waiting | Pockets and inside gloves |
+| Thermos | Nothing is sold overnight | Fill it at the hotel |
+| Small waterproof mat | Sitting on cold ground | Newspaper soaks through |
+
+## Which hotel, and what it buys
+
+Jongpo and Jungang-dong in the old harbour are the right district: the Dolsan bus passes through, and breakfast after sunrise clusters there. A room inside Dolsan shortens the dawn ride but adds a bus wait coming back. Measure "hotel → Hyangiram" driving time before booking: over 30 minutes means looking again.
+
+Four checks: the last Busan–Yeosu coach leaves at 20:30; confirm the last Dolsan city bus, because after midnight only taxis run; test the torch battery; and subtract 30 minutes of climbing from the 07:30-ish sunrise on 1 January. Festival dates and the inquiry line (+82-61-659-4743) are as published; the dawn shuttle changes yearly, so the city notice is the last word. Pair a daylight [Odongdo](/posts/yeosu-odongdo/) walk on another date.
+
+**Verification scope, 9 December 2026:** festival details were checked on 26 November 2026 and fares and running times on this date from the booking lookup. This piece is a summary of official notices and timetables, not a first-hand account of the night.

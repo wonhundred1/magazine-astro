@@ -109,3 +109,17 @@ Dates, zones, free entry, and inquiry paraphrased from organizer listing (Festiv
 - Nocut/Gyeongnam CBS — 11th festival; 11/29 17:00 lighting; through 12/31
 - Gyeongnam official blog (gnfeel) — same date/place pack
 
+## When it is busy, and the last coach home
+
+The Chambit festival runs 29 November to 31 December 2026 at the Jinju Great Victory History Park and the Rodeo street, free.
+
+| Window | Situation | Advice |
+|---|---|---|
+| Weekday evening | Quiet, mostly a light walk | Photographs and walking together |
+| Saturday and Sunday 17:00–19:00 | Performances and booths | The slot for children |
+| 25 December | Carol service overlaps the programme | Know which event you are attending |
+| After 21:00 | Lights only, shops closing | Eat on Rodeo street earlier |
+
+Coaches from Busan Seobu run 37 times a day with a 21:20 last departure, so leaving at 21:00 reaches Busan near 23:00 — a Jinju night removes that. The castle is free until 9 February 2027, so daylight at the fortress and the evening lights share one day.
+
+**Verification scope, 9 December 2026:** the 29 November–31 December 2026 period and free entry come from the city and the festival committee; the 37-a-day coach frequency and 21:20 last departure are from the intercity timetable. For the daylight version, see [Jinju Castle and the Namgang](/posts/jinju-castle-namgang/).

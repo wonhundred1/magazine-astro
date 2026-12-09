@@ -87,3 +87,34 @@ If your ticket only gives a short dwell, **one** village loop beats racing paid 
 
 ## Sources note
 Festival window paraphrased from public Bonghwa festival dataset / foundation inquiry; train examples from Korail theme-train public pages (checked late Nov 2026). **Reconfirm seats, dwell times, and on-site fees the week you go.**
+
+## Five and a half hours, in stages
+
+Buncheon is not a place you reach in one move from Daegu. The route is a coach to Taebaek and then the Yeongdong Line, and the honest total is around five and a half hours.
+
+| Leg | Mode | Time | Note |
+|---|---|---|---|
+| Daegu Station → North Bus Terminal | City bus | About 11 minutes | Arrive 40 minutes before departure |
+| Daegu North → Taebaek | Intercity coach | About 2 hours 30 minutes | Reserved seats; book ahead |
+| Taebaek → Dongbaeksan | Yeongdong Line | 18 minutes | 40 minutes including the wait |
+| Dongbaeksan → Buncheon | Yeongdong Line | 52 minutes | Mountain section; delays possible |
+| Total | — | About 5 hours 30 minutes | Add an hour in winter |
+
+Leaving Daegu before 07:00 puts you in Buncheon around 13:00. An afternoon start means travelling in the dark for the second half and is not worth attempting.
+
+## The village and the train that needs booking
+
+Buncheon Santa Village runs this year from 19 December 2026 to 14 February 2027, 58 days; the village itself is open year-round and free, with hours published as 08:00–18:00.
+
+| Item | Detail |
+|---|---|
+| Festival period | 19 December 2026–14 February 2027 |
+| Admission | Free |
+| Baekdudaegan Canyon Train | Buncheon–Cheoram, 27.7 km, about 1 hour |
+| Operating days | Thursday to Monday; closed Tuesday and Wednesday |
+| Seats | 158 across three cars; booking required |
+| Contact | Bonghwa county tourism 054-679-6351 |
+
+The canyon train runs two round trips a day with only 158 seats, so weekends sell out early, and the Tuesday–Wednesday closure is easy to miss when planning. The East Sea Santa Train is a different service: check that the arrival station on the booking screen is Buncheon before paying.
+
+**Verification scope, 9 December 2026:** festival dates, free entry, operating days and the 158 seats come from Korail and Bonghwa county notices; train times must be rechecked with Korail on the morning of travel. The [Cheongsong ice wall](/posts/cheongsong-eoreumgol-day/) is the other winter day from Andong.

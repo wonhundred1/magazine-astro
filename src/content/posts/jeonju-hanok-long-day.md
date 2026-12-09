@@ -80,3 +80,42 @@ We do **not** make up bibimbap shop names or cram prices.
 ## Pair with
 - Same Jeolla window: Yeosu / Suncheon posts already in the archive — do **not** cram Jeonju + Yeosu in one Busan-based day.
 - Winter festival note: local kimchi-sharing events appear on national calendars around late November — verify dates if that is your hook.
+
+## What the coach actually costs
+
+Busan to Jeonju is a long-haul coach leg, and the fare table is the reason this piece keeps calling it a long day rather than a day trip.
+
+| Leg | Mode | Fare (per person) | Time / frequency |
+|---|---|---|---|
+| Busan (Nopo) → Jeonju | Express coach, premium | 30,100 won | About 3 hours, roughly 10 departures a day (07:00–22:20) |
+| Busan → Jeonju | Express coach, standard | Cheaper grade, seat-dependent | Same running time |
+| Jeonju terminal → Hanok Village | City bus / taxi | Local fare | 15–20 minutes |
+| Round trip for two | Premium coach | 120,400 won | Before any food or lodging |
+
+A 07:00 coach puts you in Jeonju around 10:00, which is the whole argument for leaving early: the village lanes are still walkable at 10:30 and unbearable by 13:00 on a weekend.
+
+## Turning the long day into one night
+
+Round trip is six hours of sitting. If the point is the alleys rather than a photograph of a gate, one night is the better buy, and the budget splits into three bands for two people.
+
+| Band (2 people, 1 night) | Type | Location | Note |
+|---|---|---|---|
+| 30,000–50,000 won | Guesthouse, motel | Near Jeonju Station / terminal | One bus or taxi to the village |
+| Around 80,000 won | Business hotel | Gaeksa, village outskirts | Walkable and reliably soundproofed |
+| Around 150,000 won | Hanok stay | Inside the village | Courtyard and ondol; check heating reviews |
+
+Hanok stays are where photos and reality diverge most. Without a recent review saying the floor heating was warm, a winter booking is a gamble; with that sentence, it is usually the most satisfying room at this price.
+
+## The two hours before check-in
+
+| Time | Move | Note |
+|---|---|---|
+| 10:00–10:30 | Terminal → hotel bag drop | If the hotel refuses, use terminal lockers |
+| 10:30–12:00 | Gyeonggijeon and Omokdae | Mornings are before the tour groups |
+| 12:00–13:00 | Lunch | Main-road places turn tables faster than alley places |
+| 15:00–15:30 | Check in | Unpack and warm the room |
+| 17:00–19:00 | Village lanes under lights | The hour that looks different from daylight |
+
+Winter weekdays often price 20–30% below a Saturday for the same room, so shifting one night to a weekday pays for the coach upgrade. Book the return coach at the same time as the outbound: Sunday afternoon departures from Jeonju to Busan sell out first, especially anything after 16:00. Gyeonggijeon hours and admission follow the on-site notice.
+
+**Verification scope, 9 December 2026:** the Busan–Jeonju premium fare of 30,100 won, the three-hour running time and the ten-a-day frequency are from the booking lookup on this date; standard-grade fares vary by departure. Hanok-stay bands are booking-screen ranges with wide property-level spread. The village is a lived-in neighbourhood — keep voices low in the residential lanes after dark, and check [the Gyeongju night walk](/posts/gyeongju-downtown-night-walk/) if you want a two-hour evening instead of a six-hour round trip.

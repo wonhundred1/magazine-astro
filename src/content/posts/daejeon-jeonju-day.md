@@ -89,3 +89,33 @@ Jeonju from **Daejeon** is the clean Jeolla day: ~**1h30** express, Hanok villag
 
 ## Sources note
 Village framing from Jeonju Hanok official / VisitKorea. Express bands from public KOBUS-linked timetable mirrors **2026-11-26** — the booking screen is the one to trust.
+
+## The coach, and the two terminals
+
+Daejeon to Jeonju is a 90-minute run with 25 departures, nearly all premium grade, which makes a same-day return possible — but not a relaxed one if you want the village after dark.
+
+| Leg | Mode | Fare (per person) | Time / frequency |
+|---|---|---|---|
+| Daejeon Complex → Jeonju | Intercity, premium | 11,200–11,300 won | 1 hour 30 minutes, 25 a day |
+| First and last coach | — | — | 06:30 and 22:30 (late-night 13,400 won) |
+| Jeonju terminal → Hanok Village | City bus | Around 1,500 won | 10–15 minutes |
+| Daejeon city movement | Metro | 1,550 won one zone | — |
+| Two people, round trip | Coach | Around 50,000 won | Before food |
+
+Leaving after the village lights means a coach after 20:30 and arrival in Daejeon past 22:00. With anything scheduled the next morning, a night in Jeonju is the better purchase.
+
+Jeonju has more than one terminal, and coaches from Daejeon mostly stop at the express terminal, which is another 10–15 minutes by city bus from the village. The distance that looks short on a map is measured from the village, not the terminal: walking from the terminal takes about 40 minutes.
+
+## Inside or outside the village
+
+| Band (1 night) | What you get | Watch for |
+|---|---|---|
+| Around 30,000 won | Motel, guesthouse near Gaeksa or the terminal | 20 minutes on foot to the village |
+| Around 80,000 won | Hanok stay or hotel on the village edge | Parking is often tight |
+| Around 150,000 won | Hanok stay twin inside the village | Check whether doors close after 22:00 |
+
+Arriving with a bag and walking the alleys is a bad combination. Eat lunch near Gaeksa, leave the bag, and enter the village after 15:00; then go up in the order Jeondong Cathedral, Gyeonggijeon, Omokdae, eat dinner, and finish the next morning with gukbap at Nambu Market. Paid sites such as Gyeonggijeon change hours by season and many close around 17:00 in winter, so see them in the morning.
+
+Rain makes the alley paving slippery and umbrellas collide; switch to the Jeonju History Museum and the craft exhibition hall instead. For the reverse direction, the [Daejeon station-hub guide](/posts/daejeon-hub-gate/) explains how to use the city as a gate rather than a destination.
+
+**Verification scope, 9 December 2026:** the 11,200–11,300 won premium fare, the 25-a-day frequency and the late-night surcharge are from the integrated booking lookup on this date; Daejeon metro fare is the operator's current rate. Terminal names and platform assignments are easy to confuse — read the terminal printed on the ticket.

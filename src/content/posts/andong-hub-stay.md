@@ -92,3 +92,33 @@ Public tourism courses treat Andong as a **two-day walkable culture city**: muni
 
 ## Sources note
 Hub framing paraphrased from public Andong / VisitKorea course materials. Rail and local buses change — Korail + city boards beat frozen screenshots.
+
+## Hotel budgets in three bands
+
+Andong accommodation splits cleanly by what you give up, not by stars. These are the bands that recur on booking screens for two people and one night; the payment page is always the final number.
+
+| Band (2 people, 1 night) | Typical type | Location | Trade-off |
+|---|---|---|---|
+| Around 30,000 won | Motel, guesthouse | Andong Station / terminal blocks | Easiest exit in the morning; soundproofing and heating vary a lot |
+| Around 80,000 won | Business hotel | Downtown, part of it walkable to Woryeonggyo | Check whether parking and breakfast are included |
+| Around 150,000 won | Hotel, hanok stay | Riverside or toward Hahoe | Hanok rooms may use ondol floor heating and thin walls |
+
+Winter Andong is an evening-walk town, so a room within 20 minutes on foot of Woryeonggyo saves two taxi fares. Downtown kitchens close around 20:00 in winter, so ask at check-in where the nearest open convenience store is.
+
+## Check-in day, in order
+
+| Time | Move | Note |
+|---|---|---|
+| Arrival to 15:00 | Station/terminal → hotel bag drop | Keep Hahoe for tomorrow; start with the city |
+| 15:00–17:00 | Seowon and traditional streets on foot | Indoor-leaning while there is still light |
+| 17:00–17:30 | Check in | Turn the room heating up and fill water |
+| 17:30–19:00 | Woryeonggyo lights | Arrive before the switch-on to hold a photo spot |
+| 19:00 onward | Dinner → hotel | Confirm tomorrow's Hahoe bus times tonight |
+
+## Booking window and the peak-season workaround
+
+Andong fills for the mask drama and for spring and autumn weekends; winter weekdays are quieter and the same room often prices well below a Saturday, so making the first of two nights a weekday already lowers the average. Hahoe-side lodging is quiet but has few dinner options; the default here is downtown plus a Hahoe morning.
+
+Confirm three things before departure: KTX-Ieum seats before the room, because weekend seats go first; tomorrow's first Hahoe bus, read the night before; and any connection onward to Yeongju or Buncheon, checked two days ahead rather than on the platform.
+
+**Verification scope, 9 December 2026:** the price bands are recurring ranges seen on booking screens, not any single property's rate. KTX-Ieum times and fares belong to the Korail app, Hahoe opening hours follow the village's notice for the visit date, and Woryeonggyo stays open and free at night. Bus frequencies toward Hahoe change seasonally — treat the printed timetable at the terminal as the authority over anything here.

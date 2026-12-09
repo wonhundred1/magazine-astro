@@ -91,3 +91,35 @@ We do **not** make up restaurant names here. Use clusters that public tourism pa
 
 ## Pair with
 If this day is too long, use the shorter Busan-hub loops already in the archive (Maemiseong, Tongyeong, Jinhae) and keep Yeosu for a dedicated Jeolla window.
+
+## Fares, and the first coach
+
+Yeosu is the far end of the Busan day trip: more than five hours of the day goes to the coach, so fix arrival and return first and fill in the middle.
+
+| Leg | Mode | Fare (per person) | Time / frequency |
+|---|---|---|---|
+| Busan Seobu → Yeosu | Express coach, premium | 23,000–26,000 won | 2 hours 30–50 minutes, 10 a day |
+| First and last coach | — | — | 07:30 and 20:30 |
+| Yeosu terminal → Odongdo | City bus | Around 1,500 won | 13 minutes |
+| Camellia train | One way | 1,000 won (500 won discounted) | 1.2 km |
+| Two people, round trip | Coach | Around 100,000 won | Before food |
+
+The 07:30 gets you in before 10:00, and the 19:00-hour coach home reaches Busan close to 22:00. That is the ceiling for one day.
+
+## The winter timetable that catches people
+
+Odongdo itself is free; only the camellia train charges. In winter its last runs move sharply earlier.
+
+| | March–October | November–February |
+|---|---|---|
+| First train in | 09:30 | 09:30 |
+| Last train in | 17:50 | 17:00 |
+| Last train out | 17:40 | 16:45 |
+| Lunch break | 12:00–13:00 | 12:00–13:00 |
+| Headway | 30 minutes | 30 minutes |
+
+Miss the 16:45 out and you walk back along the breakwater — 15 minutes without wind, considerably longer with it. Build the winter afternoon around 16:00.
+
+A night also splits Odongdo from Dolsan, and a hotel near Yi Sun-sin Square puts the evening and dinner on foot.
+
+**Verification scope, 9 December 2026:** the 23,000–26,000 won premium fare, the 10-a-day frequency and the 07:30/20:30 first and last coaches are from the booking lookup on this date; the camellia train's winter timetable and 1,000-won fare are the city facility notice. For the dawn version of Yeosu, see [Hyangiram sunrise](/posts/yeosu-hyangiram-sunrise/).

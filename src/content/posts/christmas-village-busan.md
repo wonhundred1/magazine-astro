@@ -84,3 +84,28 @@ Weekend **daytime** tickets (when sold separately) are better for families who d
 ## Pair with
 - Free alternative the same winter: **Haeundae Light Festival** (district-run street/beach lights).
 - Intercity winter market: **Ulsan Christmas Market** (Grand Park windmill zone) if you want a different city night.
+
+## What two tickets cost
+
+Christmas Village prices move with the day and the hour. These are the bands visible on the public sales page; the payment screen is the final number.
+
+| Item | One person | Two people | Note |
+|---|---|---|---|
+| Weekday daytime entry | About 5,900 won | About 11,800 won | Weekday daylight hours |
+| Weekend / night entry | About 7,900 won | About 15,800 won | Peak season goes higher |
+| Centum City Station round trip | 1,600 won each way | 6,400 won | One-zone card fare |
+| Dinner outside the gate | — | Around 30,000 won | Centum commercial district |
+
+Many tickets carry restricted refund terms, and December weather in Busan swings between rain and cold snaps, so buying on the morning after the forecast is safer than buying a week ahead. In peak season (20–25 December) the same ticket costs more and the queue is longer. The event runs 26 November to 25 December 2026; after the 25th there is nothing to enter, and the free Haeundae and Gwangbok-ro lights are the substitute.
+
+## Two places people get lost
+
+The first is the walk from Centum City Station to the Cinema Center. Leave the station and the obvious route pulls you into the shopping mall; the Cinema Center is on the other side. The underground connection is warmer but has more wrong exits than right ones, so load the walking route before you come up to street level. The second is timed-entry tickets: the same event sells slots, so arriving early means standing in line rather than going in. For photography, entering 30 minutes after switch-on moves you through in a better order than joining the first wave.
+
+## A rain-and-cold alternative
+
+When the wind picks up, an outdoor market loses its appeal within minutes. Swap to the Cinema Center's interior, which is worth seeing as architecture, plus the adjoining mall. If the ticket is already bought, go in, keep the visit to an hour and spend the rest indoors. The photo zones queue in order of popularity, so with two people one holds the line while the other fetches drinks — the only efficiency trick this market rewards.
+
+Free alternatives on the same coast are the [Haeundae Light Festival](/posts/haeundae-light-festival/) and the [Seomyeon light walk](/posts/seomyeon-light-festival/), both without an entry ticket.
+
+**Verification scope, 9 December 2026:** dates, opening bands and price bands were checked on 24 November 2026 and priced again on this date; peak-season pricing has to be read on the seller's page. Entry prices above are per person and per two people for daytime and weekend-night bands, and the round-trip metro figure assumes the one-zone card fare. Once the event closes on 25 December, use the free light routes instead.

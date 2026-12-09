@@ -86,3 +86,36 @@ Hahoe is the reason many travelers pick an [Andong base](/posts/andong-hub-stay/
 
 ## Sources note
 Hours/fees paraphrased from Hahoe preservation society guidance and VisitKorea overviews (checked 2026-11-26). Shuttle loops and show calendars change — booth staff beat any blog.
+
+## Admission, buses and the 16:30 cutoff
+
+Hahoe is one of the few traditional villages that charges, and the winter entry deadline is the single fact that decides whether the day works.
+
+| Leg | Mode | Fare (per person) | Time / frequency |
+|---|---|---|---|
+| Dongdaegu → Andong | Intercity coach | 12,200–14,600 won | 1 hour 30 minutes, 30 a day |
+| Andong town → Hahoe Village | City bus 210 | 1,500 won (cash) | About 50 minutes, 13 a day |
+| Hahoe admission | — | 5,000 won adult (2,500 youth, 1,500 child) | Last entry 16:30 in winter |
+| Parking and shuttle | — | Free | Car park outside the village |
+| Two people, round trip | Coach | Around 60,000 won | — |
+
+Bus 210 leaves from opposite the Kyobo Life building at 06:30, 07:30, 09:20, 10:20, 12:30, 13:10, 15:10, 16:00, 17:20 and 18:20, with separate services for Byeongsan Seowon at 08:20, 11:00 and 14:05. The last bus back from Hahoe to Andong is 19:10.
+
+## Why the timetable is the plan
+
+Because entry closes at 16:30 and the ride takes 50 minutes, arriving in Andong after 15:00 can mean not getting inside at all.
+
+| Time | Plan | Note |
+|---|---|---|
+| 09:20 | Leave Andong town | Walk from the terminal to the Kyobo Life stop |
+| 10:10 | Hahoe arrival and ticket | Allow 1–1.5 hours inside |
+| 12:00 | Eat in or just outside the village | Village kitchens turn tables slowly |
+| 13:10 | Return toward Andong | Or 15:10 if you are unhurried |
+
+Mask dance performances follow an annual and special schedule, so confirm with the preservation society before travelling if a performance is the reason. Tickets are sold on site, but weekend queues are long in the morning.
+
+## Rain, snow and the next hub
+
+Rain turns the lanes muddy: switch to Andong's indoor sites and move Hahoe to the next morning. After snow the approach toward Buyongdae closes, so plan only for the village interior, and if you stay the night, an Andong town room pairs better with Woryeonggyo than a village hanok with few dinner options. The wider stay-hub logic — trains, the bridge and the next stop — is in the [Andong stay guide](/posts/andong-hub-stay/).
+
+**Verification scope, 9 December 2026:** fares, the 210 timetable, admission and the 16:30 winter cutoff come from the village preservation society, the national tourism listing and the intercity timetable, all consulted on this date; performance schedules change yearly. The last return bus at 19:10 is not a suggestion — there is no evening alternative by public transport.

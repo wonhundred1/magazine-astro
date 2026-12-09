@@ -83,3 +83,41 @@ If you already rode the cable at sunset, flip the order: shorter Gatbawi walk fi
 
 ## Sources note
 Stop descriptions paraphrased from **mokpo.go.kr/tour** citytour pages (public). Reconfirm access and any temporary closures the afternoon you go.
+
+## A city bus, a card and one free transfer
+
+Gatbawi is reachable without a car: about 15 minutes by city bus from Mokpo Station, 1,600 won on a card and 1,700 won in cash, with one free transfer within 40 minutes of tapping out.
+
+| Leg | Mode | Fare (per person) | Time |
+|---|---|---|---|
+| Mokpo Station → Gatbawi entrance | City bus | 1,600 won (card) | About 14 minutes |
+| Stop → skywalk | Walk | 0 won | 5–10 minutes |
+| Coastal road loop | Walk | 0 won | 30 minutes–1 hour |
+| Two people, round trip | City bus | 6,400 won | — |
+
+Seat buses cost 2,300 won but the Gatbawi routes are mostly ordinary buses. Coming back after dark, check the last bus: Mokpo routes end around 22:00, but not at the same minute.
+
+## Sunset is the crowd, not the secret
+
+The area fills from late afternoon to about 19:00, when visitors and residents out for a walk arrive at the same time.
+
+| Window | Situation | Advice |
+|---|---|---|
+| 16:00–17:00 | Quiet, room to photograph | Walk the coast and the viewpoint first |
+| 17:00–18:00 | Sunset crowd | Expect to queue again for the skywalk |
+| 18:00–19:00 | Lights on, busiest | The best frame is the first 10 minutes after lighting |
+| After 20:00 | Suddenly empty | Windier, and the last bus is a concern |
+
+If anyone in the party is uneasy about transparent floors, show them a photograph before going; on the deck, one person stopping lengthens the queue behind.
+
+## Where to sleep, and the rain plan
+
+| Band (1 night) | What you get | Watch for |
+|---|---|---|
+| Around 30,000 won | Motel near Mokpo Station or terminal | 15 minutes by bus to Gatbawi |
+| Around 80,000 won | Business hotel in the old town or harbour | Good for both the modern street and Gatbawi |
+| Around 150,000 won | Coastal hotel twin | Sea views depend on the floor |
+
+Rain rules out the coastal walk, so switch to the old-town modern history museum. Strong wind can close the deck, so check the site notice on arrival.
+
+**Verification scope, 9 December 2026:** bus fares — 1,600 won by card, 1,700 in cash — the 40-minute transfer window and the 14-minute ride come from the city bus guide consulted on this date, and route last buses vary. Entrance to the coastal walk is free. For the harbour crossing, see [the marine cable car and Gohado](/posts/mokpo-marine-cable-gohado/).
