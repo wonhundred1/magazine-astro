@@ -89,9 +89,6 @@ No made-up “best light-festival café.”
 - Winter wind on open expo lawns — layers.
 - **1330**; foundation **061-320-2247**.
 
-## Sources note
-Dates, free entry, 16:00–21:00 window, and lights-to-Jan-17 note paraphrased from Hampyeong Festival Foundation and VisitKorea festival detail **2026-11-26**.
-
 ## Dates, hours and what stays lit
 
 The 2026 Hampyeong Winter Light Festival runs 18–31 December for 14 days, 16:00–21:00 daily, at Hampyeong Expo Park and the town centre. Entry is free, and the landscape lighting stays on until 17 January 2027 even after the programme ends.
@@ -124,3 +121,6 @@ Crowds peak on opening day and on weekends at 18:00–19:00. Weekday 16:00–17:
 The walk from Hampyeong terminal to Expo Park takes 15–20 minutes but looks shorter on a map because the county office junction forces a wide detour; follow the main road toward the county office and the park gate appears. Eat in the town first rather than at park booths, because town kitchens also queue after 19:00. Rain makes the paving slippery and improves the reflections; snow closes parts of the internal walking route.
 
 **Verification scope, 9 December 2026:** dates, hours, free entry and the retained-lighting date come from the national regional festival listing and the Hampyeong foundation; fares and the 14–15-a-day frequency were looked up on this date, and the first and last coach times are the constraint that shapes the evening. For another free Gwangju-area night, see [Yangnim Christmas lights](/posts/yangnim-christmas-lights/).
+
+## Sources note
+Dates, free entry, 16:00–21:00 window, and lights-to-Jan-17 note paraphrased from Hampyeong Festival Foundation and VisitKorea festival detail **2026-11-26**.

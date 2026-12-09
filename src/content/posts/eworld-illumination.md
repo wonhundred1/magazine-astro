@@ -98,14 +98,6 @@ If the park publishes fireworks or controlled tower-move nights, **those windows
 - English help: **1330**. Park phone **070-7549-8112** — the day’s calendar is the final word.
 - Reconfirm **whether 83 Tower observatory is included** before promising kids a skyline finish.
 
-## Sources note
-Season window, charged entry, address, host, and inquiry paraphrased from **VisitKorea E-World Illumination** and the **E-World park** pages. Operating clocks and ticket types paraphrased as **subject to eworld.kr official calendar** — third-party fare tables drift. **lastVerified: 2026-11-30**.
-
-## Sources
-- VisitKorea EN — E-World Illumination (2026-11-21 ~ 2027-02-28; charged; eworld.kr; +82-70-7549-8112)
-- VisitKorea EN — E-World park basic info (address Duryugongwon-ro 200; hours subject to change)
-- eworld.kr — day-of operating calendar and ticket options (check the venue notice)
-
 ## Crowd timing, and the walk back out
 
 The crowd peaks at switch-on. Saturday programmes open around 17:25, which makes 17:00–19:00 the slowest stretch at the tunnel entrance and the photo zones.
@@ -124,3 +116,11 @@ E-World is five minutes from Duryu Station exit 15 on Line 2, and that exit is t
 For the free Daegu alternative, see [Suseong Light Art](/posts/suseong-light-art/), and for a rail day out of the city, [Buncheon Santa Village](/posts/daegu-buncheon-santa-train/).
 
 **Verification scope, 9 December 2026:** crowd windows are derived from the published switch-on time and weekend patterns, not a timed count; restaurant figures are zone-level bands, not named shops. Last-train times belong to the metro operator's notice on the night.
+
+## Sources note
+Season window, charged entry, address, host, and inquiry paraphrased from **VisitKorea E-World Illumination** and the **E-World park** pages. Operating clocks and ticket types paraphrased as **subject to eworld.kr official calendar** — third-party fare tables drift. **lastVerified: 2026-11-30**.
+
+## Sources
+- VisitKorea EN — E-World Illumination (2026-11-21 ~ 2027-02-28; charged; eworld.kr; +82-70-7549-8112)
+- VisitKorea EN — E-World park basic info (address Duryugongwon-ro 200; hours subject to change)
+- eworld.kr — day-of operating calendar and ticket options (check the venue notice)

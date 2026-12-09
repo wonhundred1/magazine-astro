@@ -88,9 +88,6 @@ No made-up “best sunrise crab house.”
 - Share narrow paths; follow staff ropes.
 - **1330**; festival **061-659-4743**.
 
-## Sources note
-Festival window, venue, and inquiry paraphrased from VisitKorea Yeosu Hyangiram Sunrise Festival **2026-11-26**. City bus clocks change — Yeosu boards beat this page.
-
 ## Dawn transport, honestly
 
 Hyangiram is reachable by city bus — just not at the hour that matters. Buses over Dolsan Bridge stop after the last evening departure, and immediately after sunrise the downhill crowd arrives at the stop in one wave. The timetable below is built from a Yeosu city hotel.
@@ -126,3 +123,6 @@ Jongpo and Jungang-dong in the old harbour are the right district: the Dolsan bu
 Four checks: the last Busan–Yeosu coach leaves at 20:30; confirm the last Dolsan city bus, because after midnight only taxis run; test the torch battery; and subtract 30 minutes of climbing from the 07:30-ish sunrise on 1 January. Festival dates and the inquiry line (+82-61-659-4743) are as published; the dawn shuttle changes yearly, so the city notice is the last word. Pair a daylight [Odongdo](/posts/yeosu-odongdo/) walk on another date.
 
 **Verification scope, 9 December 2026:** festival details were checked on 26 November 2026 and fares and running times on this date from the booking lookup. This piece is a summary of official notices and timetables, not a first-hand account of the night.
+
+## Sources note
+Festival window, venue, and inquiry paraphrased from VisitKorea Yeosu Hyangiram Sunrise Festival **2026-11-26**. City bus clocks change — Yeosu boards beat this page.

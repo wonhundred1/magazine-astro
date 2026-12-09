@@ -85,9 +85,6 @@ Tea ice cream and green-tea noodles appear often in traveler notes — still tre
 - Drones and loud speakers annoy staff and birds.
 - **1330** · plantation **061-852-4540**.
 
-## Sources note
-Hours/fees paraphrased from VisitKorea Daehan Dawon and Boseong-gun tourism fee tables (checked 2026-11-26). Coaches change — terminal inquiry morning-of.
-
 ## The coach sets the day, not the ticket
 
 Daehan Dawon sits in a district with almost no lodging, so you sleep in Suncheon or Gwangju and work around the coach.
@@ -124,3 +121,6 @@ Suncheon prices spike for April–May and the October reed season. If the tea fi
 A taxi from Boseong town takes about ten minutes but is harder to find for the return — arrange a pickup time with the driver on the way out and the day stops being a gamble. The terraces are a working farm: stay on the paths and do not pick leaves. For the wetland and garden on the other day, use the [Suncheon Bay plan](/posts/suncheon-bay-garden/).
 
 **Verification scope, 9 December 2026:** hours and the 4,000-won adult ticket follow Boseong county and national tourism notices checked on 26 November 2026; the 8,600-won outbound and 7,900-won return fares and their frequencies were looked up on this date. Group bookings can restrict individual tea experiences, so call a few days ahead if that is the point of the visit.
+
+## Sources note
+Hours/fees paraphrased from VisitKorea Daehan Dawon and Boseong-gun tourism fee tables (checked 2026-11-26). Coaches change — terminal inquiry morning-of.

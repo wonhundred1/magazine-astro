@@ -87,14 +87,6 @@ Tongdosa is the **pine-path temple** you can reach most easily from Busan’s no
 - Pack out snacks; temple courts are not picnic grounds unless marked.
 - Dawn chant is a practice window — join only with posted guidance.
 
-## Sources note
-Entry/open hours paraphrased from **tongdosa.or.kr** admission page; Yangsan tourism + museum public pages cross-checked 2026-11-27. Museum renovation and Monday rules can move — morning phone/web check beats memory.
-
-### Related archive
-- [Gimhae royal tombs by BGL](/posts/gimhae-day-trip/)
-- [Gyeongju Bulguksa day](/posts/gyeongju-bulguksa-daytrip/)
-- [Jinhae Yeojwacheon](/posts/jinhae-yeojwacheon/)
-
 ## What the temple costs (almost nothing)
 
 Tongdosa charges no admission: temple cultural-heritage fees have been waived since 4 May 2023. Driving in adds a parking fee — 3,000 won for a compact car, 6,000 for a mid-size, 15,000 for a large vehicle — which public transport avoids entirely.
@@ -122,3 +114,11 @@ Because the temple schedule is a morning one, pick the room by the return axis t
 Rain makes the pine path slippery and the photographs flat, so switch to Yangsan's indoor sites or simply turn the day into a Busan city day from Nopo. Weekday mornings bring tour groups, with the main hall busiest between 10:30 and 12:00; the first half hour after opening is the quiet one.
 
 **Verification scope, 9 December 2026:** free admission follows the waiver in force since 4 May 2023 and the 08:30–17:30 hours are the temple's own notice; parking fees are the temple's tariff. Metro fares are the operator's current rate, and the Nopo-side bus tariff should be read at the terminal. For the Jirisan-side temple, compare [Hwaeomsa](/posts/gurye-hwaeomsa-day/).
+
+## Sources note
+Entry/open hours paraphrased from **tongdosa.or.kr** admission page; Yangsan tourism + museum public pages cross-checked 2026-11-27. Museum renovation and Monday rules can move — morning phone/web check beats memory.
+
+### Related archive
+- [Gimhae royal tombs by BGL](/posts/gimhae-day-trip/)
+- [Gyeongju Bulguksa day](/posts/gyeongju-bulguksa-daytrip/)
+- [Jinhae Yeojwacheon](/posts/jinhae-yeojwacheon/)

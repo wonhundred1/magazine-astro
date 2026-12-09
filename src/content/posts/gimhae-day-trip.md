@@ -86,14 +86,6 @@ Gimhae is the **easiest culture day** from a Busan hotel: light rail, free royal
 - Tomb park is a memorial landscape — keep voices low near ceremonial buildings.
 - **1330** for English help if signs confuse.
 
-## Sources note
-Hours/fees paraphrased from **Gimhae tourism portal** (Suro tomb) and **Gimhae National Museum** / VisitKorea pages (checked 2026-11-27). Monday closure and last-entry rules beat blog memory.
-
-### Related archive
-- [Tongdosa from Nopo](/posts/tongdosa-yangsan/)
-- [Jinhae Yeojwacheon](/posts/jinhae-yeojwacheon/)
-- [Maemiseong Geoje day](/posts/maemiseong/)
-
 ## Fares that stay under 10,000 won
 
 Gimhae is the one trip in this series you can make without buying a single intercity ticket. Busan metro's first zone is 1,600 won, and the Busan–Gimhae light rail is 1,600 won for one zone and 1,800 won for two on a transit card.
@@ -114,3 +106,11 @@ The royal tomb is free and opens 09:00–18:00 from November to February (08:00�
 Monday changes the plan: the museum shuts, so shift to the tomb and the Bonghwang-dong archaeological walk in the morning and use a paid indoor option such as the Gaya Theme Park in the afternoon. On rain, weight the day toward the museum and you can fill two hours without an umbrella.
 
 **Verification scope, 9 December 2026:** fares come from the operator's revised table (22 September 2025) and hours from Gimhae city tourism and the National Gimhae Museum; the light rail fare and 31-minute run were rechecked on this date. For the neighbouring coast, compare [Jinhae's Yeojwacheon](/posts/jinhae-yeojwacheon/) on a quiet-season day.
+
+## Sources note
+Hours/fees paraphrased from **Gimhae tourism portal** (Suro tomb) and **Gimhae National Museum** / VisitKorea pages (checked 2026-11-27). Monday closure and last-entry rules beat blog memory.
+
+### Related archive
+- [Tongdosa from Nopo](/posts/tongdosa-yangsan/)
+- [Jinhae Yeojwacheon](/posts/jinhae-yeojwacheon/)
+- [Maemiseong Geoje day](/posts/maemiseong/)

@@ -85,9 +85,6 @@ Regional specialties appear on municipal food pages — pick by **open shutters*
 - Tower and battle memorials are solemn sites; keep music low.
 - **1330** for English help; tower desk **061-542-0990**.
 
-## Sources note
-Tower hours/fee paraphrased from VisitKorea Jindo Tower; city-tour window from Jindo-gun tourism city-tour page (through **2026-11-29**). Coaches change — reconfirm morning-of.
-
 ## Eight coaches a day, and the last leaves at 15:30
 
 On the Jindo run the timetable matters more than the fare: eight departures decide the shape of the day.
@@ -118,3 +115,6 @@ The first is treating Nokjin and Jindo town as one place. Jindo Tower and Uldolm
 In winter, reduce the trip to the tower axis and come back for lunch in Mokpo. If the tidal race at Uldolmok is the point, check the tide table as well; when the timing is wrong, the tower view and the bridge are what you get. For the harbour cable car instead, that is a different day — see [Mokpo's cable car and Gohado](/posts/mokpo-marine-cable-gohado/).
 
 **Verification scope, 9 December 2026:** the 9,000-won standard and 11,800-won premium fares, the eight-a-day frequency and the 15:30 last departure are booking-lookup values from this date; the tower's winter hours and 1,000-won ticket are the county's notice. The city-tour season information is for 2026 and will restart on a new schedule.
+
+## Sources note
+Tower hours/fee paraphrased from VisitKorea Jindo Tower; city-tour window from Jindo-gun tourism city-tour page (through **2026-11-29**). Coaches change — reconfirm morning-of.

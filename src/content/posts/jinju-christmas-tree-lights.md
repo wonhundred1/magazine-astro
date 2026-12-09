@@ -101,14 +101,6 @@ Opening night (11/29) centered the **17:00** lighting — later calendar days st
 - Weekend free samples / kids programs are **announced only** — do not assume every night has cotton-candy service.
 - English **1330**. Festival inquiry **055-749-8588**. Reconfirm Jinju SNS / on-site boards the afternoon you go.
 
-## Sources note
-Dates, zones, free entry, and inquiry paraphrased from organizer listing (Festival Plus) and **Gyeongnam official blog** December pack. Opening lighting 17:00 / 11th edition / theme paraphrased from **Nocut News Gyeongnam CBS (2026-11-27)**. **lastVerified: 2026-12-05**.
-
-## Sources
-- Organizer listing — 2026-11-29~12-31; park + Rodeo; free; 055-749-8588
-- Nocut/Gyeongnam CBS — 11th festival; 11/29 17:00 lighting; through 12/31
-- Gyeongnam official blog (gnfeel) — same date/place pack
-
 ## When it is busy, and the last coach home
 
 The Chambit festival runs 29 November to 31 December 2026 at the Jinju Great Victory History Park and the Rodeo street, free.
@@ -123,3 +115,11 @@ The Chambit festival runs 29 November to 31 December 2026 at the Jinju Great Vic
 Coaches from Busan Seobu run 37 times a day with a 21:20 last departure, so leaving at 21:00 reaches Busan near 23:00 — a Jinju night removes that. The castle is free until 9 February 2027, so daylight at the fortress and the evening lights share one day.
 
 **Verification scope, 9 December 2026:** the 29 November–31 December 2026 period and free entry come from the city and the festival committee; the 37-a-day coach frequency and 21:20 last departure are from the intercity timetable. For the daylight version, see [Jinju Castle and the Namgang](/posts/jinju-castle-namgang/).
+
+## Sources note
+Dates, zones, free entry, and inquiry paraphrased from organizer listing (Festival Plus) and **Gyeongnam official blog** December pack. Opening lighting 17:00 / 11th edition / theme paraphrased from **Nocut News Gyeongnam CBS (2026-11-27)**. **lastVerified: 2026-12-05**.
+
+## Sources
+- Organizer listing — 2026-11-29~12-31; park + Rodeo; free; 055-749-8588
+- Nocut/Gyeongnam CBS — 11th festival; 11/29 17:00 lighting; through 12/31
+- Gyeongnam official blog (gnfeel) — same date/place pack

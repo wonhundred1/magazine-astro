@@ -86,9 +86,6 @@ We do **not** make up a “best cafe under the lights” list.
 - Ticketed contrast: [Christmas Village Busan](/posts/christmas-village-busan/)
 - Upcoming downtown: **Gwangbok-ro winter trees** (Jung-gu notices point to **2026-12-04** start — verify before a Nampo evening)
 
-## Sources note
-Dates/venue paraphrased from Busan Metropolitan Government EN event calendar and Busanjin-gu / Busan culture portal public festival notices. Lighting end minutes can differ by channel — recheck the evening you walk.
-
 ## Crowd timing on 1st Street
 
 Seomyeon's light band runs 18:00–24:00, long enough that the crowd is a matter of choosing an hour rather than missing out.
@@ -122,3 +119,6 @@ If you are sleeping in Haeundae or Gwangalli, leave Seomyeon before 22:00. The L
 Eat at 17:30 and move to the lights at 19:00: that single change removes most of the waiting. Tripods are impractical because shop displays spill into the walkway, so shoot handheld.
 
 **Verification scope, 9 December 2026:** the 29 October 2026–14 February 2027 period, the 18:00–24:00 band and free entry come from city and district public material, with the actual switch-on confirmed daily; Seomyeon's last trains differ by line, so check the line you are returning on. Restaurant figures are zone-level bands. For the beach version, see the [Haeundae light festival](/posts/haeundae-light-festival/); for the old downtown, [Gwangbok-ro winter lights](/posts/gwangbok-ro-winter-lights/).
+
+## Sources note
+Dates/venue paraphrased from Busan Metropolitan Government EN event calendar and Busanjin-gu / Busan culture portal public festival notices. Lighting end minutes can differ by channel — recheck the evening you walk.

@@ -53,7 +53,6 @@ Public tourism courses treat Andong as a **two-day walkable culture city**: muni
 3. **Optional culture:** municipal museum / folk village spots via map search — verify hours morning-of
 4. **Next hub:** Yeongju Museom / Buseoksa only with buses that actually line up ([Yeongju piece](/posts/yeongju-museom-village/))
 
-
 ## Hour-by-hour plan (arrival day + next-morning handoff)
 
 | Block | Plan |
@@ -90,9 +89,6 @@ Public tourism courses treat Andong as a **two-day walkable culture city**: muni
 - Bridge and reservoir parks stay quiet after late evening.
 - **1330** for English help; hotel front desks usually know the Hahoe bus stop name of the week.
 
-## Sources note
-Hub framing paraphrased from public Andong / VisitKorea course materials. Rail and local buses change — Korail + city boards beat frozen screenshots.
-
 ## Hotel budgets in three bands
 
 Andong accommodation splits cleanly by what you give up, not by stars. These are the bands that recur on booking screens for two people and one night; the payment page is always the final number.
@@ -122,3 +118,6 @@ Andong fills for the mask drama and for spring and autumn weekends; winter weekd
 Confirm three things before departure: KTX-Ieum seats before the room, because weekend seats go first; tomorrow's first Hahoe bus, read the night before; and any connection onward to Yeongju or Buncheon, checked two days ahead rather than on the platform.
 
 **Verification scope, 9 December 2026:** the price bands are recurring ranges seen on booking screens, not any single property's rate. KTX-Ieum times and fares belong to the Korail app, Hahoe opening hours follow the village's notice for the visit date, and Woryeonggyo stays open and free at night. Bus frequencies toward Hahoe change seasonally — treat the printed timetable at the terminal as the authority over anything here.
+
+## Sources note
+Hub framing paraphrased from public Andong / VisitKorea course materials. Rail and local buses change — Korail + city boards beat frozen screenshots.

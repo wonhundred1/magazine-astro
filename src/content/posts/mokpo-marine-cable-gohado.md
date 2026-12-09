@@ -96,9 +96,6 @@ No frozen “must bakery” list.
 - [Mokpo as a stay hub](/posts/mokpo-hub-stay/)
 - [Gatbawi & skywalk evening](/posts/mokpo-gatbawi-skywalk/)
 
-## Sources note
-Fares/hours paraphrased from **mmcablecar.com** and Mokpo tourism public pages on **2026-11-25**. Re-open the operator page the morning you ride.
-
 ## Two cable cars, two different queues
 
 Mokpo has a sea cable car linking North Harbour with Gohado, and a separate ropeway climbing Yudalsan. Searching "Mokpo cable car" mixes them, and choosing the wrong one puts you at the opposite end of the city. The sea cable car boards at North Harbour; the ropeway leaves from the foot of Yudalsan. When you take a taxi, say "North Harbour sea cable car" rather than the city name plus cable car, or you will be dropped at the mountain.
@@ -122,3 +119,6 @@ On Gohado, the sign at the exit splits two ways. The stair route reaches the obs
 If ticket sales stop, do not wait it out: switch to the old downtown modern-history street and the Gatbawi skywalk, both reachable on foot or by city bus with no additional cost for two. Attempting both the sea cable car and the Yudalsan ropeway on the same day fails on queue time alone, so pick one.
 
 **Verification scope, 9 December 2026:** fares follow the operator's public notice checked on 25 November 2026 and the window price outranks them; operating hours shorten with season and weather, so read the operator's notice on the morning. The round-trip figures are ordinary-cabin prices for two people. For the evening half of the day, see [Gatbawi and the skywalk](/posts/mokpo-gatbawi-skywalk/), and for where to sleep, the [Mokpo stay-hub piece](/posts/mokpo-hub-stay/).
+
+## Sources note
+Fares/hours paraphrased from **mmcablecar.com** and Mokpo tourism public pages on **2026-11-25**. Re-open the operator page the morning you ride.

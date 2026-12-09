@@ -97,14 +97,6 @@ If county SNS publishes a tighter band, **follow that notice**, not this sketch.
 - Pack out trash; winter wind steals light scarves — zip pockets.
 - English help: **1330**. Local inquiry **054-979-3211** — day-of the venue notice decides.
 
-## Sources note
-Dates, free entry, venue, address, and inquiry paraphrased from **VisitKorea open tourism detail** for 2026 Lucky Chilgok Christmas Market. Lighting ceremony and market-day paraphrased from **Chilgok County public SNS/notice**. Rail framing uses **Daegyeong Line → Waegwan Station** as the public front station — **timetables and booth calendars change**. **lastVerified: 2026-11-30**.
-
-## Sources
-- VisitKorea open tourism detail — 2026 Lucky Chilgok Christmas Market (2026-12-01~2027-01-10; free; Waegwan Station plaza; 054-979-3211)
-- Chilgok County public notice / SNS — lighting 2026-12-05 18:00; market days 12/5 & 12/24–26 12:00–20:00
-- Regional transit context — Daegyeong Line Waegwan Station station (check the venue notice)
-
 ## A market you reach by train
 
 Waegwan Station is 20 minutes from Daegu, and the Mugunghwa fare is 2,600 won — 5,200 won round trip. The venue is the station plaza, so there is no last mile at all.
@@ -121,3 +113,11 @@ Lights and trees run every evening from 1 December 2026 to 10 January 2027, but 
 Nearby winter light routes that need no ticket: [Suseong Light Art](/posts/suseong-light-art/) in Daegu and [Goseong Dongoe Lights](/posts/goseong-dongoe-lights/) on the south coast.
 
 **Verification scope, 9 December 2026:** Korail times and the 2,600-won fare come from the operator's schedule; the period, the four market days, hours and free entry are from the Chilgok Culture and Tourism Foundation (054-979-3211). Lights and stalls follow different calendars, which is the detail most visitors miss.
+
+## Sources note
+Dates, free entry, venue, address, and inquiry paraphrased from **VisitKorea open tourism detail** for 2026 Lucky Chilgok Christmas Market. Lighting ceremony and market-day paraphrased from **Chilgok County public SNS/notice**. Rail framing uses **Daegyeong Line → Waegwan Station** as the public front station — **timetables and booth calendars change**. **lastVerified: 2026-11-30**.
+
+## Sources
+- VisitKorea open tourism detail — 2026 Lucky Chilgok Christmas Market (2026-12-01~2027-01-10; free; Waegwan Station plaza; 054-979-3211)
+- Chilgok County public notice / SNS — lighting 2026-12-05 18:00; market days 12/5 & 12/24–26 12:00–20:00
+- Regional transit context — Daegyeong Line Waegwan Station station (check the venue notice)

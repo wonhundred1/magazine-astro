@@ -86,9 +86,6 @@ Skip the cable if the queue will kill your last coach — the free park already 
 - Cable cabins: no food inside; secure hats in wind.
 - **1330** English help · cable **061-535-9900** · Usuyeong desk **061-530-5541**.
 
-## Sources note
-Park free-entry and 09:00–18:00 hours paraphrased from VisitKorea / Haenam tourism and open-tourism notes. Cable fares/hours from public operator boards (reconfirm **mrcablecar.com** or phone). Coaches change — morning terminal inquiry beats any frozen blog table.
-
 ## Coaches, and the stop you have to ask about
 
 Usuyeong has almost no lodging of its own, so Mokpo is the base and the coach timetable is the frame.
@@ -115,3 +112,6 @@ Some Jindo-bound coaches stop at Usuyeong, but the ticket window has to confirm 
 Two nights make a steadier sequence: Friday and Saturday in Mokpo with Haenam or Jindo on the Saturday, home Sunday; washing up on a crowded Sunday morning coach is the alternative. Winter weekdays are the cheapest window, when 150,000-won hotels drop toward 100,000 won.
 
 **Verification scope, 9 December 2026:** the Haenam and Jindo fares and frequencies, including the eight-a-day Jindo service at 9,000 won, are booking-lookup values from this date; which Jindo coaches stop at Usuyeong must be asked at the window. Free entry and 09:00–18:00 hours are the site's notice. For the tower and tidal-race day, see [Jindo from Mokpo](/posts/jindo-mokpo-daytrip/).
+
+## Sources note
+Park free-entry and 09:00–18:00 hours paraphrased from VisitKorea / Haenam tourism and open-tourism notes. Cable fares/hours from public operator boards (reconfirm **mrcablecar.com** or phone). Coaches change — morning terminal inquiry beats any frozen blog table.

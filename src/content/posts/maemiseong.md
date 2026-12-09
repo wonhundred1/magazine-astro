@@ -88,14 +88,6 @@ Do not treat blog rankings as official. Save the place in Naver/Google the morni
 - Watch low railings with kids; wind off the water is real in winter.
 - Do not climb unfinished edges for a photo.
 
-## Sources note
-Geoje tourism + VisitKorea Sibang-ri listing paraphrased (checked 2026-11-27). Bus 2000 headways move — check the app in the morning.
-
-### Related archive
-- [Tongyeong Dongpirang day](/posts/tongyeong-dongpirang/)
-- [Jinhae Yeojwacheon](/posts/jinhae-yeojwacheon/)
-- [Gimhae royal tombs by BGL](/posts/gimhae-day-trip/)
-
 ## Fare, bus and the one rule
 
 Maemiseong is free: a stone-and-shell structure one man built on his own land above the sea. The only house rule is that you carry your rubbish out and do not climb the walls. The day's cost is the bus and the coffee.
@@ -134,3 +126,11 @@ A day trip covers Maemiseong alone; add Okpo and a night makes more sense, becau
 Geoje doubles in July and August and roughly halves in winter, so a winter night is good value; over the year-end, Friday and Saturday go first, so book two weeks out and plan a departure before 15:00.
 
 **Verification scope, 9 December 2026:** the 2000 bus and its headway, and café hours, are public information checked on this date and can change with the season. Maemiseong charges nothing and is private land opened to visitors, which is the reason for the carry-out rule rather than any ticket condition. For the harbour-and-market alternative, see [Tongyeong's Dongpirang lanes](/posts/tongyeong-dongpirang/).
+
+## Sources note
+Geoje tourism + VisitKorea Sibang-ri listing paraphrased (checked 2026-11-27). Bus 2000 headways move — check the app in the morning.
+
+### Related archive
+- [Tongyeong Dongpirang day](/posts/tongyeong-dongpirang/)
+- [Jinhae Yeojwacheon](/posts/jinhae-yeojwacheon/)
+- [Gimhae royal tombs by BGL](/posts/gimhae-day-trip/)

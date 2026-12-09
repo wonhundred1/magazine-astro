@@ -84,9 +84,6 @@ Call ahead only when language allows. Freeze no ranking.
 - Evening: [Gatbawi & skywalk from a Mokpo stay](/posts/mokpo-gatbawi-skywalk/)
 - East-Namhae contrast: Busan-hub archive on this magazine
 
-## Sources note
-Facts paraphrased from Mokpo city tourism and VisitKorea public pages. Hours, fares, and coach boards **change** — recheck the morning you move.
-
 ## Hotel budgets in three bands
 
 Mokpo has unusually wide price separation inside one small city. The three bands below are what actually repeats on booking screens for two people and one night; weekend and holiday rates move fast.
@@ -118,3 +115,6 @@ Mokpo closes out first on Friday and Saturday nights and over the year-end. If t
 Busan to Mokpo runs six times a day (08:10–18:40), 28,200 won standard and 36,600 won premium for 4 hours 15 minutes — exactly why this is not a day trip. Capture the Jindo and Haenam departures the night before, and check the cable car notice on the morning, because wind stops it. The [marine cable car and Gohado piece](/posts/mokpo-marine-cable-gohado/) covers sunset timing; [Gatbawi and the skywalk](/posts/mokpo-gatbawi-skywalk/) is the in-city evening route.
 
 **Verification scope, 9 December 2026:** price bands are winter booking-screen ranges, not a quoted property rate. Busan–Mokpo fares and frequency are from the intercity booking lookup on this date. Front-desk hours matter more than stars in the lowest band — some 30,000-won places stop checking guests in after 22:00, which strands a late coach arrival.
+
+## Sources note
+Facts paraphrased from Mokpo city tourism and VisitKorea public pages. Hours, fares, and coach boards **change** — recheck the morning you move.

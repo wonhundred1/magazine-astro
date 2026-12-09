@@ -83,9 +83,6 @@ We do **not** make up a “best night pond cafe” list.
 - Keep voices low on illuminated bridges; tripods off main pedestrian flow.
 - **1330** for English help.
 
-## Sources note
-Hours and fees paraphrased from Gyeongju city tourism pages for Woljeonggyo and Donggung & Wolji on **2026-11-25**. Ticket desk cutoffs matter more than sunset apps — recheck the night you walk.
-
 ## What the night costs, and the cutoff nobody reads
 
 Gyeongju's night circuit has low tickets and high transport, which is the opposite of most of this series.
@@ -109,3 +106,6 @@ Wet timber on the bridge is slippery and rain blurs the Wolji lighting, so the s
 If you are staying in Bomun, budget the taxi both ways — 20,000 won round trip cancels much of the price difference with a downtown room, which is the argument for moving the night's lodging into the city. The daylight temple version of this trip is the [Bulguksa day plan](/posts/gyeongju-bulguksa-daytrip/); combining both in one day shortens each.
 
 **Verification scope, 9 December 2026:** Wolji and Woljeonggyo hours follow the municipal tourism notice checked on 25 November 2026 and were rechecked on this date; the two-person total is entry fees plus an estimated taxi round trip, and the taxi app's quote outranks the estimate once a late-night surcharge applies.
+
+## Sources note
+Hours and fees paraphrased from Gyeongju city tourism pages for Woljeonggyo and Donggung & Wolji on **2026-11-25**. Ticket desk cutoffs matter more than sunset apps — recheck the night you walk.
