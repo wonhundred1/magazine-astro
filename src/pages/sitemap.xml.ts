@@ -12,6 +12,7 @@ export const GET: APIRoute = async () => {
 
   const urls = [
     { loc: `${SITE}/`, lastmod: posts[0]?.data.pubDate.toISOString().slice(0, 10) },
+    { loc: `${SITE}/before-you-go/`, lastmod: '2026-12-10' },
     { loc: `${SITE}/about/`, lastmod: '2026-12-09' },
     { loc: `${SITE}/privacy/`, lastmod: '2026-12-09' },
     { loc: `${SITE}/contact/`, lastmod: '2026-12-09' },

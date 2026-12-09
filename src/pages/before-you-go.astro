@@ -1,0 +1,195 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+/**
+ * Before You Go — the arrival hub.
+ *
+ * Deliberately not a post: it is a standing page, checked and dated, that collects the
+ * three decisions a visitor makes between the gate and the first morning. Guides are pulled
+ * from the posts collection by tag, so a draft guide never leaves a broken link here.
+ */
+const guides = (await getCollection('posts', ({ data }) => !data.draft && data.tags.includes('before-you-go'))).sort(
+  (a, b) => a.data.pubDate.valueOf() - b.data.pubDate.valueOf()
+);
+
+const bases = [
+  {
+    name: 'Busan',
+    when: 'You land at Gimhae, or leave by KTX',
+    href: '/posts/where-to-stay-southern-coast/',
+    morning: 'A day by metro, or the morning train',
+  },
+  {
+    name: 'Geoje',
+    when: 'The coast is the trip and you want two mornings',
+    href: '/posts/maemiseong/',
+    morning: 'Maemiseong before the crowd',
+  },
+  {
+    name: 'Tongyeong',
+    when: 'Harbour, market and the mural stairs',
+    href: '/posts/tongyeong-dongpirang/',
+    morning: 'Dongpirang at 09:00',
+  },
+  {
+    name: 'Suncheon',
+    when: 'The garden and the wetland',
+    href: '/posts/suncheon-bay-garden/',
+    morning: "Bus 52 to the garden's west gate",
+  },
+  {
+    name: 'Jeonju',
+    when: 'Hanok alleys, and you can spare a night',
+    href: '/posts/jeonju-hanok-long-day/',
+    morning: 'The village before 10:00',
+  },
+  {
+    name: 'Daegu',
+    when: 'The inland rail spine and theme trains',
+    href: '/posts/daegu-buncheon-santa-train/',
+    morning: 'Line 3 toward Suseongmot',
+  },
+];
+
+const steps = [
+  {
+    stage: 'Before you fly',
+    settle: 'Whether your phone takes an eSIM, and where you sleep on night one',
+    number: 'Dial *#06# and look for an EID; airport desks close at 22:00 (KT)',
+    href: '/posts/korea-esim-usim-pocket-wifi/',
+    label: 'eSIM, SIM or pocket Wi-Fi',
+  },
+  {
+    stage: 'At the gate',
+    settle: 'Data on, or join the counter queue for a 010 number',
+    number: 'Gimhae: KT 06:00–22:00, LG Uplus 06:30–23:00',
+    href: '/posts/korea-esim-usim-pocket-wifi/',
+    label: 'Counters and activation',
+  },
+  {
+    stage: 'First night',
+    settle: 'Which city you sleep in, and which vehicle you need at 08:00',
+    number: 'The first departure of your first morning',
+    href: '/posts/where-to-stay-southern-coast/',
+    label: 'Six bases, compared',
+  },
+  {
+    stage: 'Next morning',
+    settle: 'A seat before a room, and the terminal name on the ticket',
+    number: 'Daejeon–Jeonju is 1h30 and around 12,200 won, deluxe',
+    href: '/posts/daejeon-jeonju-day/',
+    label: 'Station-hub logic',
+  },
+];
+---
+
+<BaseLayout
+  title="Before You Go — arrival, data and a bed, checked once | Sigorhaus Magazine"
+  description="The three decisions between a Gimhae landing and your first morning: how you get online, where you sleep, and which vehicle your first day needs. Checked 10 December 2026."
+>
+  <article class="article">
+    <p class="meta">Hub · checked 2026-12-10</p>
+    <h1>Before you go — data, a bed, and the first morning, in that order</h1>
+    <p class="lede">
+      Landing at Gimhae with a suitcase and no data is the wrong order. This page puts the connectivity
+      decision, the first-night room and the first-morning vehicle in one place, with the hours and
+      fares this magazine has actually checked.
+    </p>
+
+    <h2>What this hub is for</h2>
+    <p>
+      Everything here happens before the sightseeing: a phone that works at the gate, a bed within reach
+      of the right vehicle, and a transfer that does not need a taxi you have not booked. Each guide
+      behind this page keeps its own checked date, and none of them quotes a live rate — the checkout
+      screen is the final word on price and stock.
+    </p>
+
+    <h2>The order that works</h2>
+
+    <table>
+      <thead>
+        <tr><th>Stage</th><th>Settle this</th><th>The number that decides</th><th>Guide</th></tr>
+      </thead>
+      <tbody>
+        {steps.map((step) => (
+          <tr>
+            <td>{step.stage}</td>
+            <td>{step.settle}</td>
+            <td>{step.number}</td>
+            <td><a href={step.href}>{step.label}</a></td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+
+    <p>
+      Read it top to bottom once, before you fly. The order matters more than the detail: a data
+      decision made at home removes the only queue a late landing cannot survive, and a room chosen
+      by your first morning removes the wasted 06:00 taxi.
+    </p>
+
+    <h2>Six bases, one decision</h2>
+
+    <table>
+      <thead>
+        <tr><th>Base</th><th>Sleep here when</th><th>First morning</th></tr>
+      </thead>
+      <tbody>
+        {bases.map((base) => (
+          <tr>
+            <td><a href={base.href}>{base.name}</a></td>
+            <td>{base.when}</td>
+            <td>{base.morning}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+
+    <p>
+      Busan is the gateway and usually the last night as well; the other five are one coach or one
+      train from it and repay a night rather than a day trip. The full comparison, including which
+      band you give up and what the room buys, is in
+      <a href="/posts/where-to-stay-southern-coast/">Where to stay on the southern coast</a>.
+    </p>
+
+    {guides.length > 0 && (
+      <>
+        <h2>Guides in this hub</h2>
+        <ul class="hub-list">
+          {guides.map((guide) => (
+            <li>
+              <a href={`/posts/${guide.id}/`}>{guide.data.title}</a>
+              <span class="hub-list__note">
+                {' '}— checked {guide.data.lastVerified ?? guide.data.pubDate.toISOString().slice(0, 10)}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </>
+    )}
+
+    <h2>What this hub does not do</h2>
+    <ul>
+      <li>It does not quote live prices or rankings; bands are ranges, and the booking screen wins.</li>
+      <li>It does not cover visas, immigration or quarantine — the embassy and the airline are the sources.</li>
+      <li>It does not sell you a car. Every route here works on light rail, metro and coach.</li>
+      <li>It is not a review of any single hotel; no property was paid to appear.</li>
+    </ul>
+
+    <h2>How it was checked</h2>
+    <p>
+      Fares come from the operators' own pages: KT's Korea SIM and eSIM manual, October 2026 edition,
+      and LG Uplus' Korea SIM pages, read on 9 December 2026. Counter hours belong to the airports and
+      change with flight schedules. Hotel bands are the ranges this magazine recorded in its city
+      guides between 24 November and 10 December 2026 for two people and one night — recurring
+      booking-screen bands, not a quoted rate for any property. Coach and light rail times are public
+      patterns; the board and the app outrank them on the day.
+    </p>
+    <p>
+      Corrections are welcome at
+      <a href="mailto:sigorhaus@gmail.com">sigorhaus@gmail.com</a> — a wrong number costs someone a
+      night. For English help on the ground, dial 1330.
+    </p>
+  </article>
+</BaseLayout>

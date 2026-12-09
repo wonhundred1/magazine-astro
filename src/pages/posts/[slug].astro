@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import Affiliate from '../../components/Affiliate.astro';
+import BeforeYouGo from '../../components/BeforeYouGo.astro';
 import { getCollection, render } from 'astro:content';
 
 export async function getStaticPaths() {
@@ -53,6 +54,7 @@ const related = all
     <Affiliate region={post.data.region} variant="note" />
     <AdSlot placement="articleTop" />
     <Content />
+    <BeforeYouGo />
     <Affiliate region={post.data.region} variant="box" />
     {post.data.sources?.length > 0 && (
       <section class="sources">

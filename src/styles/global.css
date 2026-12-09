@@ -243,3 +243,31 @@ main img {
   line-height: 1.55;
   color: var(--muted);
 }
+
+/* --- Before You Go hub (src/components/BeforeYouGo.astro, src/pages/before-you-go.astro) --- */
+.byg-strip {
+  margin: 2rem 0 1.25rem;
+  padding: 0.85rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  font-size: 0.98rem;
+}
+.article .byg-strip,
+.article .byg-strip a {
+  font-size: 0.98rem;
+}
+.hub-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 1.5rem;
+}
+.hub-list li {
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--line);
+  font-size: 1rem;
+}
+.hub-list li:first-child { border-top: none; }
+.hub-list a { font-weight: 600; }
+.hub-list__note { color: var(--muted); font-size: 0.9rem; }
