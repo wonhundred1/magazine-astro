@@ -21,7 +21,7 @@ koUrl: "https://blog.sigorhaus.com/geochang-christmas-tree-transit/"
 
 The **14th Geochang Christmas Tree Culture Festival** (제14회 거창크리스마스트리문화축제) lights the **Geochang County Office front plaza and rotary**, with program spill into the **SangSang Culture Center** area. The official festival site locks **2026-12-13 (Sun) ~ 2026-12-25 (Fri)**, theme **“빛으로 오신 예수, 소망으로 빛나는 거창”**, and **opening + tree lighting on 12/13 at 18:00**. Tree glow is framed **about 17:00 through 02:00**, with weather safety cutoffs. Daily cultural concerts sit in the evening window (notice often ~18:30–20:30). Inquiry **055-943-3579**. **Gyeongnam’s official December pack** repeats the same dates and plaza geography, and notes artificial-snow spray on the hour — treat snow as **changes from day to day**, not a guarantee every minute you stand outside.
 
-This is an **inland county-seat tree night**, not another coastal market stack and not a rewrite of **Jinju Chambit** or **Changdong snow street**. Geochang is cold, windy on the rotary, and workable on public transit only if you respect last coaches. Do not make up a same-day Busan round trip that collapses after the 20:00 encore.
+This is an **inland county-seat tree night**, not another coastal market stack and not a rewrite of the [Jinju Chambit trees](/posts/jinju-christmas-tree-lights/) or the [Changdong snow street](/posts/changdong-snow-festival/). Geochang is cold, windy on the rotary, and workable on public transit only if you respect last coaches. Do not make up a same-day Busan round trip that collapses after the 20:00 encore.
 
 ## Who it is for
 - Travelers who want a **free Advent/Christmas tree plaza** without a ticketed theme park
@@ -109,8 +109,3 @@ Later calendar nights skip the full opening worship block but keep **dusk-first 
 
 ## Sources note
 Dates, venue, opening 18:00, light hours, Christmas-night, and inquiry from **geochangchristmas.kr** overview and opening rundown pages. Province-level confirmation and snow note from **gnfeel** December 2026 festival pack and **Gyeongnam official channel** zip. Concert/craft windows paraphrased from official notices and secondary listings — **check the venue notice**. **lastVerified: 2026-12-05**.
-
-## Sources
-- geochangchristmas.kr — 14th festival overview + opening/lighting schedule
-- Gyeongnam official blog (gnfeel) — Dec 2026 Geochang tree entry
-- Gyeongnam official Kakao/X — December festival zip listing Geochang 12/13–12/25

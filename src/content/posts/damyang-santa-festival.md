@@ -95,19 +95,15 @@ If county SNS publishes a tighter stage clock, **that is the one to follow**. Ch
 
 ## Where to sleep
 - **Gwangju** is the base — denser lodging than cramming a thin Damyang motel after fireworks crowds.
-- Same-hub pairing with **ACC Winter Festa** or **Yangnim lights** works on **other evenings**.
-- Bamboo-garden (Juknokwon) daylight can share the a night in Gwangju on a **different day** from Santa Eve.
+- Same-hub pairing with [ACC Winter Festa](/posts/acc-winter-festa/) or [Yangnim lights](/posts/yangnim-christmas-lights/) works on **other evenings**.
+- Bamboo-garden (Juknokwon) daylight can share a night in Gwangju on a **different day** from Santa Eve.
 
 ## Manners and safety
 - Night landscape: no climbing light structures; keep kids inside staff rope on fireworks/laser.
 - Some workshops need **pre-registration** — county posts said November windows; day-of walk-up may fail.
 - Land ticket vs festival booth fees: ask before assuming one QR covers everything.
+- The land's winter gate closes at **18:00**, so daylight tree-tunnel photos need you inside by mid-afternoon; night temperatures drop fast once the sun is off the trees.
 - English help **1330**. Land inquiry **061-380-3149**. Reconfirm Damyang-gun SNS the afternoon you go.
 
 ## Sources note
 Festival dates, venue, opening 18:00, host, shuttle stops, and programme paraphrased from the **Damyang-gun official blog** and county press. Metasequoia Land hours/fee/inquiry paraphrased from **VisitKorea EN Metasequoia-lined Road**. **lastVerified: 2026-12-02**.
-
-## Sources
-- Damyang-gun official blog — 8th Santa Festival 2026-12-24~25; Metasequoia Land; 18:00 opening; shuttle
-- VisitKorea — Metasequoia Land hours/fee/061-380-3149
-- Damyang County public press — theme, Eve/Day stage line-up

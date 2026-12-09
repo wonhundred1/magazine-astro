@@ -116,8 +116,3 @@ Gwangju Metro costs 1,250 won on a card and 1,400 won for a single ticket, and C
 
 ## Sources note
 Dates, hours, venue, free entry, and inquiry paraphrased from the **ACC official event page**. Market two-session booth paraphrased from **ACC public recruitment / SNS** wording — seller lists change. **lastVerified: 2026-12-01**.
-
-## Sources
-- acc.go.kr — ACC Winter Festa (2026-12-18~12-27; 17:00–21:00; Asia Culture Plaza; free; 1899-5566)
-- ACC notice — local market, food trucks, pop-ups, outdoor performances
-- ACC market recruitment — session A 12/18–22 · session B 12/23–27

@@ -50,6 +50,8 @@ koUrl: "https://blog.sigorhaus.com/miryang-yeongnamnu-day/"
 | Mid afternoon | Buffer photos + warm drink via open-saved places near station or downtown; return to Miryang Station with **≥45–60 min** before your chosen Daegu train |
 | Evening | Back in Daegu; simple downtown dinner via open-map search |
 
+For another Daegu-hub evening on a different day, [E-World illumination](/posts/eworld-illumination/) runs to 28 February 2027 and the [Suseong light-art walk](/posts/suseong-light-art/) covers the year-end window — both are Daegu nights, not Miryang add-ons.
+
 ## What to see, in order
 1. **Yeongnamnu main pavilion** — Miryang tourism: **09:00–18:00**, **free**, year-round, office **+82-55-359-5590**; VisitKorea inquiry **1330** / **+82-55-356-1355**. River cliff view toward Sammun riverside park across the water
 2. **Annex / station area** — VisitKorea lists Neungpagak, Chimnyugak, Sajumun, Iljumun, and Cheonjingung in the pavilion area; treat names as orientation spots, not a crammed checklist race
@@ -77,9 +79,3 @@ koUrl: "https://blog.sigorhaus.com/miryang-yeongnamnu-day/"
 - Paid public parking exists for drivers; this public-transit piece assumes rail + walk/taxi
 - Quiet voices around plaques and shrine-adjacent corners; no drones over the cliff when crowds form
 - Carry water; toilets follow pavilion / parking facilities — verify on arrival
-
-## Sources
-- VisitKorea — Miryang Yeongnamnu Pavilion (fee free; open all year; address 324 Jungang-ro, Miryang-si; inquiry 1330 / +82-55-356-1355) — checked **2026-12-05**
-- Miryang-si tourism (miryang.go.kr) — Yeongnamnu 09:00–18:00 year-round, free admission, management office +82-55-359-5590; paid Yeongnamnu public parking — checked **2026-12-05**
-- Korail / rail pattern aggregators for Daegu·Dongdaegu ↔ Miryang; optional Busan/Gupo rail note (boards change — the Korail app is the final word) — checked **2026-12-05**
-

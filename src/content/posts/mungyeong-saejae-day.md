@@ -83,9 +83,3 @@ Carry water and a snack into the pass. Rural last-mile food density is thin on w
 - Dirt pass trail: decent shoes, layers, and a rain shell; winter wind on the ridge cuts harder than downtown Andong
 - Toilets cluster near the entrance / museum / set area — verify on arrival before you commit to Gate 2
 - No loud speakers on the historic path; pack out trash
-
-## Sources
-- VisitKorea — Mungyeongsaejae Provincial Park (operating hours open 24 hr; fee free; address 932 Saejae-ro; inquiry +82-54-571-0709) — checked **2026-12-05**
-- VisitKorea / Mungyeong municipal tourism — Mungyeongsaejae Open Set (Nov–Feb 09:00–17:00 / Mar–Oct 09:00–18:00; Adults ₩2,000 / teens ₩1,000 / children ₩500; closed Jan 1 / Seollal / Chuseok / filming; inquiry +82-54-571-4357) — checked **2026-12-05**
-- Intercity coach pattern aggregators for Andong↔Jeomchon(Mungyeong) and local Saejae bus boards (boards change — the terminal app is the final word) — checked **2026-12-05**
-

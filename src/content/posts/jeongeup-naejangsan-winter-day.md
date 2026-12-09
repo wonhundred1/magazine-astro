@@ -78,12 +78,6 @@ koUrl: "https://blog.sigorhaus.com/jeongeup-naejangsan-winter-daytrip-transit/"
 - Carry water; toilets follow park / temple / parking facilities — verify on arrival
 - Do not make up autumn-peak timing language for a December–February visit
 
-## Sources
-- VisitKorea — Naejangsa Temple (holiday N/A open all year; inquiry +82-63-538-8741; Jeongeup address) — checked **2026-12-03**
-- Public tourism / open-data temple fee boards (adults ~₩3,000 / teens ~₩1,200 / children ~₩700) — **reconfirm at station** — checked **2026-12-03**
-- Naejangsan cable car public notices (winter weekday/weekend hour; adult round-trip fare band ~₩8,000–11,000; inquiry +82-63-538-8120; weather holds) — checked **2026-12-03**
-- Intercity coach aggregators Jeonju↔Jeongeup (~₩5,500) and Jeongeup city bus 171- toward Naejangsan (sparse — the terminal app is the final word) — checked **2026-12-03**
-
 ## Winter hours, in one table
 
 The pieces that decide a winter day here are the cable car's short daylight window and the sparse rural bus, not the temple itself.

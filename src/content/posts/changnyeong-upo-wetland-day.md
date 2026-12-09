@@ -73,11 +73,6 @@ koUrl: "https://blog.sigorhaus.com/changnyeong-upo-wetland-daytrip-transit/"
 - Carry water; toilets follow Eco Center / parking facilities — verify on arrival
 - Pets are often restricted on county notices — check posted signs
 
-## Sources
-- VisitKorea — Changnyeong Upo Wetland (outdoor open-all-year; listed fee/holiday fields that track Eco Center operations; inquiry +82-55-530-1553 / 1330) — checked **2026-12-03**
-- Changnyeong-gun tourism (cng.go.kr) — Upo trail safety (24h open, sunset finish); Eco Center 09:00–18:00 last entry 17:00, closed Mondays & Jan 1; Eco Center fee listed free on county page (reconfirm vs VisitKorea EN fee table) — checked **2026-12-03**
-- Intercity coach pattern aggregators for Daegu Seobu ↔ Changnyeong; Changnyeong rural bus 14- toward Upo/Sejin (boards change — terminal / county bus the notice is the one to follow) — checked **2026-12-03**
-
 ## Free entry, and the coach that reaches it
 
 Upo Wetland charges nothing: the trail is open around the clock and the ecology centre is free. The only cost is the coach from Daegu.

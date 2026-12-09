@@ -119,8 +119,3 @@ For the free Daegu alternative, see [Suseong Light Art](/posts/suseong-light-art
 
 ## Sources note
 Season window, charged entry, address, host, and inquiry paraphrased from **VisitKorea E-World Illumination** and the **E-World park** pages. Operating clocks and ticket types paraphrased as **subject to eworld.kr official calendar** — third-party fare tables drift. **lastVerified: 2026-11-30**.
-
-## Sources
-- VisitKorea EN — E-World Illumination (2026-11-21 ~ 2027-02-28; charged; eworld.kr; +82-70-7549-8112)
-- VisitKorea EN — E-World park basic info (address Duryugongwon-ro 200; hours subject to change)
-- eworld.kr — day-of operating calendar and ticket options (check the venue notice)
