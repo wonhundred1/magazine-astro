@@ -78,9 +78,3 @@ We name **zones and search methods**, not unverified restaurant brands. If a hal
 - Slopes + sea wind: decent shoes; winter and shoulder seasons still cut colder than Jinju downtown
 - Carry water; toilets follow parking / tourism facilities — verify on arrival
 - Weekend peak: share plaza space; do not block lanes for group photos
-
-## Sources
-- Namhae-gun tourism materials — German Village free orientation; Paidok Exhibition Hall hours/fee/inquiry (**+82-55-860-3540** / village desk **+82-55-860-8656**) — checked **2026-12-05**
-- VisitKorea / Korea tourism destination paraphrases — Namhae German Village / Namhae German Exhibition Hall (address **89-7 Dogil-ro**; ~09:00–18:00; ~₩1,000; closed-day reconfirm) — checked **2026-12-05**
-- Intercity coach pattern aggregators and Namhae-gun traffic notices for Jinju↔Namhae (boards change — the terminal app is the final word) — checked **2026-12-05**
-

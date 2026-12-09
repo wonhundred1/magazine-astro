@@ -118,8 +118,3 @@ Coaches from Busan Seobu run 37 times a day with a 21:20 last departure, so leav
 
 ## Sources note
 Dates, zones, free entry, and inquiry paraphrased from organizer listing (Festival Plus) and **Gyeongnam official blog** December pack. Opening lighting 17:00 / 11th edition / theme paraphrased from **Nocut News Gyeongnam CBS (2026-11-27)**. **lastVerified: 2026-12-05**.
-
-## Sources
-- Organizer listing — 2026-11-29~12-31; park + Rodeo; free; 055-749-8588
-- Nocut/Gyeongnam CBS — 11th festival; 11/29 17:00 lighting; through 12/31
-- Gyeongnam official blog (gnfeel) — same date/place pack

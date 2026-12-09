@@ -96,7 +96,7 @@ If city SNS tightens the spray clock or cancels for wind, **that is the one to f
 ## Where to sleep
 - **Changwon** is the base — denser lodging than cramming a thin alley guesthouse after 21:00 crowds.
 - Busan can work as a **same-day evening hop only if** the return notice is realistic; default is still a night in Changwon.
-- Pair with **Jinhae canal quiet day** or **Tongyeong** on other calendar days — not the same evening as a full ticketed Busan Christmas Village night unless you split energy.
+- Pair with a [Jinhae canal quiet day](/posts/jinhae-yeojwacheon/) or [Tongyeong](/posts/tongyeong-dongpirang/) on other calendar days — not the same evening as a full ticketed Busan Christmas Village night unless you split energy.
 
 ## Manners and safety
 - Snow machines and light structures: no climbing; keep kids clear of spray nozzles and wet pavement slip zones.
@@ -105,10 +105,3 @@ If city SNS tightens the spray clock or cancels for wind, **that is the one to f
 
 ## Sources note
 Festival end date from **Changwon Tourism** calendar. Night clock and hourly snow duration paraphrased from **Gyeongnam Province official blog** December festival pack and **Yonhap / Asia Today** city brief (2026-11-04). Art Village save/hours/inquiry from **changdongartvillage.kr** / VisitKorea listsings. **lastVerified: 2026-12-05**.
-
-## Sources
-- Changwon Tourism — 7th Changdong Snow Festival 2026-10-30~12-31
-- Gyeongnam official blog (gnfeel) — Fri/Sat/Sun+Eve 18:00–21:00; 15-min hourly snow
-- Yonhap / Asia Today citing Changwon City — same spray pattern through year-end
-- Changdong Art Village — address / 055-222-2155
-

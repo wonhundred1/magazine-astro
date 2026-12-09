@@ -120,9 +120,3 @@ From Tongyeong the coach takes 21–23 minutes for 2,900 won, 42 or more a day, 
 
 ## Sources note
 Date/place/program from **Gyeongnam official blog (gnfeel)** December 2026 pack and **Gyeongnam official channel** zip. Organiser from **public standard festival dataset**. County phone from **goseong.go.kr** department listings. Nightly minute-clock left changes from day to day on purpose. **lastVerified: 2026-12-05**.
-
-## Sources
-- Gyeongnam official blog (gnfeel) — 빛으로 만나는 문화축제 2026-11-25~2027-01-31 Dongoe Plaza
-- Gyeongnam official Kakao/X — December festival zip
-- Public data festival row — Goseong Tree Festival Committee / Dongoe Plaza
-- Goseong-gun — main 055-670-2114; culture arts 055-670-2201; tourism 055-670-2806

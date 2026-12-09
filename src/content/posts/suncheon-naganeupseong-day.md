@@ -91,9 +91,3 @@ We do not make up café or restaurant names in this magazine. Official Nagan pag
 - Drones and loudspeakers are a poor fit over occupied roofs — follow on-site rules
 - Carry water; toilets follow visitor facilities — verify on arrival
 - Winter early close (**17:30** Nov–Jan) means you leave with daylight still useful for the bus stop
-
-## Sources
-- Suncheon City — Naganeupseong (suncheon.go.kr/nagan) ticketing hours + admission table + inquiry **+82-61-749-8831** — checked **2026-12-03**
-- VisitKorea destination — Naganeupseong Folk Village / 순천 낙안읍성 (address **30 Chungmin-gil**, seasonal hours, fee) — checked **2026-12-03**
-- Suncheon Naganeupseong city-bus information (routes **16 / 61 / 63 / 68** trip-count; live times via its.sc.go.kr) — checked **2026-12-03**
-

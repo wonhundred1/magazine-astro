@@ -117,8 +117,3 @@ For the other free Gwangju nights, see [ACC Winter Festa](/posts/acc-winter-fest
 
 ## Sources note
 Season dates, lighting time, main-stage window, host, and programme paraphrased from **visityangnim.kr** and **Nam-gu culture tourism**. Side market windows paraphrased from **Newsis 2026-11-27** city briefing. **lastVerified: 2026-12-02**.
-
-## Sources
-- visityangnim.kr — 2026 Yangnim & Christmas Culture Festival overview
-- namgu.gwangju.kr culture tourism — festival page; 062-607-2312
-- Newsis 2026-11-27 — tree through 2027-01-15; flea-market and main-stage windows

@@ -118,8 +118,3 @@ For light routes still running this season, see [Suseong Light Art](/posts/suseo
 
 ## Sources note
 Dates, venue, host, inquiry, and homepage paraphrased from **Daejeon Tourism** festival detail. Hours, opening stage, and drone-show paraphrased from **Yuseong-gu** public notice wording — day-of SNS/check the venue notice. **lastVerified: 2026-12-01**.
-
-## Sources
-- Daejeon Tourism — 2026 Yuseong Hot Spring Christmas Festival (2026-12-04~12-06; Yurim Park; 042-611-2080; ysfesta.com)
-- Yuseong-gu public notice — 11:00–21:00; 12/4 18:00 opening + drone light show
-- Regional realistic transit notes — Daejeon Station / Yuseong lodging as hub station

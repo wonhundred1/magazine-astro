@@ -85,9 +85,3 @@ Parking exists on public tourism pages (paid band) if a companion drives; this g
 - Carry water; toilets follow garden / parking facilities — verify on arrival
 - Voices down near residential edges; no drones / loud speakers when evening crowds form
 - Pair later with other Jeonju-hub days ([Naejangsan winter](/posts/jeongeup-naejangsan-winter-day/), Hanok long day) as **separate** calendar days — stacking Namwon + mountain trail + late Busan coach usually collapses
-
-## Sources
-- VisitKorea — Gwanghalluwon Garden (hours Apr–Oct 08:00–21:00 / Nov–Mar 08:00–20:00; free after 18:00; fee adults ₩4,000 / teens ₩2,000 / children ₩1,500; inquiry +82-63-620-8907; address 1447 Yocheon-ro, Namwon) — checked **2026-12-05**
-- Namwon-si tourism / namwon.go.kr tour pages (evening free window; inquiry +82-63-625-4861) — checked **2026-12-05**
-- Intercity coach pattern aggregators Jeonju↔Namwon (~1h frequent daytime — the terminal app is the final word) — checked **2026-12-05**
-

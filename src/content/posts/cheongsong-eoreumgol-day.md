@@ -73,11 +73,6 @@ Cheongsong **Eoreumgol** (얼음골) sits under **Juwangsan** as a UNESCO Global
 - Carry water; toilets follow geopark / parking facilities — verify on arrival
 - No drones / loud speakers near viewing lines when crowds form on cold weekends
 
-## Sources
-- VisitKorea — Cheongsong Eoreumgol Valley (operating hours open 24 hr; fee free; inquiry +82-54-870-6111) — checked **2026-12-03**
-- Cheongsong UNESCO Global Geopark / county tourism contact (csgeop.cs.go.kr) — checked **2026-12-03**
-- Intercity coach pattern aggregators for Andong↔Cheongsong and Dongdaegu↔Cheongsong (boards change — the terminal app is the final word) — checked **2026-12-03**
-
 ## Two buses, three departures
 
 Eoreumgol takes two buses from Andong: an intercity coach toward Cheongsong or Juwangsan, then a county bus to Naeryong-ri. Departures are thin enough that the morning has to be built around them.

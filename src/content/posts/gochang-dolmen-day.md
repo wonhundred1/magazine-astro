@@ -23,7 +23,7 @@ koUrl: "https://blog.sigorhaus.com/gochang-dolmen-day/"
 **Gochang Dolmen Site** (고창 고인돌 유적) is the dense Bronze Age cluster inside Jeonbuk’s **Gochang-eup** area — part of the serial UNESCO World Heritage set with Hwasun and Ganghwa. VisitKorea spots the park–museum address at **74 Goindolgongwon-gil, Gochang-eup, Gochang-gun, Jeonbuk-do**. The **outdoor dolmen park** reads as a **free** walk-in on public tourism materials; the **Gochang Dolmen Museum** is the paid, clocked layer. Sleep in hotel-rich **Gwangju**. Treat Gochang as a same-day radius from U-Square, not a fantasy Busan round trip and not a crammed double with Seonunsa unless buses cooperate.
 
 ## Who it is for
-- Travelers already on a **Gwangju hub** (ACC, Damyang spoke, Songjeong rail) who want a UNESCO heritage day without needing a car
+- Travelers already on a **Gwangju hub** ([ACC](/posts/acc-winter-festa/), [Damyang spoke](/posts/damyang-bamboo-garden-day/), Songjeong rail) who want a UNESCO heritage day without needing a car
 - Readers who accept **museum Monday closures** and will aim for a Tuesday–Sunday window in winter hours
 - People willing to **screenshot sparse rural last-mile buses** (or budget a taxi buffer) before leaving the hotel
 - Optional temple walkers who treat **Seonunsa** as a second stop only when daylight and return coaches still fit
@@ -93,9 +93,3 @@ We do **not** make up a Gochang “must restaurant” list.
 - Winter wind on open fields cuts harder than Gwangju downtown; layers, water, non-slip shoes
 - Carry a toilet plan — facilities follow museum / parking / temple nodes; verify on arrival
 - **1330** for English travel help; museum inquiry **+82-63-560-8666**
-
-## Sources
-- VisitKorea — Gochang Dolmen Site [UNESCO World Heritage] (address 74 Goindolgongwon-gil; museum Mar–Oct 09:00–18:00 / Nov–Feb 09:00–17:00; closed Mondays & Jan 1; adults ₩3,000 / teens ₩2,000 / children ₩1,000; inquiry +82-63-560-8666; ~2 hr visit) — checked **2026-12-05**
-- Gochang-gun tourism / Visit Gochang fee boards (Dolmen Museum; Seonunsa free-admission on county tourism — reconfirm against VisitKorea temple fee bands) — checked **2026-12-05**
-- Intercity coach aggregators Gwangju (U-Square) ↔ Gochang Terminal (~40–55 min; adult fare band ~₩4,500–7,000 by grade — the terminal app is the final word) — checked **2026-12-05**
-
