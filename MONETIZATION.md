@@ -41,9 +41,9 @@ them is the most common cause of "ads.txt not found/incorrect" warnings.
 
 ## 2. Affiliate links
 
-`affiliateTemplates.stay` and `affiliateTemplates.tour` are empty, so no affiliate
-box renders anywhere. Fill a template and the box appears on every post whose
-`region` exists in `REGION_PLANS`.
+**On since 2026-12-09.** `affiliateTemplates.stay` and `affiliateTemplates.tour` are filled, so
+the disclosure note and the booking box render on every post whose `region` exists in
+`REGION_PLANS` (all 42 regions used by the 58 posts).
 
 - `{query}` is replaced with `stayCity` (hotels) or `tourQuery` (tours) from
   `REGION_PLANS`, already URL-encoded.
@@ -59,6 +59,27 @@ export const affiliateTemplates = {
   tour: 'https://www.klook.com/en-US/search/?query={query}&aid={aid}',
 };
 ```
+
+### Live values (2026-12-09)
+
+| Offer | Template | ID |
+|---|---|---|
+| Hotels | `https://www.stay22.com/allez/roam?aid={aid}&address={query}%2C%20South%20Korea&campaign=sigorhaus_magazine_stay` | `aid: sigorhaus` |
+| Tours & tickets | `https://www.klook.com/en-US/search/?query={query}&aid={klookaid}` | `klookaid: 147206` |
+
+- Stay22 Allez parameters are documented at `dev.stay22.com/docs/allez/parameters`.
+  `roam` lets Stay22 pick the provider (Agoda, Booking.com, Expedia…) per reader.
+  Checked 2026-12-09: the link lands on a live Agoda search page for the city.
+- Klook: the partner dashboard states that `www.klook.com/...?aid=<AID>` is a valid tracked
+  link (`s.klook.com` short links do not track). Checked 2026-12-09: the search URL rewrites
+  itself with `utm_campaign=147206`.
+
+### Stay22 site script
+
+`stay22.lmaId` (script `6b195dc61fc376f1256201a2`, domain `sigorhaus.com`) is printed into
+`<head>` by `BaseLayout.astro` when the id is set. It covers `magazine.sigorhaus.com` because
+the script is registered for the whole domain. In the Stay22 Hub: Lift on, Spark on with
+`/privacy`, `/about`, `/contact` excluded, Nova on. Set `lmaId: ''` to stop loading it.
 
 ### Where the box appears
 
@@ -79,8 +100,9 @@ The English strings live in `disclosure` in `src/data/monetization.ts`.
 
 ## 3. What this branch does NOT do
 
-- It does not push, deploy or change the live site.
-- It adds no affiliate link with a real tracking id (the templates are empty).
+- It does not push, deploy or change the live site (that happens after review).
+- It does not bake an ad unit id: `articleTopSlot` / `articleEndSlot` stay empty until
+  manual units exist in AdSense.
 - It does not add a consent management platform. Before taking EEA/UK traffic with
   personalised ads, enable Google's certified CMP (Funding Choices, free in
   AdSense → Privacy & messaging). Without it, AdSense will not serve personalised
@@ -91,9 +113,8 @@ The English strings live in `disclosure` in `src/data/monetization.ts`.
 ```sh
 npm install
 npm run build          # must pass
-npm run preview        # open a post: no ad box, no affiliate box (templates empty)
-PUBLIC_ADSENSE_CLIENT=ca-pub-1164265543802641 npm run build
-npm run preview        # head now contains adsbygoogle.js; ad units still hidden
+npm run preview        # open a post: disclosure note near the title, booking box before Sources
 ```
 
-Set a template with a test URL in `affiliateTemplates` to preview the affiliate box.
+Check on the preview: every affiliate link opens a live Stay22 / Klook search for its city,
+carries `rel="sponsored nofollow noopener"`, and the disclosure line appears before the body.

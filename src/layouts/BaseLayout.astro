@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { adsense, adsenseEnabled } from '../data/monetization';
+import { adsense, adsenseEnabled, stay22Enabled, stay22Snippet } from '../data/monetization';
 const {
   title = 'Sigorhaus Magazine',
   description = 'Place with accuracy. Stories with warmth. Sources made clear.',
@@ -25,6 +25,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://magazine.si
         crossorigin="anonymous"
       ></script>
     )}
+    {stay22Enabled && <script is:inline set:html={stay22Snippet} />}
     <link rel="canonical" href={canonical} />
     <meta property="og:type" content="article" />
     <meta property="og:title" content={title} />

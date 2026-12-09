@@ -41,20 +41,47 @@ export const adsenseEnabled = /^ca-pub-\d{10,}$/.test(adsense.client);
  * Leave a template empty until you have the real pattern; the box stays hidden.
  */
 export const affiliateTemplates = {
-  stay: '', // hotels — Stay22 / Trip.com / Agoda / Booking.com
-  tour: '', // tours & tickets — Klook / MyRealTrip / Trip.com
+  // Stay22 Allez (roam) — documented parameters: dev.stay22.com/docs/allez/parameters
+  // `address` takes the city; the country keeps the geocoder inside Korea.
+  stay: 'https://www.stay22.com/allez/roam?aid={aid}&address={query}%2C%20South%20Korea&campaign=sigorhaus_magazine_stay',
+  // Klook affiliate: a plain klook.com URL plus `?aid=` is the partner's own tracked form.
+  tour: 'https://www.klook.com/en-US/search/?query={query}&aid={klookaid}',
 };
 
 export const affiliateVars: Record<string, string> = {
-  aid: '', // Stay22 / Klook affiliate id
+  aid: 'sigorhaus', // Stay22 AID
+  klookaid: '147206', // Klook affiliate ID
   allianceid: '', // Trip.com
   sid: '', // Trip.com
 };
 
+/**
+ * Stay22 LetMeAllez script (Lift + Spark + Nova), created 2026-12-09 for sigorhaus.com.
+ * Empty id -> no third-party script is loaded at all.
+ */
+export const stay22 = {
+  lmaId: '6b195dc61fc376f1256201a2',
+};
+
+export const stay22Enabled = /^[a-f0-9]{24}$/i.test(stay22.lmaId);
+
+/** The loader exactly as the Stay22 Hub hands it out; empty when no id is set. */
+export const stay22Snippet = stay22Enabled
+  ? `(function (s, t, a, y, twenty, two) {
+  s.Stay22 = s.Stay22 || {};
+  s.Stay22.params = { lmaID: '${stay22.lmaId}' };
+  twenty = t.createElement(a);
+  two = t.getElementsByTagName(a)[0];
+  twenty.async = 1;
+  twenty.src = y;
+  two.parentNode.insertBefore(twenty, two);
+})(window, document, 'script', 'https://lma.stay22.com/letmeallez.js');`
+  : '';
+
 export const disclosure = {
   en:
-    'This article contains affiliate links. If you book or buy through them, Sigorhaus may earn a commission at no extra cost to you. Places and prices are checked independently of those links.',
-  short: 'Affiliate links · we may earn a commission',
+    'This article contains affiliate links. If you book or buy through them, Sigorhaus earns a commission at no extra cost to you. Places and prices are checked independently of those links.',
+  short: 'Affiliate links · we earn a commission',
 };
 
 export interface AffiliateOffer {
