@@ -81,9 +81,6 @@ If you already rode the cable at sunset, flip the order: shorter Gatbawi walk fi
 - [Mokpo base card](/posts/mokpo-hub-stay/)
 - [Marine cable & Gohado](/posts/mokpo-marine-cable-gohado/)
 
-## Sources note
-Stop descriptions paraphrased from **mokpo.go.kr/tour** citytour pages (public). Reconfirm access and any temporary closures the afternoon you go.
-
 ## A city bus, a card and one free transfer
 
 Gatbawi is reachable without a car: about 15 minutes by city bus from Mokpo Station, 1,600 won on a card and 1,700 won in cash, with one free transfer within 40 minutes of tapping out.
@@ -121,3 +118,6 @@ If anyone in the party is uneasy about transparent floors, show them a photograp
 Rain rules out the coastal walk, so switch to the old-town modern history museum. Strong wind can close the deck, so check the site notice on arrival.
 
 **Verification scope, 9 December 2026:** bus fares — 1,600 won by card, 1,700 in cash — the 40-minute transfer window and the 14-minute ride come from the city bus guide consulted on this date, and route last buses vary. Entrance to the coastal walk is free. For the harbour crossing, see [the marine cable car and Gohado](/posts/mokpo-marine-cable-gohado/).
+
+## Sources note
+Stop descriptions paraphrased from **mokpo.go.kr/tour** citytour pages (public). Reconfirm access and any temporary closures the afternoon you go.

@@ -89,9 +89,6 @@ We do **not** rank “best sunrise café.”
 - Free food lines: one portion etiquette.
 - **1330**; foundation **054-289-7852**.
 
-## Sources note
-Festival dates, free entry, square address, and program themes paraphrased from VisitKorea Homigot Sunrise Festival and Pohang Cultural Foundation public pages on **2026-11-26**. Bus clocks change — city boards beat this page.
-
 ## Night transport, minute by minute
 
 People who "fail" a Homigot sunrise fail between 23:00 and 02:00, when the bus that looked fine on a map thins out and the taxi queue doubles. The station and terminal sit 30–40 minutes from the square by car and 40–60 by city bus; after midnight the gaps widen sharply.
@@ -114,3 +111,6 @@ The square feels 3–5°C colder than downtown, because the sea wind goes throug
 For one night the axis is Haemaji-ro and Jukdo, not the station district. If the taxi ride from the room to the square is under 20 minutes you can watch the midnight stage and be back before 01:00; from a station-side room the same trip runs 40 minutes each way and collides with the post-sunrise queue. Measure "hotel → Homigot Haemaji Square" driving time before booking — over 25 minutes is the wrong side of town. Keep Guryongpo for the morning after; the [daylight Homigot and Guryongpo plan](/posts/pohang-homigot-winter/) covers that half.
 
 **Verification scope, 9 December 2026:** festival dates, free entry, venue address and contact are from the national tourism listing and the Pohang Cultural Foundation; the sunrise time is the published meteorological figure for 1 January; road and bus times are operator ranges, not a timed run. Bus clocks, temporary shuttles and closures are set by the city on the day — check the square's notice and 1330 before leaving the hotel.
+
+## Sources note
+Festival dates, free entry, square address, and program themes paraphrased from VisitKorea Homigot Sunrise Festival and Pohang Cultural Foundation public pages on **2026-11-26**. Bus clocks change — city boards beat this page.

@@ -90,14 +90,6 @@ Names along the canal churn. Seasonal pop-ups are not place-registration invento
 - Navy / open-base programs: follow steward directions; no drone freelancing over restricted zones.
 - Pack out cups; canal water is not a trash chute.
 
-## Sources note
-Festival window and cherry-spot list paraphrased from **VisitKorea Gunhangje** materials (checked 2026-11-27). Coach times change — **Seobu boards + Bustago** beat frozen screenshots. Pair later with [Tongyeong](/posts/tongyeong-dongpirang/) or [Maemiseong](/posts/maemiseong/) on other days.
-
-### Related archive
-- [Tongyeong Dongpirang day](/posts/tongyeong-dongpirang/)
-- [Geoje Maemiseong day](/posts/maemiseong/)
-- [Gimhae royal tombs by BGL](/posts/gimhae-day-trip/)
-
 ## The fare that cannot be booked online
 
 Jinhae is one coach away from Busan, but this corridor sells seats at the window rather than in an app, so a weekend afternoon arrival means queueing to buy a ticket.
@@ -123,3 +115,11 @@ The last coach at 22:00 means you can stay for dinner, but seats fill on the ret
 If you go during the festival, arriving before 08:00 is the only real answer; after 09:00 a single clean photograph at the stream entrance is hard. In the quiet season the pattern inverts, with 14:00–16:00 the emptiest window — and the railway at Gyeonghwa Station becomes a slow, unhurried stop rather than a queue.
 
 **Verification scope, 9 December 2026:** the 6,700-won fare, the one-hour run and the 27-a-day frequency are the terminal timetable as consulted on this date; tickets for this route are issued at the counter, so an app search will not show them. Festival road closures and stall layout are set annually by the district. On a festival day start with the [Seomyeon evening lights](/posts/seomyeon-light-festival/) instead if you cannot arrive before 08:00.
+
+## Sources note
+Festival window and cherry-spot list paraphrased from **VisitKorea Gunhangje** materials (checked 2026-11-27). Coach times change — **Seobu boards + Bustago** beat frozen screenshots. Pair later with [Tongyeong](/posts/tongyeong-dongpirang/) or [Maemiseong](/posts/maemiseong/) on other days.
+
+### Related archive
+- [Tongyeong Dongpirang day](/posts/tongyeong-dongpirang/)
+- [Geoje Maemiseong day](/posts/maemiseong/)
+- [Gimhae royal tombs by BGL](/posts/gimhae-day-trip/)

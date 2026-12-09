@@ -85,9 +85,6 @@ We do **not** make up a “best cafe under the trees” ranking.
 - Same winter window: [Seomyeon Light Festival](/posts/seomyeon-light-festival/) · [Haeundae Light Festival](/posts/haeundae-light-festival/)
 - Ticketed contrast: [Christmas Village Busan](/posts/christmas-village-busan/)
 
-## Sources note
-Period and ceremony paraphrased from **Busan Jung-gu Office** public SNS (2026 festival dates + 12/4 17:30 lighting) and Jung-gu culture tourism festival overview. Program minutiae change — recheck SNS the week you go.
-
 ## Crowd timing on a narrow street
 
 The switch-on was 4 December at 17:30, and the lights come on every evening after that. Gwangbok-ro is narrow, so the bottleneck forms inside the lit section rather than at its ends.
@@ -119,3 +116,6 @@ On a weekend evening, takeaway counters on the same street beat a long sit-down 
 If you are building a daytime plan around this, put Jagalchi and BIFF Square in the morning and return to the tree in the evening rather than trying to hold both in one loop.
 
 **Verification scope, 9 December 2026:** the 4 December 2026–31 January 2027 period, free entry and the switch-on time come from the district notice checked on 25 November 2026; prices and waits are as observed at the shop and shift with the hour, so budget for two with some slack. Gwangbok-ro's alleys are too narrow for luggage and strollers — leave bags at the hotel. For the beach-side version of the same event season, see the [Haeundae light festival](/posts/haeundae-light-festival/).
+
+## Sources note
+Period and ceremony paraphrased from **Busan Jung-gu Office** public SNS (2026 festival dates + 12/4 17:30 lighting) and Jung-gu culture tourism festival overview. Program minutiae change — recheck SNS the week you go.

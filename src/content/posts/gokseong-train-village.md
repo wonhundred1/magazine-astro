@@ -88,9 +88,6 @@ County pages mention river-fish and local produce categories — choose by **ope
 - Forest contrast: [Damyang bamboo day](/posts/damyang-bamboo-garden-day/)
 - Coast contrast later: [Suncheon Bay Garden](/posts/suncheon-bay-garden/) if already published on your trip list
 
-## Sources note
-Admission and ride tables paraphrased from Gokseong-gun culture tourism fee pages (including steam winter-slot notes). Reconfirm the morning you travel — steam suspensions are common in cold months.
-
 ## Park entry, rides and the real total
 
 At the train village, admission and rides are separate, and what you board doubles the total.
@@ -120,3 +117,6 @@ First, the terminal is farther from the park than it looks: about five minutes b
 With children, start with the indoor exhibition hall and keep one ride for a cold day. If steam is the reason for coming, move the visit to April through October. Gokseong pairs badly with Suncheon Bay in a single day, so keep the [Suncheon garden day](/posts/suncheon-bay-garden/) separate.
 
 **Verification scope, 9 December 2026:** admission and ride prices follow the county tourism notice checked on 25 November 2026; winter steam operation is decided on site and the board at the gate overrides anything printed. The two-person total covers admission, one rail bike car and the coach, with steam added separately. Dining in Gokseong closes early, so if you take the last ride, eat in Suncheon or Gwangju.
+
+## Sources note
+Admission and ride tables paraphrased from Gokseong-gun culture tourism fee pages (including steam winter-slot notes). Reconfirm the morning you travel — steam suspensions are common in cold months.

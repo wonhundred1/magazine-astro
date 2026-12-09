@@ -84,9 +84,6 @@ Hahoe is the reason many travelers pick an [Andong base](/posts/andong-hub-stay/
 - Quiet voices in clan houses open to visitors.
 - **1330** · ticket **054-840-3801**.
 
-## Sources note
-Hours/fees paraphrased from Hahoe preservation society guidance and VisitKorea overviews (checked 2026-11-26). Shuttle loops and show calendars change — booth staff beat any blog.
-
 ## Admission, buses and the 16:30 cutoff
 
 Hahoe is one of the few traditional villages that charges, and the winter entry deadline is the single fact that decides whether the day works.
@@ -119,3 +116,6 @@ Mask dance performances follow an annual and special schedule, so confirm with t
 Rain turns the lanes muddy: switch to Andong's indoor sites and move Hahoe to the next morning. After snow the approach toward Buyongdae closes, so plan only for the village interior, and if you stay the night, an Andong town room pairs better with Woryeonggyo than a village hanok with few dinner options. The wider stay-hub logic — trains, the bridge and the next stop — is in the [Andong stay guide](/posts/andong-hub-stay/).
 
 **Verification scope, 9 December 2026:** fares, the 210 timetable, admission and the 16:30 winter cutoff come from the village preservation society, the national tourism listing and the intercity timetable, all consulted on this date; performance schedules change yearly. The last return bus at 19:10 is not a suggestion — there is no evening alternative by public transport.
+
+## Sources note
+Hours/fees paraphrased from Hahoe preservation society guidance and VisitKorea overviews (checked 2026-11-26). Shuttle loops and show calendars change — booth staff beat any blog.

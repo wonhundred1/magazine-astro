@@ -91,9 +91,6 @@ If a cafe inside the tea center is open, treat it as **on-site convenience**, no
 - West Namdo contrast: [Mokpo base](/posts/mokpo-hub-stay/)
 - Later foothill days can branch from Hadong/Gurye/Namwon when sources are ready — not crammed into this single day.
 
-## Sources note
-Hours and addresses paraphrased from VisitKorea Hadong Tea Cultural Center materials and Hadong-gun tourism public pages on **2026-11-25**. Programs and last buses change — reconfirm morning-of.
-
 ## Six coaches a day decide everything
 
 Hadong is one coach from Busan, but only six a day, so the wrong departure costs the whole day.
@@ -123,6 +120,7 @@ The website shows 10:00–18:00 while the tourism listing gives 10:00–17:00 in
 
 Hadong terminal and Hwagae terminal are different stops: coaches from Busan stop in Hadong first, and Hwagae is 20 minutes further in. If the tea museum and Hwagae market are the destination, add 20–30 minutes for the change at Hadong; if the riverside bank walk in Hadong town is the point, get off at Hadong. Hwagae market also closes many shops in the middle of a weekday, so arrive between 11:30 and 13:00, and expect few options after 15:00 in winter.
 
-
-
 **Verification scope, 9 December 2026:** the 14,800-won fare and six-a-day frequency are from the intercity timetable as consulted on this date; museum hours follow the winter listing despite the website's summer figure, and experience prices are the museum's own. For the other green-tea landscape, see [Boseong's Daehan Dawon](/posts/boseong-daehan-tea/).
+
+## Sources note
+Hours and addresses paraphrased from VisitKorea Hadong Tea Cultural Center materials and Hadong-gun tourism public pages on **2026-11-25**. Programs and last buses change — reconfirm morning-of.

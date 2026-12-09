@@ -89,9 +89,6 @@ No made-up mountain café brands.
 - No smoking on paths; stay off restricted slopes.
 - **1330**; temple **061-783-7600**; terminal **061-780-2731**.
 
-## Sources note
-Hours and inquiry from VisitKorea Hwaeomsa EN; access and fare bands paraphrased from hwaeomsa.or.kr and Gurye-gun traffic pages **2026-11-26**.
-
 ## Free entry, and an awkward timetable
 
 Hwaeomsa charges nothing: temple cultural-heritage admission has been waived since 4 May 2023. What costs money is getting to Gurye and moving inside it.
@@ -121,3 +118,6 @@ The first is Gurye-gu Station versus Gurye terminal: the names are similar and t
 Gurye has few rooms, so weekends close early and a Suncheon or Gwangju base is steadier. Rain or snow can close the temple stairs, in which case use Gurye town or return to Suncheon. Azalea season and autumn foliage fill the paths even on weekdays; winter weekdays are the quiet version. Confirm bus times at the terminal, because missing the last one leaves you in Gurye.
 
 **Verification scope, 9 December 2026:** the 5,700-won fare and the 14-a-day frequency come from the Suncheon–Gurye timetable as consulted on this date, while the free admission follows the Jogye Order's notice in force since 4 May 2023. County bus fares and times are marked for local confirmation because they are not published reliably online. For the neighbouring temple on the Busan side, see [Tongdosa](/posts/tongdosa-yangsan/).
+
+## Sources note
+Hours and inquiry from VisitKorea Hwaeomsa EN; access and fare bands paraphrased from hwaeomsa.or.kr and Gurye-gun traffic pages **2026-11-26**.

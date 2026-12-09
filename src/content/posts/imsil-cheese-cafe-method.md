@@ -89,9 +89,6 @@ Experiences (string cheese, rice pizza, etc.) are **reservation-sensitive** and 
 - Wide lawns get muddy after rain — shoes you can wash.
 - **1330** for English help; experience desk **063-643-2300**.
 
-## Sources note
-Hours and closed days paraphrased from cheesepark.kr and VisitKorea listings on **2026-11-25**. Entry fee policy can change for special seasons — reconfirm on the official site morning-of.
-
 ## Two steps to the theme park
 
 Imsil is a two-stage journey: a 40-minute coach from Jeonju, then about ten minutes by car from Imsil terminal. Buses are denser than the railway on this corridor.
@@ -123,3 +120,6 @@ Payment is normally on site. Without the session there is still the sales hall, 
 Rain turns the pasture to mud: shift to the indoor hall, then Okjeongho Lake, whose suspension bridge is 20 minutes by car from the terminal. The county bus to the park is the weak link — miss one and an hour goes — so a taxi is the better buy for two, and the park sits in Seongsu-myeon, not in Imsil town.
 
 **Verification scope, 9 December 2026:** the 4,700-won fare and 30-plus daily coaches are from the Jeonju–Imsil timetable as consulted on this date; the park's free admission, 09:00–18:00 hours, Monday closure and the three-day booking window are the operator's own notice. For the Hanok Village half of the day, see [Jeonju from Busan](/posts/jeonju-hanok-long-day/).
+
+## Sources note
+Hours and closed days paraphrased from cheesepark.kr and VisitKorea listings on **2026-11-25**. Entry fee policy can change for special seasons — reconfirm on the official site morning-of.

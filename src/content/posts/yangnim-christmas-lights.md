@@ -98,14 +98,6 @@ On **12/24–25**, insert parade/concert buffers from day-of boards and expect d
 - Mission-house interiors keep their own hours and ticket rules — lights street free ≠ every indoor museum free.
 - English **1330**. Nam-gu culture tourism **062-607-2312**. Reconfirm **visityangnim.kr** the afternoon you go.
 
-## Sources note
-Season dates, lighting time, main-stage window, host, and programme paraphrased from **visityangnim.kr** and **Nam-gu culture tourism**. Side market windows paraphrased from **Newsis 2026-11-27** city briefing. **lastVerified: 2026-12-02**.
-
-## Sources
-- visityangnim.kr — 2026 Yangnim & Christmas Culture Festival overview
-- namgu.gwangju.kr culture tourism — festival page; 062-607-2312
-- Newsis 2026-11-27 — tree through 2027-01-15; flea-market and main-stage windows
-
 ## What runs on which day
 
 The Yangnim and Christmas culture festival runs 28 November 2026 to 15 January 2027. The big tree and the light street stay up for the whole period; performances and market stalls appear only on set dates.
@@ -122,3 +114,11 @@ Weekday evenings are quiet and mostly about walking the lanes. Weekends and 24�
 For the other free Gwangju nights, see [ACC Winter Festa](/posts/acc-winter-festa/) at Asia Culture Plaza and [Hampyeong winter lights](/posts/hampyeong-winter-lights/) a coach ride away.
 
 **Verification scope, 9 December 2026:** dates, lighting time and programme days come from the Yangnim history and culture village and the city's notice; metro fare is the operator's current rate. Booths and performances are added per day, so the venue notice is more current than this table.
+
+## Sources note
+Season dates, lighting time, main-stage window, host, and programme paraphrased from **visityangnim.kr** and **Nam-gu culture tourism**. Side market windows paraphrased from **Newsis 2026-11-27** city briefing. **lastVerified: 2026-12-02**.
+
+## Sources
+- visityangnim.kr — 2026 Yangnim & Christmas Culture Festival overview
+- namgu.gwangju.kr culture tourism — festival page; 062-607-2312
+- Newsis 2026-11-27 — tree through 2027-01-15; flea-market and main-stage windows

@@ -98,14 +98,6 @@ If ysfesta.com publishes a tighter band, **follow that notice**.
 - English help: **1330**. District inquiry **042-611-2080**. Reconfirm **ysfesta.com** the morning you go.
 - Oncheon bathhouses are separate businesses — hours and fees are not the festival ticket.
 
-## Sources note
-Dates, venue, host, inquiry, and homepage paraphrased from **Daejeon Tourism** festival detail. Hours, opening stage, and drone-show paraphrased from **Yuseong-gu** public notice wording — day-of SNS/check the venue notice. **lastVerified: 2026-12-01**.
-
-## Sources
-- Daejeon Tourism — 2026 Yuseong Hot Spring Christmas Festival (2026-12-04~12-06; Yurim Park; 042-611-2080; ysfesta.com)
-- Yuseong-gu public notice — 11:00–21:00; 12/4 18:00 opening + drone light show
-- Regional realistic transit notes — Daejeon Station / Yuseong lodging as hub station
-
 ## This season has finished
 
 The 2026 Yuseong Hot Spring Christmas Festival ran 4–6 December at the east plaza of Yurim Park, with market and experience booths 11:00–21:00 and free entry. As of 9 December 2026 it is over.
@@ -123,3 +115,11 @@ The pattern is the first week of December, so the next edition to plan for is th
 For light routes still running this season, see [Suseong Light Art](/posts/suseong-light-art/) in Daegu and [ACC Winter Festa](/posts/acc-winter-festa/) in Gwangju.
 
 **Verification scope, 9 December 2026:** dates, hours, venue, scale and free entry are the festival's official notice for the 2026 edition, now closed; metro fares are the Daejeon operator's current rate. Any page describing the market as currently open is out of date until the first week of December 2027.
+
+## Sources note
+Dates, venue, host, inquiry, and homepage paraphrased from **Daejeon Tourism** festival detail. Hours, opening stage, and drone-show paraphrased from **Yuseong-gu** public notice wording — day-of SNS/check the venue notice. **lastVerified: 2026-12-01**.
+
+## Sources
+- Daejeon Tourism — 2026 Yuseong Hot Spring Christmas Festival (2026-12-04~12-06; Yurim Park; 042-611-2080; ysfesta.com)
+- Yuseong-gu public notice — 11:00–21:00; 12/4 18:00 opening + drone light show
+- Regional realistic transit notes — Daejeon Station / Yuseong lodging as hub station

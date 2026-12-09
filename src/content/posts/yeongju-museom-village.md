@@ -84,9 +84,6 @@ Museom is the **water-island village** south of Yeongju: a free outdoor heritage
 - Bridge: one-way courtesy, no running, no drones over houses.
 - **1330** for English help.
 
-## Sources note
-Village overview paraphrased from Yeongju-si culture tourism materials; bus frequencies from public city-bus discussions (reconfirm live PDF/app). Weather can close the log bridge experience even when the village is “open.”
-
 ## The bus that sets the whole day
 
 Museom Village is 30 minutes from Yeongju by bus, but only a few times a day, so the round trip dictates the schedule and everything else fills the gaps.
@@ -117,3 +114,6 @@ See Museom before checking in: an hour is enough, and crossing the single-log br
 The village sits inside a bend of a Nakdong tributary, so the approach is narrow and the sign at the bus stop is small. Follow the riverside path and the log bridge appears. Winter mornings freeze the bridge and the dirt lanes, which matters most with children; after snow, the car park at the entrance is slippery, so 10:00 is safer than an early start. If rain raises the water, the bridge can be closed, so check the city notice before travelling.
 
 **Verification scope, 9 December 2026:** the 7,800-won Andong–Yeongju fare and 30-a-day frequency, and the 220 bus, were looked up on this date; the returning 220 runs only a few times, and the terminal board is the final word. Museom is a lived-in village on private lanes, and the [Andong Hahoe day](/posts/andong-hahoe-day/) is the larger traditional village if you have only one such day in the region.
+
+## Sources note
+Village overview paraphrased from Yeongju-si culture tourism materials; bus frequencies from public city-bus discussions (reconfirm live PDF/app). Weather can close the log bridge experience even when the village is “open.”

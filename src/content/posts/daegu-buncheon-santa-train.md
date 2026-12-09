@@ -85,9 +85,6 @@ If your ticket only gives a short dwell, **one** village loop beats racing paid 
 - Station platforms get icy; non-slip shoes.
 - **1330** · foundation **054-674-3053** · Korail app for disruptions.
 
-## Sources note
-Festival window paraphrased from public Bonghwa festival dataset / foundation inquiry; train examples from Korail theme-train public pages (checked late Nov 2026). **Reconfirm seats, dwell times, and on-site fees the week you go.**
-
 ## Five and a half hours, in stages
 
 Buncheon is not a place you reach in one move from Daegu. The route is a coach to Taebaek and then the Yeongdong Line, and the honest total is around five and a half hours.
@@ -118,3 +115,6 @@ Buncheon Santa Village runs this year from 19 December 2026 to 14 February 2027,
 The canyon train runs two round trips a day with only 158 seats, so weekends sell out early, and the Tuesday–Wednesday closure is easy to miss when planning. The East Sea Santa Train is a different service: check that the arrival station on the booking screen is Buncheon before paying.
 
 **Verification scope, 9 December 2026:** festival dates, free entry, operating days and the 158 seats come from Korail and Bonghwa county notices; train times must be rechecked with Korail on the morning of travel. The [Cheongsong ice wall](/posts/cheongsong-eoreumgol-day/) is the other winter day from Andong.
+
+## Sources note
+Festival window paraphrased from public Bonghwa festival dataset / foundation inquiry; train examples from Korail theme-train public pages (checked late Nov 2026). **Reconfirm seats, dwell times, and on-site fees the week you go.**

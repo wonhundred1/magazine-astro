@@ -99,14 +99,6 @@ If ACC publishes a tighter stage clock, **that is the one to follow**.
 - English help: **1330**. ACC inquiry **1899-5566**. Reconfirm **acc.go.kr** event page the afternoon you go.
 - Indoor exhibitions/performances keep their own ticketing and Monday-closed rules — not the outdoor festa clock.
 
-## Sources note
-Dates, hours, venue, free entry, and inquiry paraphrased from the **ACC official event page**. Market two-session booth paraphrased from **ACC public recruitment / SNS** wording — seller lists change. **lastVerified: 2026-12-01**.
-
-## Sources
-- acc.go.kr — ACC Winter Festa (2026-12-18~12-27; 17:00–21:00; Asia Culture Plaza; free; 1899-5566)
-- ACC notice — local market, food trucks, pop-ups, outdoor performances
-- ACC market recruitment — session A 12/18–22 · session B 12/23–27
-
 ## Crowd timing at the plaza
 
 The festa runs 18–27 December 2026, 17:00–21:00 daily at Asia Culture Plaza, free.
@@ -121,3 +113,11 @@ The festa runs 18–27 December 2026, 17:00–21:00 daily at Asia Culture Plaza,
 Gwangju Metro costs 1,250 won on a card and 1,400 won for a single ticket, and Culture Center Station is minutes from the plaza; last trains around 23:00 make a 21:00 finish comfortable. Food trucks queue longest at 18:00–19:00 and ease after 20:00, while the Chungjang-ro alleys absorb crowds better. Wet paving is slippery and booths may withdraw in rain — call 1899-5566 first. Two more free evenings from the same downtown: [Hampyeong winter lights](/posts/hampyeong-winter-lights/) and [Yangnim Christmas lights](/posts/yangnim-christmas-lights/).
 
 **Verification scope, 9 December 2026:** dates, hours and free entry come from the Asia Culture Center programme notice; metro fares come from the Gwangju transport operator. Booth layouts and stage times are published per day, so the venue notice overrides the sequence above.
+
+## Sources note
+Dates, hours, venue, free entry, and inquiry paraphrased from the **ACC official event page**. Market two-session booth paraphrased from **ACC public recruitment / SNS** wording — seller lists change. **lastVerified: 2026-12-01**.
+
+## Sources
+- acc.go.kr — ACC Winter Festa (2026-12-18~12-27; 17:00–21:00; Asia Culture Plaza; free; 1899-5566)
+- ACC notice — local market, food trucks, pop-ups, outdoor performances
+- ACC market recruitment — session A 12/18–22 · session B 12/23–27

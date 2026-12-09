@@ -87,9 +87,6 @@ Jeonju from **Daejeon** is the clean Jeolla day: ~**1h30** express, Hanok villag
 - No blocking stations for photos; drones often restricted.
 - **1330**; village desks on official maps.
 
-## Sources note
-Village framing from Jeonju Hanok official / VisitKorea. Express bands from public KOBUS-linked timetable mirrors **2026-11-26** — the booking screen is the one to trust.
-
 ## The coach, and the two terminals
 
 Daejeon to Jeonju is a 90-minute run with 25 departures, nearly all premium grade, which makes a same-day return possible — but not a relaxed one if you want the village after dark.
@@ -119,3 +116,6 @@ Arriving with a bag and walking the alleys is a bad combination. Eat lunch near 
 Rain makes the alley paving slippery and umbrellas collide; switch to the Jeonju History Museum and the craft exhibition hall instead. For the reverse direction, the [Daejeon station-hub guide](/posts/daejeon-hub-gate/) explains how to use the city as a gate rather than a destination.
 
 **Verification scope, 9 December 2026:** the 11,200–11,300 won premium fare, the 25-a-day frequency and the late-night surcharge are from the integrated booking lookup on this date; Daejeon metro fare is the operator's current rate. Terminal names and platform assignments are easy to confuse — read the terminal printed on the ticket.
+
+## Sources note
+Village framing from Jeonju Hanok official / VisitKorea. Express bands from public KOBUS-linked timetable mirrors **2026-11-26** — the booking screen is the one to trust.

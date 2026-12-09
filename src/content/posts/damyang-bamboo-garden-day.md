@@ -85,9 +85,6 @@ We do **not** make up a “must bamboo cafe” list.
 - Winter paths can be damp; non-slip shoes.
 - **1330** for English help; Juknokwon **061-380-2680**.
 
-## Sources note
-Hours and fees paraphrased from Juknokwon official visitor pages and VisitKorea EN on **2026-11-25**. Bus intervals from Damyang-gun traffic guides — reconfirm morning-of.
-
 ## Costs, and where the day goes wrong
 
 Juknokwon's ticket is small; the constraint is the Gwangju–Damyang coach, which runs about 15 times a day.
@@ -109,3 +106,6 @@ Wet bamboo paths are slippery and photographs go flat, so swap to Gwanbangjerim 
 For the other Jeolla day from Gwangju, the [Boseong tea fields](/posts/boseong-daehan-tea/) and [Gokseong train village](/posts/gokseong-train-village/) each take a separate day.
 
 **Verification scope, 9 December 2026:** Juknokwon's hours and 3,000-won admission follow the official notice checked on 25 November 2026; the metasequoia avenue has separate entry hours by managed section. The 2,900–3,200 won coach fare and the 15-a-day frequency were looked up on this date, and the integrated booking screen outranks this table.
+
+## Sources note
+Hours and fees paraphrased from Juknokwon official visitor pages and VisitKorea EN on **2026-11-25**. Bus intervals from Damyang-gun traffic guides — reconfirm morning-of.

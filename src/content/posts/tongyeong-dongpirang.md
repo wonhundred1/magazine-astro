@@ -89,14 +89,6 @@ Hours and queues change. Save it on your map the morning you go.
 - Murals are outdoor gallery walls; no carving or paint "adds."
 - Pack out cups; harbour wind throws trash far.
 
-## Sources note
-Transit is pattern-level from Seobu public boards (checked 2026-11-27). Cafe names are public-map examples only, not endorsements. Pair [Maemiseong](/posts/maemiseong/) or [Jinhae](/posts/jinhae-yeojwacheon/) on other days.
-
-### Related archive
-- [Geoje Maemiseong day](/posts/maemiseong/)
-- [Jinhae Yeojwacheon](/posts/jinhae-yeojwacheon/)
-- [Tongdosa from Nopo](/posts/tongdosa-yangsan/)
-
 ## Express or local — the fare that decides the day
 
 Tongyeong is the longest round trip in this series, and the coach grade you buy changes the day by an hour.
@@ -135,3 +127,11 @@ Arriving at night and leaving in the morning, pay for breakfast and parking rath
 Murals are repainted every few years through a public competition, so a three-year-old photo may no longer match; walk it as a hillside neighbourhood. Coaches run past 18:00 but weekend afternoons fill, so hold a ticket before 16:00 even when staying the night.
 
 **Verification scope, 9 December 2026:** the 15,100-won direct and 16,200-won local fares, the two running times and the 58-a-day frequency are booking-lookup values from this date. Murals change by competition cycle, and the hill is a lived-in district — keep voices low in the residential stair lanes.
+
+## Sources note
+Transit is pattern-level from Seobu public boards (checked 2026-11-27). Cafe names are public-map examples only, not endorsements. Pair [Maemiseong](/posts/maemiseong/) or [Jinhae](/posts/jinhae-yeojwacheon/) on other days.
+
+### Related archive
+- [Geoje Maemiseong day](/posts/maemiseong/)
+- [Jinhae Yeojwacheon](/posts/jinhae-yeojwacheon/)
+- [Tongdosa from Nopo](/posts/tongdosa-yangsan/)
