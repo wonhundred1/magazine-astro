@@ -87,3 +87,35 @@ We do **not** make up a “best cafe under the trees” ranking.
 
 ## Sources note
 Period and ceremony paraphrased from **Busan Jung-gu Office** public SNS (2026 festival dates + 12/4 17:30 lighting) and Jung-gu culture tourism festival overview. Program minutiae change — recheck SNS the week you go.
+
+## Crowd timing on a narrow street
+
+The switch-on was 4 December at 17:30, and the lights come on every evening after that. Gwangbok-ro is narrow, so the bottleneck forms inside the lit section rather than at its ends.
+
+| Window | State | Note |
+|---|---|---|
+| 17:30–18:30 | Busy right after switch-on | Longest photo queue at the tree |
+| 18:30–20:30 | Peak | Weekend stretches are hard even with a stroller |
+| 20:30–22:00 | Easing | Shops emptying makes the alleys quieter |
+| After 22:00 | Quiet | Lights stay on; cafés are closing |
+
+Avoid switch-on day and 24–25 December. A weekday after 20:30 satisfies both photography and walking.
+
+## Last train, taxi and the food question
+
+| Mode | Where | Note |
+|---|---|---|
+| Line 1, Nampo Station | 5 minutes on foot from Gwangbok-ro | Last trains in the late 23:00 hour; head for the station by 22:30 |
+| Taxi | Yongdusan Park entrance, Nampo Station | Cars cannot enter the inner street, so walk out first |
+| Jagalchi Station side | Toward BIFF Square | Less crowded than Nampo |
+
+| Place | Price (per person) | Wait | Note |
+|---|---|---|---|
+| Pizza on Gwangbok-jungang-ro (the original branch) | 29,000 won for a large crust, feeds two to three | 20 minutes on a weekday, one to three hours at weekends | Closed Sundays, last order 20:30; register and walk while waiting |
+| Nampo food alleys and BIFF Square | 10,000–20,000 won | 10–20 minutes at dinner | Gukbap, milmyeon, fish cakes |
+
+On a weekend evening, takeaway counters on the same street beat a long sit-down wait, and snacks such as fish cake and seed hotteok turn over faster than the queue suggests. Tiles stay slick after rain, so wear shoes with grip; the lights run to the end of January, but weekends that overlap shop sales double the crowd, and Nampo stays busy past 20:00 because the cinemas and market are attached — for an empty frame, come after 21:00.
+
+If you are building a daytime plan around this, put Jagalchi and BIFF Square in the morning and return to the tree in the evening rather than trying to hold both in one loop.
+
+**Verification scope, 9 December 2026:** the 4 December 2026–31 January 2027 period, free entry and the switch-on time come from the district notice checked on 25 November 2026; prices and waits are as observed at the shop and shift with the hour, so budget for two with some slack. Gwangbok-ro's alleys are too narrow for luggage and strollers — leave bags at the hotel. For the beach-side version of the same event season, see the [Haeundae light festival](/posts/haeundae-light-festival/).

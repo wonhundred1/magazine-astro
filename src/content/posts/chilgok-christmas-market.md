@@ -105,4 +105,19 @@ Dates, free entry, venue, address, and inquiry paraphrased from **VisitKorea ope
 - Chilgok County public notice / SNS — lighting 2026-12-05 18:00; market days 12/5 & 12/24–26 12:00–20:00
 - Regional transit context — Daegyeong Line Waegwan Station station (check the venue notice)
 
+## A market you reach by train
 
+Waegwan Station is 20 minutes from Daegu, and the Mugunghwa fare is 2,600 won — 5,200 won round trip. The venue is the station plaza, so there is no last mile at all.
+
+| Leg | Mode | Fare (per person) | Time / frequency |
+|---|---|---|---|
+| Daegu Station → Waegwan | Mugunghwa | 2,600 won | 17–21 minutes, 12 a day |
+| Daegu Station → Waegwan | ITX-Saemaeul | 4,800 won | About 18 minutes |
+| First and last | Mugunghwa | — | 05:43 and 22:44 |
+| Two people, round trip | Mugunghwa | Around 10,000 won | — |
+
+Lights and trees run every evening from 1 December 2026 to 10 January 2027, but stalls stand on only four days: 5 December and 24–26 December, 12:00–20:00, with free entry and some activities charged. Book the train on the Korail app for a weekend, and return between 20:00 and 21:00 — trains thin sharply after 22:00.
+
+Nearby winter light routes that need no ticket: [Suseong Light Art](/posts/suseong-light-art/) in Daegu and [Goseong Dongoe Lights](/posts/goseong-dongoe-lights/) on the south coast.
+
+**Verification scope, 9 December 2026:** Korail times and the 2,600-won fare come from the operator's schedule; the period, the four market days, hours and free entry are from the Chilgok Culture and Tourism Foundation (054-979-3211). Lights and stalls follow different calendars, which is the detail most visitors miss.

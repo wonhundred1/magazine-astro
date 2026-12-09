@@ -90,3 +90,37 @@ Call ahead only when language allows; no “must-eat” ranking here.
 - Same winter window: **Christmas Village Busan** (Cinema Center, ticketed) is a different trip — paid market vs free street lights.
 - Upcoming downtown lights: **Gwangbok-ro winter trees** (Jung-gu notices point to early December start — verify before a Nampo evening).
 - Daytime Busan-hub archive posts (Maemiseong, Tongyeong, Gimhae) still fit the same stay.
+
+## Crowd timing on Gunam-ro
+
+Lights run 18:00–23:00 and hands-on booths roughly 18:00–21:00. The two hours after switch-on are the crush, and the difference between a good evening and a shuffling one is entirely in when you arrive.
+
+| Window | State | Note |
+|---|---|---|
+| 17:30–18:30 | Waiting, claiming spots | Lights still off — walk the beach first |
+| 18:30–20:30 | Peak | On Gunam-ro's main line you move at the pace of the person ahead |
+| 20:30–22:00 | Easing | Families leave; photography gets easy |
+| 22:00–23:00 | Quiet | Lights unchanged, shops starting to close |
+
+If a weekend evening is the only option, 21:00 onward is the answer. The beach line takes the wind head-on while Gunam-ro bottlenecks between shopfronts, so walk the beach first and then cross into the street rather than the reverse. Most Gunam-ro shops shut after 22:00, and knowing which convenience store or indoor corner you will retreat to makes two hours outside much easier.
+
+## Last train and the taxi rank
+
+| Mode | Where | Note |
+|---|---|---|
+| Line 2, Haeundae Station | 10 minutes on foot from the end of Gunam-ro | Last trains in the late 23:00 hour — head for the station by 22:30 |
+| Taxi | Rank in front of Haeundae Station | Festival nights run 10–20 minute waits |
+| Ride-hail from the beach | South end of Gunam-ro | Cars struggle to enter, so walk to a designated pickup point |
+
+## Eating for two, by budget
+
+Inside Haeundae Market, snack stalls and the eel alley sit side by side and split by budget rather than taste.
+
+| Zone | Price (per person) | Wait | Note |
+|---|---|---|---|
+| Market snacks (Gunam-ro 41beon-gil) | Tteokbokki 6,000 won, fritters 1,500 won, sundae 6,000 won | 10–15 minutes on weekend evenings | Takeaway turnover is fast; some stalls close Wednesdays |
+| Eel alley | 20,000–30,000 won | 20–30 minutes at dinner | For two or more, after the light walk |
+
+Festival stalls along Gunam-ro multiply during the event and charge more; a light 10,000–20,000 won for two, then sit down inside the market if you want a real dinner. Hours and closing days need a same-day map check.
+
+**Verification scope, 9 December 2026:** switch-on and booth hours (18:00–23:00 and roughly 18:00–21:00) and free entry come from the district notice; last-train times are the metro operator's figure, and stall prices are current market signage. For a shorter, transfer-free evening see the [Seomyeon light walk](/posts/seomyeon-light-festival/), and for the old downtown version, [Gwangbok-ro winter lights](/posts/gwangbok-ro-winter-lights/).

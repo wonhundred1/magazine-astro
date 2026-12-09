@@ -88,3 +88,35 @@ No made-up “best station restaurant.”
 
 ## Sources note
 Terminal identity from Daejeon Complex Terminal public pages; express fare/time bands paraphrased from KOBUS-linked public timetable mirrors checked **2026-11-26** — always reconfirm on booking day.
+
+## Hotel budgets in three bands
+
+Daejeon is a gate city, so supply is generous. What changes the next morning is whether you sleep at the station or at the terminal.
+
+| Band (2 people, 1 night) | Location | Note |
+|---|---|---|
+| Around 30,000 won | Daejeon Station / Complex Terminal blocks | Best for a first departure; soundproofing varies |
+| Around 80,000 won | Station district, parts of Dunsan | Breakfast included saves 30 minutes in the morning |
+| Around 150,000 won | Dunsan, Yuseong | Keep spa or pool time separate from the travel plan |
+
+For pure gate use, the 80,000-won station band is the most efficient; the cheapest band wins on a 06:00 departure but a bad night makes the next leg heavier.
+
+## The gate morning
+
+| Time | Move | Note |
+|---|---|---|
+| Arrival to 15:00 | Station/terminal → hotel bag drop | Find tomorrow's platform today |
+| 15:00–17:30 | Underground arcade and downtown on foot | Rain or snow makes the underground route the answer |
+| 17:30–18:00 | Check in | Issue the mobile ticket in advance |
+| 18:00–20:00 | Dinner → hotel | Sleep by 21:00 for a 06:00 start |
+| 06:00 next day | Move to Complex Terminal or Daejeon Station | Arrive 40–60 minutes before departure |
+
+## Book the seat before the room
+
+Weekend KTX and express seats sell out first, and rooms follow. Always confirm the round-trip seat before paying for the room; the reverse can leave you stuck in Daejeon with no seat to Jeonju or Gyeongju.
+
+At year-end the station district fills first while Dunsan stays available; from Dunsan you spend 20 extra minutes on the metro in the morning but often get a room one grade better for the same money. Before 07:00, stay at the station; after 08:00, Dunsan is fine.
+
+Four checks: do not confuse Complex Terminal with a Yuseong departure — read the terminal name printed on the ticket; hold a 40–60 minute buffer because the metro's first train and the bus's first coach do not line up; book seat then room; and never put Jeonju and Gyeongju in the same day, because this recipe is one leg per day. From the Complex Terminal, Jeonju runs about 1 hour 30 minutes with a premium fare around 12,200 won, first coach near 06:30 and last near 22:30 on the published pattern; from Daejeon Station, Gyeongju is roughly an hour by KTX. Terminal information is on 1688-3300.
+
+**Verification scope, 9 December 2026:** departure times and fares are the values checked on 26 November 2026 and again on this date, after the October fare revision; the booking screen outranks any table. Platform assignments at Daejeon Station and the Complex Terminal are easy to confuse because the names are similar — read the terminal name, not the neighbourhood.

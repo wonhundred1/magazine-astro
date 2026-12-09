@@ -91,3 +91,33 @@ No made-up mountain café brands.
 
 ## Sources note
 Hours and inquiry from VisitKorea Hwaeomsa EN; access and fare bands paraphrased from hwaeomsa.or.kr and Gurye-gun traffic pages **2026-11-26**.
+
+## Free entry, and an awkward timetable
+
+Hwaeomsa charges nothing: temple cultural-heritage admission has been waived since 4 May 2023. What costs money is getting to Gurye and moving inside it.
+
+| Leg | Mode | Fare (per person) | Time / frequency |
+|---|---|---|---|
+| Suncheon → Gurye | Intercity coach | 5,700 won | 49 minutes, 14 a day (06:45–20:55) |
+| Gurye-gu Station → Gurye terminal | County bus | Confirm locally | Around 16 minutes |
+| Gurye terminal → Hwaeomsa entrance | County bus 5-1 | Confirm locally | 15 minutes |
+| Hwaeomsa admission | — | Free | Closes before sunset |
+| Two people, round trip | Bus | Around 30,000 won | — |
+
+The Suncheon departures are unevenly spaced: miss the 08:30 and the next is 10:10, which is 90 minutes standing still. The 20:55 last coach reaches Gurye at 21:44, far too late to go up to the temple, so the temple has to be a morning departure.
+
+## Two traps, both with the same shape
+
+The first is Gurye-gu Station versus Gurye terminal: the names are similar and the places are not. Arriving by train means a 16-minute county bus into town, then the 5-1 up to the temple — two transfers to plan, not one. The second is the distance from the bus stop to Iljumun gate. The temple looks close from the road, but the climb and stairs take 15 minutes or more, and in winter the shaded sections freeze first. Stiff-soled shoes are the minimum.
+
+## Where to sleep, and a seasonal note
+
+| Band (1 night) | What you get | Watch for |
+|---|---|---|
+| Around 30,000 won | Motel, guesthouse in Gurye town | Fast weekend sell-outs, no breakfast |
+| Around 80,000 won | Business hotel in Gurye or Suncheon | Suncheon has far more choice |
+| Around 150,000 won | Pension or hotel on the Jirisan slope | Hard without a car |
+
+Gurye has few rooms, so weekends close early and a Suncheon or Gwangju base is steadier. Rain or snow can close the temple stairs, in which case use Gurye town or return to Suncheon. Azalea season and autumn foliage fill the paths even on weekdays; winter weekdays are the quiet version. Confirm bus times at the terminal, because missing the last one leaves you in Gurye.
+
+**Verification scope, 9 December 2026:** the 5,700-won fare and the 14-a-day frequency come from the Suncheon–Gurye timetable as consulted on this date, while the free admission follows the Jogye Order's notice in force since 4 May 2023. County bus fares and times are marked for local confirmation because they are not published reliably online. For the neighbouring temple on the Busan side, see [Tongdosa](/posts/tongdosa-yangsan/).

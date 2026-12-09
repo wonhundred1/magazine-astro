@@ -78,3 +78,39 @@ Cheongsong **Eoreumgol** (얼음골) sits under **Juwangsan** as a UNESCO Global
 - Cheongsong UNESCO Global Geopark / county tourism contact (csgeop.cs.go.kr) — checked **2026-12-03**
 - Intercity coach pattern aggregators for Andong↔Cheongsong and Dongdaegu↔Cheongsong (boards change — the terminal app is the final word) — checked **2026-12-03**
 
+## Two buses, three departures
+
+Eoreumgol takes two buses from Andong: an intercity coach toward Cheongsong or Juwangsan, then a county bus to Naeryong-ri. Departures are thin enough that the morning has to be built around them.
+
+| Leg | Mode | Fare (per person) | Time / frequency |
+|---|---|---|---|
+| Andong → Cheongsong | Intercity coach | 11,200 won | 1 hour 5 minutes, 3 a day (11:45, 15:03, 18:36) |
+| Andong → Juwangsan | Intercity coach | Confirm at the terminal | 1 hour 30 minutes |
+| Juwangsan → Eoreumgol | County bus 224 | Confirm locally | 39 minutes |
+| Admission and parking | — | Free | Open site |
+
+Only three Cheongsong coaches leave Andong, so missing the timetable breaks the day. The 11:45 reaches Cheongsong at 12:50, and Eoreumgol is still almost an hour from there; in winter light, a departure in the 09:00 hour is the safe version.
+
+## When the ice wall exists
+
+Eoreumgol is known for cold air in summer and warm air in winter, and the artificial waterfall under the cliff freezes into a wall of ice. The timing changes every year.
+
+| Period | State | Note |
+|---|---|---|
+| Early to mid December | Freezing begins | Wall not yet complete |
+| January to early February | Peak ice | The window for photographs |
+| After mid-February | Thawing | Falling ice; keep clear |
+
+Staying behind the safety line is not optional: ice falls from the cliff. The visit itself takes 30–50 minutes, which means the travel dominates and the stop is short.
+
+## Where to sleep, and the substitute
+
+| Band (1 night) | What you get | Watch for |
+|---|---|---|
+| Around 30,000 won | Motel, guesthouse in Cheongsong town | 30 minutes by car to Eoreumgol |
+| Around 80,000 won | Hotel or pension at the Juwangsan gate | Shortest transfer |
+| Around 150,000 won | Spa hotel twin | Weekend winter sell-outs |
+
+If the wall has not formed or has already melted, substitute the Juwangsan valley trail. Heavy snow can cancel county buses, in which case plan on a taxi from the Juwangsan terminal. Ice conditions are worth a phone call on 054-870-6111 before you commit a day to it.
+
+**Verification scope, 9 December 2026:** the 11,200-won fare and the three-a-day Cheongsong departures are from the intercity timetable as consulted on this date; county bus 224 fares and times are not reliably published, so confirm at the Juwangsan terminal. Ice-wall state is verified by the county geopark office, and free admission applies to the site itself. For the neighbouring traditional village, see [Hahoe](/posts/andong-hahoe-day/).

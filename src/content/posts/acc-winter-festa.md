@@ -107,3 +107,17 @@ Dates, hours, venue, free entry, and inquiry paraphrased from the **ACC official
 - ACC notice — local market, food trucks, pop-ups, outdoor performances
 - ACC market recruitment — session A 12/18–22 · session B 12/23–27
 
+## Crowd timing at the plaza
+
+The festa runs 18–27 December 2026, 17:00–21:00 daily at Asia Culture Plaza, free.
+
+| Window | Situation | What to do |
+|---|---|---|
+| 17:00–18:00 | Booths still easy | Carousel and tree photos first |
+| 18:00–20:00 | Busiest | Use the plaza's outer loop |
+| 20:00–21:00 | Dispersing | Buy before booths close |
+| After 21:00 | Lights only | Walk to the Culture Center building |
+
+Gwangju Metro costs 1,250 won on a card and 1,400 won for a single ticket, and Culture Center Station is minutes from the plaza; last trains around 23:00 make a 21:00 finish comfortable. Food trucks queue longest at 18:00–19:00 and ease after 20:00, while the Chungjang-ro alleys absorb crowds better. Wet paving is slippery and booths may withdraw in rain — call 1899-5566 first. Two more free evenings from the same downtown: [Hampyeong winter lights](/posts/hampyeong-winter-lights/) and [Yangnim Christmas lights](/posts/yangnim-christmas-lights/).
+
+**Verification scope, 9 December 2026:** dates, hours and free entry come from the Asia Culture Center programme notice; metro fares come from the Gwangju transport operator. Booth layouts and stage times are published per day, so the venue notice overrides the sequence above.

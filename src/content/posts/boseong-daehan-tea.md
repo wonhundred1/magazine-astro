@@ -87,3 +87,40 @@ Tea ice cream and green-tea noodles appear often in traveler notes — still tre
 
 ## Sources note
 Hours/fees paraphrased from VisitKorea Daehan Dawon and Boseong-gun tourism fee tables (checked 2026-11-26). Coaches change — terminal inquiry morning-of.
+
+## The coach sets the day, not the ticket
+
+Daehan Dawon sits in a district with almost no lodging, so you sleep in Suncheon or Gwangju and work around the coach.
+
+| Leg | Fare (per person) | Time / frequency |
+|---|---|---|
+| Suncheon → Boseong | 8,600 won | 1 hour 5 minutes, 10 a day (06:40–19:30) |
+| Boseong → Suncheon | 7,900 won | 14 a day |
+| Daehan Dawon admission | 4,000 won adult (8,000 won for two) | November–February 09:00–17:00 |
+| Boseong town → tea fields | Taxi around 10 minutes | The last mile is the weak point |
+
+The return direction has more departures than the outbound, so decide the way back first and build the day backwards from it.
+
+## Where to sleep, from a Suncheon base
+
+| Band (2 people, 1 night) | Type | Location | Note |
+|---|---|---|---|
+| 30,000–40,000 won | Guesthouse, motel | Suncheon Station / terminal | Walk out at 07:00 and take the morning coach |
+| Around 80,000 won | Business hotel | Jorye, Sindae | Breakfast included buys morning time |
+| Around 150,000 won | Hotel, resort | Toward the garden | Only worth it if the garden is also on the plan |
+
+Suncheon prices spike for April–May and the October reed season. If the tea fields are the reason for the trip, avoiding those two windows saves more than any other choice, and December-to-February weekdays are noticeably cheaper for the same hotel.
+
+## A winter order that fits the light
+
+| Time | Move | Note |
+|---|---|---|
+| Previous evening | Arrive Suncheon, check in | Choose the 06:40 or 08:44 departure |
+| 07:45–09:00 | Boseong arrival → tea fields | Confirm the taxi or county bus for the last mile |
+| 09:00–11:30 | Terraces and cedar path | Winter opening 09:00, close 17:00 |
+| 12:00–13:30 | Lunch in Boseong town | Near the terminal is safest for the return |
+| 14:00–15:00 | Back to Suncheon, collect bags | The 19:30 coach exists; an afternoon return is calmer |
+
+A taxi from Boseong town takes about ten minutes but is harder to find for the return — arrange a pickup time with the driver on the way out and the day stops being a gamble. The terraces are a working farm: stay on the paths and do not pick leaves. For the wetland and garden on the other day, use the [Suncheon Bay plan](/posts/suncheon-bay-garden/).
+
+**Verification scope, 9 December 2026:** hours and the 4,000-won adult ticket follow Boseong county and national tourism notices checked on 26 November 2026; the 8,600-won outbound and 7,900-won return fares and their frequencies were looked up on this date. Group bookings can restrict individual tea experiences, so call a few days ahead if that is the point of the visit.

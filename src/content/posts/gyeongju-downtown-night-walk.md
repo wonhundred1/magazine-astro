@@ -85,3 +85,27 @@ We do **not** make up a “best night pond cafe” list.
 
 ## Sources note
 Hours and fees paraphrased from Gyeongju city tourism pages for Woljeonggyo and Donggung & Wolji on **2026-11-25**. Ticket desk cutoffs matter more than sunset apps — recheck the night you walk.
+
+## What the night costs, and the cutoff nobody reads
+
+Gyeongju's night circuit has low tickets and high transport, which is the opposite of most of this series.
+
+| Item | One person | Two people | Note |
+|---|---|---|---|
+| Woljeonggyo Bridge | Free | Free | 09:00–22:00 |
+| Cheomseongdae | Free | Free | Viewed from outside; a short stop |
+| Donggung and Wolji | 3,000 won | 6,000 won | Ticket window shuts 21:30, site 22:00 |
+| Bomun → downtown taxi | — | Around 10,000 won | App estimate; late-night surcharge extra |
+| Total, entry and taxi | — | About 26,000 won | Zero taxi if you sleep downtown |
+
+Two details undo an evening. The first is the Wolji window: "open until 22:00" refers to the site, not the ticket desk, which closes at 21:30. Arriving at 21:40 means turning around at the gate, so see Woljeonggyo and Cheomseongdae first and be inside Wolji by 20:30. Allow about 30 minutes to walk the pond, which means being at the window by 21:00 at the latest.
+
+The second is the photograph at Woljeonggyo. Shooting from the deck puts you close to the lights but loses the reflection; the better angle is from the riverbank below, looking up, and the little path down to it is easy to walk past. Find the track that drops toward the water at the bridge entrance.
+
+## Rain, weekends and where to sleep
+
+Wet timber on the bridge is slippery and rain blurs the Wolji lighting, so the substitute is a Hwangnidan-gil café plus the National Gyeongju Museum, indoors, with evening opening depending on the season. Friday and Saturday nights fill the downtown circuit; a weekday is the quiet version.
+
+If you are staying in Bomun, budget the taxi both ways — 20,000 won round trip cancels much of the price difference with a downtown room, which is the argument for moving the night's lodging into the city. The daylight temple version of this trip is the [Bulguksa day plan](/posts/gyeongju-bulguksa-daytrip/); combining both in one day shortens each.
+
+**Verification scope, 9 December 2026:** Wolji and Woljeonggyo hours follow the municipal tourism notice checked on 25 November 2026 and were rechecked on this date; the two-person total is entry fees plus an estimated taxi round trip, and the taxi app's quote outranks the estimate once a late-night surcharge applies.

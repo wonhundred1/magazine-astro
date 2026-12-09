@@ -87,3 +87,25 @@ We do **not** make up a “must bamboo cafe” list.
 
 ## Sources note
 Hours and fees paraphrased from Juknokwon official visitor pages and VisitKorea EN on **2026-11-25**. Bus intervals from Damyang-gun traffic guides — reconfirm morning-of.
+
+## Costs, and where the day goes wrong
+
+Juknokwon's ticket is small; the constraint is the Gwangju–Damyang coach, which runs about 15 times a day.
+
+| Item | One person | Two people | Note |
+|---|---|---|---|
+| Juknokwon admission | 3,000 won | 6,000 won | Winter 09:00–18:00, last entry 17:30 |
+| Gwangju → Damyang coach | 2,900–3,200 won | 5,800–6,400 won | 15 a day (06:25–21:40), about 1 hour |
+| Metasequoia avenue | Free | Free | Managed sections have their own entry hours |
+| Damyang lunch | Around 10,000 won | Around 20,000 won | Tteokgalbi and noodles |
+| Total, transport and entry | — | About 18,000 won | Before snacks |
+
+Two mistakes cost people the afternoon. The first is assuming the bamboo grove flows into the metasequoia avenue: they look adjacent on a map, but you leave the main gate and walk roughly 20 minutes along a road to reach the trees. Build that transfer into the plan or pick only one of the two. The second is the walk from the terminal: about 15 minutes to Juknokwon if you take the direct lane, 25 if you follow the main road. Load the walking route at the terminal and head into Juknokwon-ro; in winter the return is dark early.
+
+## Rain, snow and the second-best plan
+
+Wet bamboo paths are slippery and photographs go flat, so swap to Gwanbangjerim and the Damyang Bamboo Museum: the first is a free riverside forest, the second is indoors, and both sit inside Damyang town, which makes catching the coach back easy. The day after snow is the opposite — the grove is at its best, so watch the forecast and reverse the order if you can.
+
+For the other Jeolla day from Gwangju, the [Boseong tea fields](/posts/boseong-daehan-tea/) and [Gokseong train village](/posts/gokseong-train-village/) each take a separate day.
+
+**Verification scope, 9 December 2026:** Juknokwon's hours and 3,000-won admission follow the official notice checked on 25 November 2026; the metasequoia avenue has separate entry hours by managed section. The 2,900–3,200 won coach fare and the 15-a-day frequency were looked up on this date, and the integrated booking screen outranks this table.

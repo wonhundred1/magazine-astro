@@ -87,3 +87,38 @@ No frozen “best restaurant in Ulsan” list in this guide.
 ## Pair with
 - Same winter in Busan: Haeundae lights (free) or Cinema Center Christmas Village (ticketed).
 - Do **not** stack Ulsan market + long Jeolla day-trip the same calendar day from Busan.
+
+## Admission is free; the coach is the cost
+
+Ulsan's Christmas market charges nothing at the gate. What you spend is the ride from Busan and the food inside.
+
+| Leg | Mode | Fare (per person) | Time / frequency |
+|---|---|---|---|
+| Busan Nopo → Ulsan | Intercity coach | Around 6,500 won | 50 minutes–1 hour, 32 a day |
+| First and last coach | — | — | 05:40 and 02:00 (late-night included) |
+| Ulsan terminal → Grand Park | City bus | Around 1,500 won | 20–30 minutes |
+| Market entry | — | Free | Fri–Sat 18:00–22:00 |
+| Two people, round trip | Coach plus city bus | Around 30,000 won | Before food |
+
+Nopo fares appear as 5,500–6,500 won depending on the source; after the October 2026 revision the looked-up figure is 6,500 won, and late-night departures add a little. Read the payment amount on the booking screen.
+
+## What happens at what hour
+
+The 2026 event runs 27 November to 26 December, normally Fridays and Saturdays only, with 23–26 December open Wednesday through Saturday as the Christmas block.
+
+| Item | Detail |
+|---|---|
+| Operating days | Fri–Sat within 27 Nov–26 Dec; 23–26 Dec Wed–Sat |
+| Hours | 18:00–22:00 |
+| Stage performance | 19:00–20:00 |
+| Snow zone | Three times a night: 18:40, 20:00, 21:00 |
+| Entry | Free; some activities charged |
+| Scale | 48 booths, food trucks, carousel, Santa's house |
+
+Gates open at 18:00 and the first snow falls at 18:40, so snow then the 19:00 stage is the natural order. Nothing runs on Monday or Tuesday, which rules out a weekday-evening plan unless the date falls in the Christmas block.
+
+## Getting back, and eating
+
+The market closes at 22:00 while the last Nopo coach leaves at 02:00, so the return is not a scramble — but city buses from the park to the terminal are packed right after closing. A free shuttle runs between the east gate and the venue every 15 minutes from 17:00 to 22:00. Food inside runs to mulled wine and steak, easily over 10,000 won a person, with the longest queues at 19:00–20:00 and shorter ones after 21:00; restaurants outside the park hold prices steadier. Parking is 500 won per 30 minutes, about 4,000 won for four hours.
+
+**Verification scope, 9 December 2026:** dates, operating days, snow-zone times and free entry follow the city press release and the Ulsan Culture and Tourism Foundation notice; coach fares and the 32-a-day frequency were looked up on this date after the October revision. Rain withdraws some outdoor booths. For another free evening from Busan, the [Haeundae light festival](/posts/haeundae-light-festival/) needs no coach at all.

@@ -97,3 +97,29 @@ Festival window and cherry-spot list paraphrased from **VisitKorea Gunhangje** m
 - [Tongyeong Dongpirang day](/posts/tongyeong-dongpirang/)
 - [Geoje Maemiseong day](/posts/maemiseong/)
 - [Gimhae royal tombs by BGL](/posts/gimhae-day-trip/)
+
+## The fare that cannot be booked online
+
+Jinhae is one coach away from Busan, but this corridor sells seats at the window rather than in an app, so a weekend afternoon arrival means queueing to buy a ticket.
+
+| Leg | Mode | Fare (per person) | Time / frequency |
+|---|---|---|---|
+| Busan Seobu → Jinhae | Intercity, counter ticket only | 6,700 won | 1 hour, 27 a day (06:00–22:00) |
+| Jinhae terminal → Yeojwacheon | City bus / walk | Around 1,500 won | 10–15 minutes |
+| Yeojwacheon → Gyeonghwa Station | City bus | Around 1,500 won | 15 minutes |
+| Two people, round trip | Coach plus local buses | Around 30,000 won | — |
+
+The last coach at 22:00 means you can stay for dinner, but seats fill on the return, so fix a time and reach the terminal early. The Masan routing (4,700 won plus a local bus) usually costs more in transfer time than it saves.
+
+## Festival and quiet season are two different towns
+
+| | Cherry Blossom Festival | Quiet season, winter |
+|---|---|---|
+| Crowd | 10:00–16:00 is extreme | Quiet even on weekend afternoons |
+| Roads | Access closed, buses diverted | No restrictions |
+| Shops | Temporary stalls, long waits | Permanent shops only, fewer choices |
+| Photos | A people-free frame only at dawn | Relaxed at any hour |
+
+If you go during the festival, arriving before 08:00 is the only real answer; after 09:00 a single clean photograph at the stream entrance is hard. In the quiet season the pattern inverts, with 14:00–16:00 the emptiest window — and the railway at Gyeonghwa Station becomes a slow, unhurried stop rather than a queue.
+
+**Verification scope, 9 December 2026:** the 6,700-won fare, the one-hour run and the 27-a-day frequency are the terminal timetable as consulted on this date; tickets for this route are issued at the counter, so an app search will not show them. Festival road closures and stall layout are set annually by the district. On a festival day start with the [Seomyeon evening lights](/posts/seomyeon-light-festival/) instead if you cannot arrive before 08:00.

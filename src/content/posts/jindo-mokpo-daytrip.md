@@ -87,3 +87,34 @@ Regional specialties appear on municipal food pages — pick by **open shutters*
 
 ## Sources note
 Tower hours/fee paraphrased from VisitKorea Jindo Tower; city-tour window from Jindo-gun tourism city-tour page (through **2026-11-29**). Coaches change — reconfirm morning-of.
+
+## Eight coaches a day, and the last leaves at 15:30
+
+On the Jindo run the timetable matters more than the fare: eight departures decide the shape of the day.
+
+| Leg | One person | Two people | Note |
+|---|---|---|---|
+| Mokpo → Jindo, intercity standard | 9,000 won | 18,000 won | Premium 11,800 won; 1 hour 1 minute |
+| Departures | — | — | 8 a day, 06:30–15:30 |
+| Jindo Tower | 1,000 won | 2,000 won | Winter 09:00–17:00 |
+| Uldolmok and the bridge viewpoint | Free | Free | Hold the rail on windy days |
+| Mokpo city bus and taxi | — | Around 10,000 won | Terminal to lodging, return |
+
+The return direction also thins out in the afternoon, so treat any plan that reaches Jindo after 15:30 as impossible and make a morning departure the default.
+
+## Two things that cost an hour each
+
+The first is treating Nokjin and Jindo town as one place. Jindo Tower and Uldolmok cluster at Nokjin, while the intercity coach stops in Jindo town, and walking between them takes over 40 minutes. Budget one more county bus or taxi. The second is the weekend city tour: the 2026 season ran weekends from 16 May to 29 November, so by December it has finished, and anyone working from last year's material will find only county buses.
+
+## The winter version, without the tour
+
+| Move | Detail |
+|---|---|
+| Morning coach from Mokpo | The 06:30 leaves a full day; anything after midday is half a day |
+| Nokjin | Tower ticket 1,000 won, then the bridge viewpoint |
+| Return | Aim for an early-afternoon coach rather than the last |
+| Alternative season | In the city-tour window (May–November) a 09:30 departure from Mokpo Station returns 17:40 for around 12,000 won |
+
+In winter, reduce the trip to the tower axis and come back for lunch in Mokpo. If the tidal race at Uldolmok is the point, check the tide table as well; when the timing is wrong, the tower view and the bridge are what you get. For the harbour cable car instead, that is a different day — see [Mokpo's cable car and Gohado](/posts/mokpo-marine-cable-gohado/).
+
+**Verification scope, 9 December 2026:** the 9,000-won standard and 11,800-won premium fares, the eight-a-day frequency and the 15:30 last departure are booking-lookup values from this date; the tower's winter hours and 1,000-won ticket are the county's notice. The city-tour season information is for 2026 and will restart on a new schedule.

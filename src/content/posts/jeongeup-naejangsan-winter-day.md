@@ -84,3 +84,18 @@ koUrl: "https://blog.sigorhaus.com/jeongeup-naejangsan-winter-daytrip-transit/"
 - Naejangsan cable car public notices (winter weekday/weekend hour; adult round-trip fare band ~₩8,000–11,000; inquiry +82-63-538-8120; weather holds) — checked **2026-12-03**
 - Intercity coach aggregators Jeonju↔Jeongeup (~₩5,500) and Jeongeup city bus 171- toward Naejangsan (sparse — the terminal app is the final word) — checked **2026-12-03**
 
+## Winter hours, in one table
+
+The pieces that decide a winter day here are the cable car's short daylight window and the sparse rural bus, not the temple itself.
+
+| Item | Winter pattern | Note |
+|---|---|---|
+| Naejangsa grounds | Open all year | Outdoor areas often listed around the clock |
+| Cable car, weekdays | 10:00–17:00 | Weather can stop service |
+| Cable car, weekends | 09:00–17:00 | Ticket sales usually end about an hour before the last ride |
+| Park walk-in entry | Generally free | Temple admission and the cable car are charged separately |
+| Jeongeup terminal → park | City bus 171-series or taxi | Sparse; capture the day's times before riding |
+
+Leave Jeonju after breakfast, reach the park by late morning, walk the temple and valley floor while the light holds, take the cable car only if the wind is down, and be back at the terminal with a buffer before the evening coach.
+
+**Verification scope, 9 December 2026:** the cable car's winter hours, the temple's year-round opening and the separation between free park entry and paid temple or cable car tickets follow operator and national park notices; the coach and city bus patterns are marked for same-day confirmation because rural departures change. The [Jeonju long-day guide](/posts/jeonju-hanok-long-day/) covers the hub night this day is built around.

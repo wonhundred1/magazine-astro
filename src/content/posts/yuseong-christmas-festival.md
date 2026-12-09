@@ -106,3 +106,20 @@ Dates, venue, host, inquiry, and homepage paraphrased from **Daejeon Tourism** f
 - Yuseong-gu public notice — 11:00–21:00; 12/4 18:00 opening + drone light show
 - Regional realistic transit notes — Daejeon Station / Yuseong lodging as hub station
 
+## This season has finished
+
+The 2026 Yuseong Hot Spring Christmas Festival ran 4–6 December at the east plaza of Yurim Park, with market and experience booths 11:00–21:00 and free entry. As of 9 December 2026 it is over.
+
+| Item | 2026 edition |
+|---|---|
+| Dates | 4–6 December (three days) |
+| Hours | 11:00–21:00 |
+| Venue | Yurim Park east plaza |
+| Scale | 30 market stalls, experience booths, food zone |
+| Entry | Free; some activities charged |
+
+The pattern is the first week of December, so the next edition to plan for is the first weekend of December 2027; a three-day event is easy to miss. Out of season Yurim Park is a quiet park, and Daejeon Metro Line 1 at 1,550 won for one zone makes the city centre the substitute — about 20 minutes from Yuseong Hot Spring Station.
+
+For light routes still running this season, see [Suseong Light Art](/posts/suseong-light-art/) in Daegu and [ACC Winter Festa](/posts/acc-winter-festa/) in Gwangju.
+
+**Verification scope, 9 December 2026:** dates, hours, venue, scale and free entry are the festival's official notice for the 2026 edition, now closed; metro fares are the Daejeon operator's current rate. Any page describing the market as currently open is out of date until the first week of December 2027.

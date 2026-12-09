@@ -105,3 +105,20 @@ Season dates, lighting time, main-stage window, host, and programme paraphrased 
 - visityangnim.kr — 2026 Yangnim & Christmas Culture Festival overview
 - namgu.gwangju.kr culture tourism — festival page; 062-607-2312
 - Newsis 2026-11-27 — tree through 2027-01-15; flea-market and main-stage windows
+
+## What runs on which day
+
+The Yangnim and Christmas culture festival runs 28 November 2026 to 15 January 2027. The big tree and the light street stay up for the whole period; performances and market stalls appear only on set dates.
+
+| Date | Programme |
+|---|---|
+| 28 November | Tree lighting 17:30, stage at Yangnim crossroads |
+| 19–20 and 24–25 December | Craft-street events and flea market in Penguin Village |
+| 24–25 December | Street parade and Christmas concert |
+| 15 January | Lights switched off |
+
+Weekday evenings are quiet and mostly about walking the lanes. Weekends and 24–25 December jam around the crossroads, so arrive before 17:00 on those days. Gwangju Metro costs 1,250 won, and Namgwangju Station is a 15-minute walk from the crossroads. Restaurants and cafés in Yangnim mix along the alleys with 20–30 minute waits during the festival, and many close after 20:00. Rain makes the lanes slippery and the reflections harsh for photographs; do the indoor stops first and the lights after it clears.
+
+For the other free Gwangju nights, see [ACC Winter Festa](/posts/acc-winter-festa/) at Asia Culture Plaza and [Hampyeong winter lights](/posts/hampyeong-winter-lights/) a coach ride away.
+
+**Verification scope, 9 December 2026:** dates, lighting time and programme days come from the Yangnim history and culture village and the city's notice; metro fare is the operator's current rate. Booths and performances are added per day, so the venue notice is more current than this table.

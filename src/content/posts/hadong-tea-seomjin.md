@@ -93,3 +93,36 @@ If a cafe inside the tea center is open, treat it as **on-site convenience**, no
 
 ## Sources note
 Hours and addresses paraphrased from VisitKorea Hadong Tea Cultural Center materials and Hadong-gun tourism public pages on **2026-11-25**. Programs and last buses change — reconfirm morning-of.
+
+## Six coaches a day decide everything
+
+Hadong is one coach from Busan, but only six a day, so the wrong departure costs the whole day.
+
+| Leg | Mode | Fare (per person) | Time / frequency |
+|---|---|---|---|
+| Busan Seobu → Hadong | Intercity coach | 14,800 won | 2 hours 20 minutes, 6 a day (08:30–19:00) |
+| Hadong → Hwagae | County bus or taxi | Confirm locally | 20–30 minutes |
+| Hwagae → Wild Tea Museum | Walk or taxi | 0–5,000 won | About 20 minutes on foot |
+| Museum admission | — | Free | Winter 10:00–17:00 |
+| Two people, round trip | Coach | About 60,000 won | — |
+
+The 08:30 arrives at 10:50 and the 17:30 coach puts you back in Busan at 20:10. The 19:00 coach reaches Hadong at 21:20, too late to continue to Hwagae, which is why this route works better with a night in Hadong or Jinju.
+
+## What the museum charges
+
+| Item | Price | Note |
+|---|---|---|
+| Museum entry | Free | 10:00–17:00 November–February, last entry 30 minutes before |
+| Tea ceremony | 5,000 won | On-site registration; sessions vary by day |
+| Tea-leaf picking | 3,000 won | Seasonal, and often unavailable in winter |
+| Roasting and pressed-tea session | 9,000 won | Experience hall 055-884-2896 |
+
+The website shows 10:00–18:00 while the tourism listing gives 10:00–17:00 in winter, so arrive by 16:30; the museum closes Mondays, 1 January and lunar holidays.
+
+## Two names that are not the same place
+
+Hadong terminal and Hwagae terminal are different stops: coaches from Busan stop in Hadong first, and Hwagae is 20 minutes further in. If the tea museum and Hwagae market are the destination, add 20–30 minutes for the change at Hadong; if the riverside bank walk in Hadong town is the point, get off at Hadong. Hwagae market also closes many shops in the middle of a weekday, so arrive between 11:30 and 13:00, and expect few options after 15:00 in winter.
+
+
+
+**Verification scope, 9 December 2026:** the 14,800-won fare and six-a-day frequency are from the intercity timetable as consulted on this date; museum hours follow the winter listing despite the website's summer figure, and experience prices are the museum's own. For the other green-tea landscape, see [Boseong's Daehan Dawon](/posts/boseong-daehan-tea/).

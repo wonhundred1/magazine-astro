@@ -86,3 +86,35 @@ Call ahead only when language allows. Freeze no ranking.
 
 ## Sources note
 Facts paraphrased from Mokpo city tourism and VisitKorea public pages. Hours, fares, and coach boards **change** — recheck the morning you move.
+
+## Hotel budgets in three bands
+
+Mokpo has unusually wide price separation inside one small city. The three bands below are what actually repeats on booking screens for two people and one night; weekend and holiday rates move fast.
+
+| Band (2 people, 1 night) | What you buy | What you give up |
+|---|---|---|
+| Around 30,000 won | Motel, guesthouse | Walkable to station and terminal, low price | Soundproofing, hot-water reliability, late check-in service |
+| Around 80,000 won | Business hotel, renovated motel | Parking, 24-hour desk, sometimes breakfast | View and room size |
+| Around 150,000 won | Hotel or resort grade, harbour view | Room width, stable heating and hot water, breakfast | Price, and early sell-outs on weekends |
+
+In winter, heating and hot water separate the bands: failures in the lowest band are usually lukewarm water rather than noise.
+
+## Arrival afternoon, in order
+
+If you reach Mokpo in the afternoon, the hours before check-in decide the first evening. Ask about bag storage when you book, not at the desk.
+
+| Time | Move | Note |
+|---|---|---|
+| Arrival to 14:00 | Station/terminal → hotel bag drop | Ask the front desk first whether storage is possible |
+| 14:00–16:00 | Old downtown modern-history street on foot | No luggage; warm up in one café |
+| 16:00–16:30 | Check in | Raise the room temperature before dark |
+| 16:30–18:00 | Yudalsan foothill or harbour | The cable car queue peaks in this window |
+| 18:00 onward | Dinner → hotel | If tomorrow starts at 08:00, aim to sleep by 21:00 |
+
+## Booking window and the peak-season workaround
+
+Mokpo closes out first on Friday and Saturday nights and over the year-end. If the plan includes Jindo or Haenam, put the Mokpo night on Friday rather than Saturday. Book three to four weeks ahead with free cancellation and recheck a week out; same-day weekend booking usually leaves only the priciest grade.
+
+Busan to Mokpo runs six times a day (08:10–18:40), 28,200 won standard and 36,600 won premium for 4 hours 15 minutes — exactly why this is not a day trip. Capture the Jindo and Haenam departures the night before, and check the cable car notice on the morning, because wind stops it. The [marine cable car and Gohado piece](/posts/mokpo-marine-cable-gohado/) covers sunset timing; [Gatbawi and the skywalk](/posts/mokpo-gatbawi-skywalk/) is the in-city evening route.
+
+**Verification scope, 9 December 2026:** price bands are winter booking-screen ranges, not a quoted property rate. Busan–Mokpo fares and frequency are from the intercity booking lookup on this date. Front-desk hours matter more than stars in the lowest band — some 30,000-won places stop checking guests in after 22:00, which strands a late coach arrival.
