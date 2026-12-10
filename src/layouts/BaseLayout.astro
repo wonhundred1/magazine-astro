@@ -5,8 +5,13 @@ const {
   title = 'Sigorhaus Magazine',
   description = 'Place with accuracy. Stories with warmth. Sources made clear.',
   image = '/illustrations/maemiseong-compact.jpg',
+  jsonLd = undefined,
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://magazine.sigorhaus.com').toString();
+// `<` is escaped so that a string in the data can never close the script tag.
+const jsonLdText = jsonLd
+  ? JSON.stringify(jsonLd).replace(/</g, String.fromCharCode(92) + 'u003c')
+  : null;
 ---
 <!doctype html>
 <html lang="en">
@@ -15,6 +20,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://magazine.si
     <meta name="viewport" content="width=device-width" />
     <meta name="description" content={description} />
     <meta name="generator" content={Astro.generator} />
+    <meta name="robots" content="max-image-preview:large" />
     <meta name="google-site-verification" content="qI-cpuucg7zYE8szHQvyh1HWnVmg67oW2e_CbV4-POU" />
     {adsenseEnabled && <meta name="google-adsense-account" content={adsense.client} />}
     {adsenseEnabled && (
@@ -37,6 +43,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://magazine.si
     <link rel="icon" type="image/png" href="/favicon-sigorhaus.png" sizes="64x64" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="sitemap" href="/sitemap.xml" />
+    <link rel="alternate" type="application/rss+xml" title="Sigorhaus Magazine RSS" href="/rss.xml" />
+    {jsonLdText && <script type="application/ld+json" set:html={jsonLdText} />}
     <title>{title}</title>
   </head>
   <body>
@@ -63,6 +71,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://magazine.si
         · <a href="https://blog.sigorhaus.com/">Korean blog</a>
         · <a href="/about/">About</a>
         · <a href="/privacy/">Privacy &amp; disclosure</a>
+        · <a href="/terms/">Terms</a>
         · <a href="/contact/">Contact</a>
         · <a href="mailto:sigorhaus@gmail.com">sigorhaus@gmail.com</a>
       </p>
