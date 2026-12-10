@@ -15,6 +15,7 @@ export const GET: APIRoute = async () => {
     { loc: `${SITE}/before-you-go/`, lastmod: '2026-12-10' },
     { loc: `${SITE}/about/`, lastmod: '2026-12-09' },
     { loc: `${SITE}/privacy/`, lastmod: '2026-12-09' },
+    { loc: `${SITE}/terms/`, lastmod: '2026-12-11' },
     { loc: `${SITE}/contact/`, lastmod: '2026-12-09' },
     ...posts.map((post) => ({
       loc: `${SITE}/posts/${post.id}/`,

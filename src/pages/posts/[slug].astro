@@ -15,8 +15,33 @@ export async function getStaticPaths() {
 
 const { post } = Astro.props;
 const { Content } = await render(post);
+const SITE = (Astro.site ?? new URL('https://magazine.sigorhaus.com')).toString().replace(/\/$/, '');
 const firstImgMatch = post.body?.match(/!\[[^\]]*\]\(([^)]+)\)/);
 const postImage = firstImgMatch?.[1] ?? '/illustrations/maemiseong-compact.jpg';
+const postImageUrl = new URL(postImage, SITE + '/').toString();
+const postUrl = new URL(`/posts/${post.id}/`, SITE + '/').toString();
+
+const articleJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: post.data.title,
+  description: post.data.description,
+  image: [postImageUrl],
+  datePublished: post.data.pubDate.toISOString(),
+  dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString(),
+  author: {
+    '@type': 'Person',
+    name: 'Bowan Yu',
+    url: 'https://magazine.sigorhaus.com/about/',
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: 'Sigorhaus Magazine',
+    url: 'https://magazine.sigorhaus.com/',
+  },
+  mainEntityOfPage: { '@type': 'WebPage', '@id': postUrl },
+  inLanguage: 'en',
+};
 
 const all = (await getCollection('posts', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
@@ -35,10 +60,15 @@ const related = all
   })
   .slice(0, 6);
 ---
-<BaseLayout title={`${post.data.title} | Sigorhaus Magazine`} description={post.data.description} image={postImage}>
+<BaseLayout
+  title={`${post.data.title} | Sigorhaus Magazine`}
+  description={post.data.description}
+  image={postImage}
+  jsonLd={articleJsonLd}
+>
   <article class="article">
     <p class="meta">
-      {post.data.region} · {post.data.pubDate.toISOString().slice(0, 10)}
+      By Bowan Yu · {post.data.region} · {post.data.pubDate.toISOString().slice(0, 10)}
       {post.data.updatedDate && ` · updated ${post.data.updatedDate.toISOString().slice(0, 10)}`}
       {post.data.lastVerified && ` · verified ${post.data.lastVerified}`}
     </p>
