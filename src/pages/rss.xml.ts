@@ -88,7 +88,9 @@ export const GET: APIRoute = async () => {
       .join('\n');
   });
 
-  const lastBuildDate = rfc822(posts[0]?.data.pubDate ?? new Date());
+  // Build time, not the newest post date: two posts carry a scheduled pubDate in the
+  // future, and a lastBuildDate in the future reads as a broken feed.
+  const lastBuildDate = rfc822(new Date());
 
   const body = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/">
