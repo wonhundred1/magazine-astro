@@ -2,7 +2,7 @@
 title: "Namhae German Village day — living returnee lanes from a Jinju stay"
 description: "Namhae's German Village, a village people still live in, plus the Paidok Exhibition Hall: hours and fees, a Jinju hotel, and the coach-and-local-bus route."
 pubDate: 2026-12-05
-updatedDate: 2026-12-05
+updatedDate: 2026-12-11
 draft: false
 region: Namhae
 tags: ["gyeongsang", "namhae", "german-village", "paidok", "jinju-hub", "public-transit", "day-trip"]
@@ -10,13 +10,14 @@ sources:
   - "Namhae-gun tourism — German Village / Paidok (German) Exhibition Hall orientation (tour.namhae.go.kr; inquiry +82-55-860-3540 / village tourism desk +82-55-860-8656)"
   - "VisitKorea / Korea tourism destination pages — Namhae German Village / Namhae German Exhibition Hall (hours·fee paraphrase)"
   - "Intercity coach pattern boards Jinju↔Namhae Terminal (reconfirm day-of on terminal apps / Namhae-gun traffic notices)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 김지호, KOGL Type 1, photo 5gqdoD (conlab.visitkorea.or.kr)"
 lastVerified: "2026-12-05"
 koUrl: "https://blog.sigorhaus.com/namhae-german-village-day/"
 ---
 
-![AI illustration of hillside German-style houses above a Namhae bay](/illustrations/namhae-german-village.jpg)
+![Red-roofed houses of the Namhae German Village on the hillside above the bay](/images/photokorea/namhae-german-village.jpg)
 
-*Illustration (AI): hillside German-style roofs above a southern bay — not a photograph.*
+*Photo: “독일마을” (German Village) by 김지호 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-김지호, photo 5gqdoD](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=5gqdoD).*
 
 **Stay:** Jinju · **Car:** no · **Airport note:** none — coach corridor · **Not:** a day trip from Busan without a night there
 

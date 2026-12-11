@@ -2,7 +2,7 @@
 title: "Geoje Maemiseong day trip from Busan — transit tables, cafés, multi-maps"
 description: "Geoje's Maemiseong sea walls without a car: bus 2000 from Busan, the arch and wall views, and a café stop in Sibang."
 pubDate: 2026-11-24
-updatedDate: 2026-11-27
+updatedDate: 2026-12-11
 draft: false
 region: Geoje
 tags: ["busan-hub", "day-trip", "public-transit", "maemiseong", "cafes", "geoje"]
@@ -10,13 +10,14 @@ sources:
   - "Geoje City Tourism — Maemiseong visitor context"
   - "VisitKorea — Cafe Sibang-ri (Maemiseong branch) public listing"
   - "Bus 2000 corridor notes Hadan-Gohyeon (headway reconfirm day-of)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 장재윤, KOGL Type 1, photo 1p8hob (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-27"
 koUrl: "https://blog.sigorhaus.com/busan-daytrip-geoje-maemiseong-transit/"
 ---
 
-![AI illustration of Maemiseong arch and bridge view](/illustrations/maemiseong-compact.jpg)
+![The stone sea walls and cobbled walk above the water at Maemiseong, Geoje](/images/photokorea/maemiseong.jpg)
 
-*Illustration (AI): arch-window view toward the bridge — not a photograph.*
+*Photo: “매미성” (Maemiseong) by 장재윤 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-장재윤, photo 1p8hob](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=1p8hob).*
 
 **Stay:** Busan · **Car:** no · **Return:** a night in Busan · **Mode:** day trip via Hadan
 

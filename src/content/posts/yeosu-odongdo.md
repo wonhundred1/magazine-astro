@@ -2,7 +2,7 @@
 title: "Yeosu Odongdo from Busan — long day-trip tables, breakwater maps, food clusters"
 description: "Yeosu's Odongdo island as a long day or a night from Busan: intercity buses, local routes, the Dongbaek train, and where to eat."
 pubDate: 2026-11-24
-updatedDate: 2026-11-24
+updatedDate: 2026-12-11
 draft: false
 region: Yeosu
 tags: ["jeolla", "day-trip", "public-transit", "odongdo", "busan-hub", "long-day"]
@@ -11,13 +11,14 @@ sources:
   - "VisitKorea EN — Odongdo Island"
   - "VisitKorea KO — Yeosu Odongdo course notes (bus/KTX patterns)"
   - "Yeosu City — Dongbaek Train fares/hours (facility page)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 김지호, KOGL Type 1, photo F2Vg1a (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-24"
 koUrl: "https://blog.sigorhaus.com/yeosu-odongdo-busan-daytrip-transit/"
 ---
 
-![AI illustration of Odongdo breakwater and camellia island silhouette](/illustrations/yeosu-odongdo.jpg)
+![Odongdo island and its breakwater seen from above, Yeosu](/images/photokorea/yeosu-odongdo.jpg)
 
-*Illustration (AI): breakwater walk toward a camellia island silhouette — not a photograph.*
+*Photo: “오동도” (Odongdo) by 김지호 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-김지호, photo F2Vg1a](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=F2Vg1a).*
 
 **Hub:** Busan · **Car:** no · **Hotel:** strongly recommended for comfort · **Mode:** long day trip or 1 night
 
