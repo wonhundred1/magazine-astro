@@ -2,7 +2,7 @@
 title: "Mokpo Marine Cable Car & Gohado — stay in Mokpo, sunset buffers, multi-maps"
 description: "Mokpo's North Port cable car to Gohado, 3.23 km over the water: fares, the Yudalsan observatory walk, and an in-city evening plan."
 pubDate: 2026-11-25
-updatedDate: 2026-11-25
+updatedDate: 2026-12-11
 draft: false
 region: Mokpo
 tags: ["jeolla", "mokpo", "cable-car", "gohado", "hub-stay"]
@@ -10,13 +10,14 @@ sources:
   - "Mokpo Marine Cable Car operator — mmcablecar.com (hours, fares, station addresses)"
   - "Mokpo city tourism — marine cable / citytour materials"
   - "VisitKorea — Mokpo Marine Cable Car / Gohado observatory course notes"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 디엔에이스튜디오, KOGL Type 1, photo 9zjmje (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-25"
 koUrl: "https://blog.sigorhaus.com/mokpo-marine-cable-gohado-transit/"
 ---
 
-![AI illustration of marine cable cabins over islands at sunset](/illustrations/mokpo-cable-gohado.jpg)
+![A cabin of the Mokpo marine cable car over the sea, with the Mokpo Bridge behind](/images/photokorea/mokpo-marine-cable-gohado.jpg)
 
-*Illustration (AI): long sea cable cabins over islands at golden hour — not a photograph.*
+*Photo: “목포 해상케이블카” (Mokpo Marine Cable Car) by 디엔에이스튜디오 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-디엔에이스튜디오, photo 9zjmje](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=9zjmje).*
 
 **Stay:** Mokpo (in-city) · **Car:** no · **Mode:** half-day to full day from the hotel
 

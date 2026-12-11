@@ -2,7 +2,7 @@
 title: "Homigot New Year sunrise overnight — a Pohang hotel and a free festival"
 description: "Sleep in Pohang and walk to Homigot's free New Year sunrise: festival hours, square maps, city buses, and cold-weather kit instead of a same-night dash."
 pubDate: 2026-11-26
-updatedDate: 2026-11-27
+updatedDate: 2026-12-11
 draft: false
 region: Pohang
 tags: ["gyeongsang", "pohang", "homigot", "sunrise", "nye", "overnight", "public-transit", "event"]
@@ -11,13 +11,14 @@ sources:
   - "Pohang Cultural Foundation festival portal (festival.phcf.or.kr) — program reconfirm day-of"
   - "VisitKorea / Pohang public destination pages — Homigot Hands of Harmony cluster"
   - "City-bus / coach patterns toward Homigot (check the venue notice; 200-series notes reconfirm)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 김지호 (KTO), KOGL Type 1, photo 5JvMUA (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-27"
 koUrl: "https://blog.sigorhaus.com/pohang-homigot-nye-overnight-transit/"
 ---
 
-![AI illustration of a winter dawn hand sculpture rising from the sea under red sunrise](/illustrations/pohang-homigot-nye.jpg)
+![The Hand of Harmony sculpture at Homigot silhouetted against a sunrise over the sea](/images/photokorea/pohang-homigot-nye-overnight.jpg)
 
-*Illustration (AI): Homigot hand sculpture under a red New Year dawn — not a photograph.*
+*Photo: “호미곶 해맞이광장” (Homigot Sunrise Square, Pohang) by 김지호 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-김지호, photo 5JvMUA](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=5JvMUA).*
 
 **Stay:** Pohang · **Car:** no · **Return:** a night in Pohang after sunrise · **Not:** a same-night round trip from Busan
 

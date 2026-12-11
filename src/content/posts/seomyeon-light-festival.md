@@ -2,7 +2,7 @@
 title: "Seomyeon Light Festival from a Busan stay — 1st Street tables, free evening walk"
 description: "The Seomyeon Light Festival in Busan, 29 October 2026 – 14 February 2027: free district lights around Seomyeon 1st Street, a metro ride from the hotel, and dinner nearby."
 pubDate: 2026-11-25
-updatedDate: 2026-11-25
+updatedDate: 2026-12-11
 draft: false
 region: Busan
 tags: ["busan", "festival", "winter-lights", "seomyeon", "public-transit", "evening"]
@@ -10,13 +10,14 @@ sources:
   - "Busan Metropolitan Government EN events — Seomyeon Light Festival 2026 listing (period, venue, lighting hours band)"
   - "Busan culture portal / Busanjin-gu public notices — 2026 서면 빛 축제 overview (period, Seomyeon 1st Street, opening ceremony note)"
   - "Busan Metro — Seomyeon Station transfer pattern (Lines 1/2)"
+  - "Photo — Busan Tourism Archive (Busan Metropolitan City / Busan Tourism Organization), photographer 써머트리, KOGL Type 1, METADATA000196 (archive.visitbusan.net)"
 lastVerified: "2026-11-25"
 koUrl: "https://blog.sigorhaus.com/seomyeon-light-festival-busan-night-transit/"
 ---
 
-![AI illustration of a winter shopping street under arches of warm lights](/illustrations/seomyeon-lights.jpg)
+![A lit arch over the Seomyeon shopping street in Busan at night](/images/photokorea/seomyeon-light-festival.jpg)
 
-*Illustration (AI): winter shopping street under warm light arches — not a photograph.*
+*Photo: “서면빛축제” (Seomyeon Light Festival, Busan) by 써머트리 / Busan Metropolitan City & Busan Tourism Organization (Busan Tourism Archive), KOGL Type 1 (Attribution). Source: [Busan Tourism Archive, 서면빛축제, METADATA000196](https://archive.visitbusan.net/dataSearch/view.nm?dataSid=METADATA000196&menuCd=36).*
 
 **Stay:** Busan · **Car:** no · **Hotel:** stay in Busan · **Mode:** evening walk (pair with daytime errands in Seomyeon)
 

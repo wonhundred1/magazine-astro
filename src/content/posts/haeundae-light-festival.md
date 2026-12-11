@@ -2,7 +2,7 @@
 title: "Haeundae Light Festival from a Busan stay — Gunam-ro tables, beach maps, free night plan"
 description: "The 13th Haeundae Light Festival, 28 November 2026 – 10 January 2027: free lights 18:00–23:00 along Gunam-ro and the beach, a Line 2 ride, and dinner nearby."
 pubDate: 2026-11-24
-updatedDate: 2026-11-24
+updatedDate: 2026-12-11
 draft: false
 region: Busan
 tags: ["busan", "festival", "winter-lights", "haeundae", "public-transit", "evening"]
@@ -10,13 +10,14 @@ sources:
   - "Haeundae-gu official tourism — 제13회 해운대빛축제 (haeundae.go.kr/tour)"
   - "VisitKorea — Haeundae Light Festival listing (free; beach & Gunam-ro)"
   - "Busan Metro Line 2 — Haeundae Station access pattern"
+  - "Photo — Busan Tourism Archive (Busan Metropolitan City / Busan Tourism Organization), photographer 이정일, KOGL Type 1, METADATA003506 (archive.visitbusan.net)"
 lastVerified: "2026-11-24"
 koUrl: "https://blog.sigorhaus.com/haeundae-light-festival-busan-night-transit/"
 ---
 
-![AI illustration of Haeundae winter night lights by the sea](/illustrations/haeundae-light.jpg)
+![Light installations on the sand at Haeundae Beach at dusk, the sea behind them](/images/photokorea/haeundae-light-festival.jpg)
 
-*Illustration (AI): winter beach lights and a soft sea horizon — not a photograph.*
+*Photo: “해운대 빛축제” (Haeundae Light Festival, Busan) by 이정일 / Busan Metropolitan City & Busan Tourism Organization (Busan Tourism Archive), KOGL Type 1 (Attribution). Source: [Busan Tourism Archive, 해운대 빛축제, METADATA003506](https://archive.visitbusan.net/dataSearch/view.nm?dataSid=METADATA003506&menuCd=36).*
 
 **Hub:** Busan stay · **Car:** no · **Hotel:** stay in Busan · **Mode:** evening walk (pair with daytime Haeundae)
 

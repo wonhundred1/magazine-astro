@@ -2,6 +2,7 @@
 title: "Where to stay on the southern coast — Busan, Geoje, Tongyeong, Suncheon, Jeonju or Daegu, by the first morning"
 description: "Six bases from a Gimhae landing, chosen by what your first morning needs — station rooms, harbour nights, hanok courtyards — with the bands this magazine has checked."
 pubDate: 2026-12-10
+updatedDate: 2026-12-11
 draft: false
 region: Busan
 tags: ["where-to-stay", "busan", "geoje", "tongyeong", "suncheon", "jeonju", "daegu", "southern-coast", "public-transit", "before-you-go"]
@@ -10,12 +11,13 @@ sources:
   - "Busan Seobu and Nopo terminal coach patterns — public timetable boards, day-of reconfirm"
   - "VisitKorea and city tourism pages for Geoje, Tongyeong, Suncheon, Jeonju and Daegu"
   - "Hotel bands recorded in this magazine's city guides, November–December 2026"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 김지호 (KTO), KOGL Type 1, photo WLnVS4 (conlab.visitkorea.or.kr)"
 lastVerified: "2026-12-10"
 ---
 
-![Illustration of a traveller with a suitcase on a small winter station platform above a fishing harbour](/illustrations/before-you-go-stay.jpg)
+![Tongyeong's Ganggu-an harbour at dusk, with the turtle-ship replica and the lit waterfront](/images/photokorea/where-to-stay-southern-coast.jpg)
 
-*Illustration (AI): one bag, one platform, a harbour below — not a photograph.*
+*Photo: “강구안” (Ganggu-an harbour, Tongyeong) by 김지호 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-김지호, photo WLnVS4](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=WLnVS4).*
 
 **Arrive:** Gimhae (PUS) · **Car:** no · **Bases:** six · **Decide by:** your first morning
 
