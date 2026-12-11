@@ -2,7 +2,7 @@
 title: "Hadong tea & Seomjin — local stay when possible, river maps, reliable buses"
 description: "Hadong as an inland stop on a Namhae trip: Hwagae tea culture, the Tea Cultural Center hours, Seomjin river and pine forest maps, and where to sleep."
 pubDate: 2026-11-25
-updatedDate: 2026-11-25
+updatedDate: 2026-12-11
 draft: false
 region: Hadong
 tags: ["gyeongsang", "hadong", "seomjin", "tea", "jirisan-fringe", "public-transit"]
@@ -10,13 +10,14 @@ sources:
   - "Hadong-gun tourism — tour.hadong.go.kr (Hwagae, tea fields, Seomjin, terminals)"
   - "VisitKorea — Hadong Tea Cultural Center / Hadong Tea Museum / Hwagae Market"
   - "hadong.go.kr greentea materials — wild tea heritage orientation"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 김지호 (KTO), KOGL Type 1, photo 5Ogqna (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-25"
 koUrl: "https://blog.sigorhaus.com/hadong-tea-seomjin-transit/"
 ---
 
-![AI illustration of misty tea terraces above a wide river](/illustrations/hadong-seomjin.jpg)
+![Terraced tea bushes and a pavilion at the Ssanggyesa tea-plant origin, Hadong](/images/photokorea/hadong-tea-seomjin.jpg)
 
-*Illustration (AI): soft tea slopes above a river in morning mist — not a photograph.*
+*Photo: “쌍계사 차나무 시배지” (Ssanggyesa tea-plant origin, Hadong) by 김지호 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-김지호, photo 5Ogqna](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=5Ogqna).*
 
 **Stay:** Hadong if lodging works · else **Jinju** (nearest strong base) · **Not:** a day trip from Busan
 

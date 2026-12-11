@@ -2,7 +2,7 @@
 title: "Gochang Dolmen Site day — UNESCO park from a Gwangju stay"
 description: "Gochang's dolmen site, a UNESCO park that is free to walk: museum hours and fees, an optional Seonunsa stop, and a Gwangju base with sparse last-mile buses."
 pubDate: 2026-12-05
-updatedDate: 2026-12-05
+updatedDate: 2026-12-11
 draft: false
 region: Gochang
 tags: ["jeolla", "gochang", "dolmen", "unesco", "seonunsa", "gwangju-hub", "public-transit", "day-trip"]
@@ -10,13 +10,14 @@ sources:
   - "VisitKorea — Gochang Dolmen Site [UNESCO] (address 74 Goindolgongwon-gil; museum Mar–Oct 09:00–18:00 / Nov–Feb 09:00–17:00; closed Mondays & Jan 1; adults ₩3,000 / teens ₩2,000 / children ₩1,000; inquiry +82-63-560-8666)"
   - "Gochang-gun tourism / Visit Gochang — Dolmen Museum fee; Seonunsa free-admission on county tourism boards (reconfirm; VisitKorea may still list temple fee bands)"
   - "Intercity coach pattern boards Gwangju (U-Square) ↔ Gochang Terminal (~40–55 min; adult fare band ~₩4,500–7,000 by grade — reconfirm day-of)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 김지호 (KTO), KOGL Type 1, photo o7lYca (conlab.visitkorea.or.kr)"
 lastVerified: "2026-12-05"
 koUrl: "https://blog.sigorhaus.com/gochang-dolmen-day/"
 ---
 
-![AI illustration of Bronze Age dolmens under wide Jeolla sky at Gochang](/illustrations/gochang-dolmen.jpg)
+![A snow-covered dolmen at the Gochang Dolmen Site](/images/photokorea/gochang-dolmen-day.jpg)
 
-*Illustration (AI): wide dolmen field under Jeolla light — not a photograph.*
+*Photo: “고창 고인돌 유적” (Gochang Dolmen Site) by 김지호 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-김지호, photo o7lYca](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=o7lYca).*
 
 **Stay:** Gwangju · **Car:** no · **Airport note:** none required — coach from U-Square · **Not:** a day trip from Busan · **Optional:** Seonunsa only if last-mile timing remains
 

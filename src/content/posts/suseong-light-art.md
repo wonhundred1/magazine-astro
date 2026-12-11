@@ -2,7 +2,7 @@
 title: "Suseong Light Art Festival — free nights at Suseongmot from a Daegu stay"
 description: "The 8th Suseong Light Art Festival, 24 December 2026 – 3 January 2027 around Suseongmot lake: free light art, drone shows on opening night and Christmas, and a Daegu hotel."
 pubDate: 2026-11-30
-updatedDate: 2026-11-30
+updatedDate: 2026-12-11
 draft: false
 region: Daegu
 tags: ["gyeongsang", "daegu", "suseong", "lights", "festival", "public-transit", "event", "winter"]
@@ -10,13 +10,14 @@ sources:
   - "Suseong Light Art Festival official site sslaf.kr — 8th edition overview (theme, 2026-12-24~2027-01-03, programs)"
   - "VisitKorea festival detail — free entry; Suseongmot; organiser Suseong Culture Foundation; inquiry 053-668-1504; updated 2026-11-26"
   - "sslaf.kr directions — Daegu Metro Line 3 Suseongmot Station ~5 min walk; bus list; address Dusan-dong"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 앙지뉴 필름, KOGL Type 1, photo 9p9Ctv (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-30"
 koUrl: "https://blog.sigorhaus.com/suseong-light-art-transit/"
 ---
 
-![AI illustration of a winter lake path lined with glowing paper lanterns and soft media-art cubes](/illustrations/suseong-light-art.jpg)
+![The fountain and light show over Suseongmot lake at night, Daegu](/images/photokorea/suseong-light-art.jpg)
 
-*Illustration (AI): winter lake walk under soft light sculptures — not a photograph.*
+*Photo: “수성못 유원지” (Suseongmot, Daegu) by 앙지뉴 필름 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-앙지뉴 필름, photo 9p9Ctv](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=9p9Ctv).*
 
 **Stay:** Daegu (hotel-rich) · **Car:** no · **Return:** a night in Daegu · **Event:** 2026-12-24 ~ 2027-01-03 · **Entry:** free
 

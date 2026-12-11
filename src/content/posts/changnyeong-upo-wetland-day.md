@@ -2,7 +2,7 @@
 title: "Changnyeong Upo Wetland day — winter waterfowl from a Daegu stay"
 description: "Upo Wetland in winter from Daegu: the outdoor boardwalk and Eco Center hours, Seobu coach times, and the sparse rural bus at the end of the line."
 pubDate: 2026-12-03
-updatedDate: 2026-12-03
+updatedDate: 2026-12-11
 draft: false
 region: Changnyeong
 tags: ["gyeongsang", "changnyeong", "upo-wetland", "winter", "ramsar", "daegu-hub", "public-transit", "birdwatching"]
@@ -10,13 +10,14 @@ sources:
   - "VisitKorea — Changnyeong Upo Wetland (outdoor open all year; Eco Center fee/hours listed; inquiry +82-55-530-1553 / 1330)"
   - "Changnyeong-gun tourism (cng.go.kr) — Upo trails 24h open with sunset safety; Eco Center 09:00–18:00 last entry 17:00, closed Mondays & Jan 1; county fee listing free for Eco Center (reconfirm vs VisitKorea EN fee table)"
   - "Intercity coach pattern boards Daegu Seobu ↔ Changnyeong (~40 min; adult ~₩4,300–5,600) + Changnyeong rural bus 14- toward Upo/Sejin (very sparse — reconfirm day-of)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 전용숙, KOGL Type 1, photo qsmMXa (conlab.visitkorea.or.kr)"
 lastVerified: "2026-12-03"
 koUrl: "https://blog.sigorhaus.com/changnyeong-upo-wetland-daytrip-transit/"
 ---
 
-![AI illustration of a wide winter wetland with reeds and migratory waterfowl under pale sky](/illustrations/upo-wetland.jpg)
+![Sunrise mist over Upo Wetland, Changnyeong](/images/photokorea/changnyeong-upo-wetland-day.jpg)
 
-*Illustration (AI): winter reed marsh and waterfowl silhouettes — not a photograph.*
+*Photo: “우포늪 일출” (Upo Wetland at sunrise, Changnyeong) by 전용숙 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-전용숙, photo qsmMXa](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=qsmMXa).*
 
 **Stay:** Daegu · **Car:** no · **Airport note:** none required — metro lodging + Seobu coach · **Not:** a day trip from Busan
 

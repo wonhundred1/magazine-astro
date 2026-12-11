@@ -2,7 +2,7 @@
 title: "Yeosu Hyangiram New Year sunrise — Dolsan overnight method from a Yeosu stay"
 description: "Yeosu's Hyangiram sunrise on 31 December – 1 January: the all-night window, hermitage maps, Dolsan bus times, and a Yeosu bed instead of a Busan dash."
 pubDate: 2026-11-26
-updatedDate: 2026-11-27
+updatedDate: 2026-12-11
 draft: false
 region: Yeosu
 tags: ["jeolla", "yeosu", "hyangiram", "sunrise", "nye", "overnight", "public-transit", "event"]
@@ -11,13 +11,14 @@ sources:
   - "Yeosu-si tourism festival pages (yeosu.go.kr culture_festa/hyangilam) — program reconfirm"
   - "VisitKorea / Yeosu public pages — Hyangiram hermitage access notes"
   - "Yeosu city bus patterns toward Dolsan / Hyangiram (check the venue notice)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 김봉완, KOGL Type 1, photo 91Hspw (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-27"
 koUrl: "https://blog.sigorhaus.com/yeosu-hyangiram-sunrise-transit/"
 ---
 
-![AI illustration of a cliffside hermitage facing a winter sunrise over the sea](/illustrations/yeosu-hyangiram-sunrise.jpg)
+![Sunrise over the sea seen from Hyangiram hermitage, Yeosu](/images/photokorea/yeosu-hyangiram-sunrise.jpg)
 
-*Illustration (AI): cliff hermitage facing a winter sea sunrise — not a photograph.*
+*Photo: “향일암” (Hyangiram, Yeosu) by 김봉완 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-김봉완, photo 91Hspw](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=91Hspw).*
 
 **Stay:** Yeosu · **Car:** no · **Return:** a night in Yeosu after sunrise · **Not:** a same-night return to Busan
 

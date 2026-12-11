@@ -2,7 +2,7 @@
 title: "Jeonju Hanok Village from Busan — long-day coach tables, village maps, and whether to stay the night"
 description: "Jeonju Hanok Village as a long day or a night away from Busan: Nopo express coaches, local transfers, maps, etiquette, and dinner without a made-up list."
 pubDate: 2026-11-24
-updatedDate: 2026-11-24
+updatedDate: 2026-12-11
 draft: false
 region: Jeonju
 tags: ["jeolla", "day-trip", "public-transit", "hanok", "busan-hub", "long-day"]
@@ -10,13 +10,14 @@ sources:
   - "Jeonju Hanok Village official visitor materials / map downloads (hanok.jeonju.go.kr)"
   - "VisitKorea — Jeonju Hanok Village public pages"
   - "Busan city EN — public transportation list including Jeonju express links"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer IR 스튜디오, KOGL Type 1, photo NliTza (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-24"
 koUrl: "https://blog.sigorhaus.com/jeonju-hanok-busan-long-day-transit/"
 ---
 
-![AI illustration of Jeonju hanok rooftops at dusk](/illustrations/jeonju-hanok.jpg)
+![Hanok roofs of Jeonju Hanok Village at dusk](/images/photokorea/jeonju-hanok-long-day.jpg)
 
-*Illustration (AI): tiled hanok roofs and soft evening glow — not a photograph.*
+*Photo: “전주한옥마을” (Jeonju Hanok Village) by IR 스튜디오 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-IR 스튜디오, photo NliTza](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=NliTza).*
 
 **Hub:** Busan · **Car:** no · **Hotel:** recommended · **Mode:** long day trip or 1 night
 

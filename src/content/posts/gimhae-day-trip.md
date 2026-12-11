@@ -2,7 +2,7 @@
 title: "Gimhae royal tombs by light rail — easiest Busan hub day trip with multi-maps"
 description: "Gimhae by light rail from Busan: Suro Royal Tomb in winter, the free National Museum 09:00–18:00, and an hour-by-hour plan around the station."
 pubDate: 2026-11-24
-updatedDate: 2026-11-27
+updatedDate: 2026-12-11
 draft: false
 region: Gimhae
 tags: ["busan-hub", "day-trip", "gimhae", "light-rail", "museum", "public-transit"]
@@ -11,13 +11,14 @@ sources:
   - "Gimhae National Museum official — permanent 09:00-18:00, closed Mondays, free entry"
   - "VisitKorea EN — Gimhae National Museum hours"
   - "Busan-Gimhae Light Rail (BGL) public corridor notes"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 송현우, KOGL Type 1, photo p6cllB (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-27"
 koUrl: "https://blog.sigorhaus.com/busan-daytrip-gimhae-royal-tombs/"
 ---
 
-![AI illustration of Gimhae tumuli park](/illustrations/gimhae-compact.jpg)
+![The gate of the Suro Royal Tomb park, Gimhae](/images/photokorea/gimhae-day-trip.jpg)
 
-*Illustration (AI): burial-mound park under soft winter light — not a photograph.*
+*Photo: “김해수로왕릉” (Suro Royal Tomb, Gimhae) by 송현우 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-송현우, photo p6cllB](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=p6cllB).*
 
 **Stay:** Busan · **Car:** no · **Return:** a night in Busan · **Mode:** BGL day trip
 
