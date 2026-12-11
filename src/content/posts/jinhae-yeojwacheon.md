@@ -2,7 +2,7 @@
 title: "Jinhae Yeojwacheon day trip — festival vs quiet-season table, café maps"
 description: "Jinhae's Yeojwacheon canal from Busan: Gunhangje 27 March – 5 April 2026 against the quiet months, Seobu coach notes, and where to eat."
 pubDate: 2026-11-24
-updatedDate: 2026-11-27
+updatedDate: 2026-12-11
 draft: false
 region: Changwon-Jinhae
 tags: ["busan-hub", "day-trip", "jinhae", "yeojwacheon", "gunhangje", "public-transit"]
@@ -10,13 +10,14 @@ sources:
   - "VisitKorea EN — Jinhae Gunhangje (2026-03-27 ~ 2026-04-05; Yeojwacheon among cherry spots)"
   - "Changwon / Jinhae public festival and canal visitor context"
   - "Busan Seobu Bus Terminal intercity patterns toward Jinhae (check the venue notice)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 김지호 (KTO), KOGL Type 1, photo 10l0va (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-27"
 koUrl: "https://blog.sigorhaus.com/busan-daytrip-jinhae-yeojwacheon/"
 ---
 
-![AI illustration of Yeojwacheon canal](/illustrations/jinhae-compact.jpg)
+![Cherry blossoms over the Yeojwacheon stream walk, Jinhae](/images/photokorea/jinhae-yeojwacheon.jpg)
 
-*Illustration (AI): canal walk under soft spring light — not a photograph.*
+*Photo: “여좌천” (Yeojwacheon, Jinhae) by 김지호 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-김지호, photo 10l0va](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=10l0va).*
 
 **Stay:** Busan · **Car:** no · **Return:** a night in Busan · **Angle:** festival peak vs quiet canal
 

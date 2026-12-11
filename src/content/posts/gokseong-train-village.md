@@ -2,7 +2,7 @@
 title: "Gokseong train village day — Seomjin steam, park fees, reliable buses"
 description: "Gokseong Seomjin Train Village from Gwangju or Suncheon: park admission, steam train and rail-bike prices from county tourism, and a food plan you can trust."
 pubDate: 2026-11-25
-updatedDate: 2026-11-25
+updatedDate: 2026-12-11
 draft: false
 region: Gokseong
 tags: ["jeolla", "gokseong", "seomjin", "train-village", "public-transit", "day-trip"]
@@ -10,13 +10,14 @@ sources:
   - "Gokseong-gun culture tourism — train village admission, steam timetable, rail-bike fees (gokseong.go.kr/tour)"
   - "Gokseong tourism 9 views — train village and rose park orientation"
   - "Korail / intercity patterns toward Gokseong (reconfirm day-of boards)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 이창훈, KOGL Type 1, photo iGkirH (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-25"
 koUrl: "https://blog.sigorhaus.com/gokseong-train-village-transit/"
 ---
 
-![AI illustration of a vintage steam train along a green river valley](/illustrations/gokseong-train-compact.jpg)
+![A steam locomotive at Gajeong station on the Seomjin Train Village line, Gokseong](/images/photokorea/gokseong-train-village.jpg)
 
-*Illustration (AI): steam train along a soft river valley — not a photograph.*
+*Photo: “가정역” (Gajeong station, Gokseong) by 이창훈 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-이창훈, photo iGkirH](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=iGkirH).*
 
 **Stay:** Gwangju (default hotel-rich) · optional **Suncheon** if already based there · **Not:** a day trip from Busan
 

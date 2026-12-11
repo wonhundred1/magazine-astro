@@ -2,7 +2,7 @@
 title: "Jinju Castle & Namgang from Busan — coach tables, fortress maps, river walk plan"
 description: "Jinju as a day trip from Busan: intercity coaches, fortress and Namgang river maps, an hour-by-hour plan, and dinner you find on the map."
 pubDate: 2026-11-24
-updatedDate: 2026-11-24
+updatedDate: 2026-12-11
 draft: false
 region: Jinju
 tags: ["gyeongsang", "day-trip", "public-transit", "jinju-castle", "namgang", "busan-hub"]
@@ -10,13 +10,14 @@ sources:
   - "VisitKorea — Jinju area / fortress public destination pages"
   - "Busan city EN — public transportation intercity destinations (Jinju)"
   - "Jinju municipal tourism materials — fortress & Namgang waterfront orientation"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 송희재, KOGL Type 1, photo 1PdS4B (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-24"
 koUrl: "https://blog.sigorhaus.com/jinju-castle-namgang-busan-daytrip-transit/"
 ---
 
-![AI illustration of Jinju fortress wall along the river](/illustrations/jinju-castle.jpg)
+![Jinjuseong fortress wall lit at night above the Namgang river, Jinju](/images/photokorea/jinju-castle-namgang.jpg)
 
-*Illustration (AI): fortress wall and calm river light — not a photograph.*
+*Photo: “진주성” (Jinjuseong, Jinju) by 송희재 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-송희재, photo 1PdS4B](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=1PdS4B).*
 
 **Hub:** Busan · **Car:** no · **Hotel:** optional · **Mode:** day trip
 

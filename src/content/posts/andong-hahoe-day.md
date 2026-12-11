@@ -2,7 +2,7 @@
 title: "Andong Hahoe day from a local stay — winter hours, fees, shuttle details"
 description: "A full day at Hahoe Village from an Andong hotel: winter hours 09:00–17:00, ₩5,000 adult entry, free parking and shuttle notes, the Buyongdae overlook, and where to eat afterwards."
 pubDate: 2026-11-26
-updatedDate: 2026-11-26
+updatedDate: 2026-12-11
 draft: false
 region: Andong
 tags: ["gyeongsang", "andong", "hahoe", "unesco", "public-transit", "day-trip", "winter"]
@@ -10,13 +10,14 @@ sources:
   - "Hahoe Village preservation society guidance — hours, fees, free parking/shuttle notes (hahoe.or.kr patterns)"
   - "VisitKorea / heritage pages — Hahoe UNESCO village overview"
   - "Andong tourism accessible course notes linking downtown and Hahoe"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 이범수 (KTO), KOGL Type 1, photo awLSDa (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-26"
 koUrl: "https://blog.sigorhaus.com/andong-hahoe-day-transit/"
 ---
 
-![AI illustration of a traditional riverside village with curved river](/illustrations/andong-hahoe-compact.jpg)
+![Hahoe Village hanok roofs inside the river bend, Andong](/images/photokorea/andong-hahoe-day.jpg)
 
-*Illustration (AI): hanok roofs inside a river bend — not a photograph.*
+*Photo: “안동하회마을” (Hahoe Village, Andong) by 이범수 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-이범수, photo awLSDa](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=awLSDa).*
 
 **Stay:** Andong · **Car:** no · **Return:** a night in Andong · **Mode:** full culture day
 

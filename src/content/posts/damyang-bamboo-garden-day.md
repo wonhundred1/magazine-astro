@@ -2,7 +2,7 @@
 title: "Damyang bamboo day from a Gwangju stay — Juknokwon hours, Metasequoia avenue"
 description: "Damyang from a Gwangju hotel: Juknokwon winter hours and fees, the Metasequoia avenue, bus 311 and intercity options, and where to eat without a made-up list."
 pubDate: 2026-11-25
-updatedDate: 2026-11-25
+updatedDate: 2026-12-11
 draft: false
 region: Damyang
 tags: ["jeolla", "damyang", "gwangju-hub", "bamboo", "juknokwon", "public-transit", "day-trip"]
@@ -10,13 +10,14 @@ sources:
   - "Juknokwon official — juknokwon.go.kr visitor hours, last admission, fees"
   - "VisitKorea EN — Juknokwon operating hours and admission bands"
   - "Damyang-gun tourism / traffic guides — Gwangju–Damyang bus patterns (311, intercity intervals)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 김지호 (KTO), KOGL Type 1, photo OxycKa (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-25"
 koUrl: "https://blog.sigorhaus.com/damyang-bamboo-gwangju-daytrip-transit/"
 ---
 
-![AI illustration of a dense bamboo forest path with soft light](/illustrations/damyang-bamboo-compact.jpg)
+![A bamboo path and shelter inside Juknokwon, Damyang](/images/photokorea/damyang-bamboo-garden-day.jpg)
 
-*Illustration (AI): soft light through a dense bamboo path — not a photograph.*
+*Photo: “죽녹원” (Juknokwon, Damyang) by 김지호 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-김지호, photo OxycKa](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=OxycKa).*
 
 **Stay:** Gwangju · **Car:** no · **Day radius:** Damyang-eup · **Not:** a crammed Busan hop
 

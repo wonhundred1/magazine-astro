@@ -2,7 +2,7 @@
 title: "Gurye Hwaeomsa day — Jirisan foothill temple from Suncheon or Gwangju"
 description: "Hwaeomsa Temple at the foot of Jirisan: hours to sunset, free entry, bus patterns from Gurye terminal, and a Gurye or Suncheon base."
 pubDate: 2026-11-26
-updatedDate: 2026-11-27
+updatedDate: 2026-12-11
 draft: false
 region: Gurye
 tags: ["jeolla", "gurye", "hwaeomsa", "jirisan", "temple", "public-transit", "day-trip"]
@@ -11,13 +11,14 @@ sources:
   - "Hwaeomsa official (hwaeomsa.or.kr) — access tables"
   - "Gurye-gun traffic pages — public terminal fares toward Hwaeomsa / Suncheon / Gwangju"
   - "Gurye tourism transport notes (gurye.go.kr/tour)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer IR 스튜디오, KOGL Type 1, photo To2Cza (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-27"
 koUrl: "https://blog.sigorhaus.com/gurye-hwaeomsa-daytrip-transit/"
 ---
 
-![AI illustration of a grand wooden temple hall under autumn-winter mountain mist](/illustrations/gurye-hwaeomsa.jpg)
+![The stone stairway up to Hwaeomsa's main hall, Gurye](/images/photokorea/gurye-hwaeomsa-day.jpg)
 
-*Illustration (AI): Jirisan foothill temple halls in soft mist — not a photograph.*
+*Photo: “화엄사” (Hwaeomsa, Gurye) by IR 스튜디오 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-IR 스튜디오, photo To2Cza](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=To2Cza).*
 
 **Stay:** Suncheon or Gwangju (hotel-rich) · **Car:** no · **Return:** a night at the hub · **Not:** a day trip from Busan that adds Hadong
 

@@ -2,7 +2,7 @@
 title: "Tongdosa from Busan — Nopo bus table, pine path, station-side food maps"
 description: "Tongdosa temple in Yangsan from Busan: free entry since 2023, open 08:30–17:30, UNESCO Sansa context, and a Nopo coach."
 pubDate: 2026-11-24
-updatedDate: 2026-11-27
+updatedDate: 2026-12-11
 draft: false
 region: Yangsan
 tags: ["busan-hub", "day-trip", "tongdosa", "temple", "unesco", "public-transit"]
@@ -10,13 +10,14 @@ sources:
   - "Tongdosa official (tongdosa.or.kr) — entry free from 2023-05-04; open 08:30-17:30; parking fees; dawn chant note"
   - "Yangsan tourism — Tongdosa overview, UNESCO Sansa listing, Nopo bus pattern notes"
   - "Tongdosa Seongbo Museum public hours (winter shorter; Monday closed — reconfirm)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 김지호 (KTO), KOGL Type 1, photo 3dEzDo (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-27"
 koUrl: "https://blog.sigorhaus.com/busan-daytrip-tongdosa-transit/"
 ---
 
-![AI illustration of Tongdosa pine approach](/illustrations/tongdosa-compact.jpg)
+![The pine-lined path up to Tongdosa, Yangsan](/images/photokorea/tongdosa-yangsan.jpg)
 
-*Illustration (AI): pine approach to temple halls — not a photograph.*
+*Photo: “양산 통도사” (Tongdosa, Yangsan) by 김지호 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-김지호, photo 3dEzDo](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=3dEzDo).*
 
 **Stay:** Busan · **Car:** no · **Return:** a night in Busan · **Mode:** Nopo half-day or soft full day
 

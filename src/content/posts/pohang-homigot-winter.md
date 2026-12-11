@@ -2,7 +2,7 @@
 title: "Pohang Homigot & Guryongpo from Busan — winter coast tables, hand sculpture maps"
 description: "Homigot and Guryongpo as a long day from Busan: coach times, the 200-series city buses, gwamegi season food, and the last bus back."
 pubDate: 2026-11-24
-updatedDate: 2026-11-24
+updatedDate: 2026-12-11
 draft: false
 region: Pohang
 tags: ["gyeongsang", "day-trip", "public-transit", "homigot", "guryongpo", "winter", "busan-hub"]
@@ -11,13 +11,14 @@ sources:
   - "VisitKorea — Homigot Sunrise Festival listing (year-end window)"
   - "Pohang / MOF regional public pages — transport notes toward Guryongpo & Homigot"
   - "Busan city EN — intercity destinations including Pohang"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 김지호 (KTO), KOGL Type 1, photo 5JvMUA (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-24"
 koUrl: "https://blog.sigorhaus.com/pohang-homigot-guryongpo-busan-daytrip-transit/"
 ---
 
-![AI illustration of Homigot hand sculpture at winter dawn](/illustrations/pohang-homigot.jpg)
+![The hand sculpture standing in the sea at Homigot at sunset, Pohang](/images/photokorea/pohang-homigot-winter.jpg)
 
-*Illustration (AI): eastern cape hand sculpture and winter dawn sea — not a photograph.*
+*Photo: “호미곶 해맞이광장” (Homigot, Pohang) by 김지호 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-김지호, photo 5JvMUA](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=5JvMUA).*
 
 **Hub:** Busan · **Car:** no · **Hotel:** optional (sunrise people: yes) · **Mode:** long east-coast day
 
