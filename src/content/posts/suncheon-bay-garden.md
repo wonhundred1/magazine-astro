@@ -2,7 +2,7 @@
 title: "Suncheon Bay National Garden from Busan — bus table, wetland maps, long-day plan"
 description: "Suncheon Bay National Garden from Busan: Seobu coaches, bus 52 to the garden, maps for the garden and wetland, and café and food notes without a shop list."
 pubDate: 2026-11-24
-updatedDate: 2026-11-24
+updatedDate: 2026-12-11
 draft: false
 region: Suncheon
 tags: ["jeolla", "day-trip", "public-transit", "suncheon-bay", "national-garden", "busan-hub"]
@@ -10,13 +10,14 @@ sources:
   - "VisitKorea / open tourism course notes — Suncheon transit (Busan Seobu ↔ Suncheon terminal patterns)"
   - "Suncheon tourism public materials — Suncheon Bay National Garden"
   - "Korea Tourism Organization wetland / garden destination pages"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 라이브스튜디오, KOGL Type 1, photo 3RlZkD (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-24"
 koUrl: "https://blog.sigorhaus.com/suncheon-bay-garden-busan-daytrip-transit/"
 ---
 
-![AI illustration of Suncheon Bay reed field and garden path](/illustrations/suncheon-bay.jpg)
+![Sunset over the reed flats of Suncheon Bay wetland](/images/photokorea/suncheon-bay-garden.jpg)
 
-*Illustration (AI): wide reed field and a calm garden path — not a photograph.*
+*Photo: “순천만습지” (Suncheon Bay wetland) by 라이브스튜디오 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-라이브스튜디오, photo 3RlZkD](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=3RlZkD).*
 
 **Hub:** Busan · **Car:** no · **Hotel:** optional · **Mode:** long day trip (wetland + garden)
 

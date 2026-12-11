@@ -2,7 +2,7 @@
 title: "Tongyeong day trip — Seobu timetable logic, Dongpirang cafés, three maps"
 description: "Tongyeong from Busan on public transport: Seobu coach times, the Dongpirang mural stairs, harbour maps, and where to eat."
 pubDate: 2026-11-24
-updatedDate: 2026-11-27
+updatedDate: 2026-12-11
 draft: false
 region: Tongyeong
 tags: ["busan-hub", "day-trip", "tongyeong", "dongpirang", "cafes", "public-transit"]
@@ -10,13 +10,14 @@ sources:
   - "Busan Seobu terminal to Tongyeong intercity pattern (boards / Bustago win)"
   - "Tongyeong tourism / public map listings for Dongpirang mural village"
   - "Public map listings for Dongpirang-area cafés (hours reconfirm morning-of)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 라이브스튜디오, KOGL Type 1, photo 4HQZFi (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-27"
 koUrl: "https://blog.sigorhaus.com/busan-daytrip-tongyeong-dongpirang/"
 ---
 
-![AI illustration of Dongpirang stairs and harbour](/illustrations/dongpirang-compact.jpg)
+![Painted wall and the stairway to the viewpoint in Dongpirang village, Tongyeong](/images/photokorea/tongyeong-dongpirang.jpg)
 
-*Illustration (AI): mural stairs over the harbour — not a photograph.*
+*Photo: “동피랑 마을” (Dongpirang village) by 라이브스튜디오 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-라이브스튜디오, photo 4HQZFi](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=4HQZFi).*
 
 **Stay:** Busan · **Car:** no · **Return:** a night in Busan · **Mode:** long day — leave early
 
