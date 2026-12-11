@@ -2,7 +2,7 @@
 title: "Mungyeong Saejae day — the Yeongnam pass and its three gates from an Andong stay"
 description: "Mungyeongsaejae Provincial Park: the free historic pass and its three gates, paid Open Set hours, an Andong hotel, and the sparse buses that get you there."
 pubDate: 2026-12-05
-updatedDate: 2026-12-05
+updatedDate: 2026-12-11
 draft: false
 region: Mungyeong
 tags: ["gyeongsang", "mungyeong", "saejae", "yeongnam-daero", "provincial-park", "andong-hub", "public-transit"]
@@ -10,13 +10,14 @@ sources:
   - "VisitKorea — Mungyeongsaejae Provincial Park (open 24 hr, free entry; address 932 Saejae-ro; inquiry +82-54-571-0709)"
   - "VisitKorea / Mungyeong tourism — Mungyeongsaejae Open Set (Nov–Feb 09:00–17:00 / Mar–Oct 09:00–18:00; Adults ₩2,000 / teens ₩1,000 / children ₩500; closed Jan 1 / Seollal / Chuseok / filming; inquiry +82-54-571-4357)"
   - "Intercity coach pattern boards Andong↔Jeomchon(Mungyeong) / local bus toward Saejae (reconfirm day-of on terminal apps)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 김지호 (KTO), KOGL Type 1, photo riwBGa (conlab.visitkorea.or.kr)"
 lastVerified: "2026-12-05"
 koUrl: "https://blog.sigorhaus.com/mungyeong-saejae-day/"
 ---
 
-![AI illustration of a historic mountain pass station on a forested trail](/illustrations/mungyeong-saejae.jpg)
+![The Juheulgwan gate and the old pass trail at Mungyeongsaejae, Mungyeong](/images/photokorea/mungyeong-saejae-day.jpg)
 
-*Illustration (AI): Yeongnam pass station under winter forest light — not a photograph.*
+*Photo: “문경새재도립공원” (Mungyeongsaejae, Mungyeong) by 김지호 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-김지호, photo riwBGa](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=riwBGa).*
 
 **Stay:** Andong · **Car:** no · **Airport note:** none — inland rail/coach · **Not:** a day trip from Busan
 

@@ -2,7 +2,7 @@
 title: "Miryang Yeongnamnu day — National Treasure pavilion from a Daegu stay"
 description: "Miryang's Yeongnamnu pavilion over the river: free, 09:00–18:00, a short walk from the station, and frequent trains and coaches from Daegu."
 pubDate: 2026-12-05
-updatedDate: 2026-12-05
+updatedDate: 2026-12-11
 draft: false
 region: Miryang
 tags: ["gyeongsang", "miryang", "yeongnamnu", "pavilion", "national-treasure", "daegu-hub", "public-transit"]
@@ -10,13 +10,14 @@ sources:
   - "VisitKorea — Miryang Yeongnamnu Pavilion (fee free; open all year; inquiry 1330 / +82-55-356-1355; address 324 Jungang-ro)"
   - "Miryang-si tourism (miryang.go.kr) — Yeongnamnu hours 09:00–18:00 year-round, free admission, office +82-55-359-5590; paid public parking"
   - "Korail / rail pattern boards Daegu·Dongdaegu ↔ Miryang (frequent Mugunghwa/ITX — reconfirm day-of); optional Busan/Gupo rail note only"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 배근한, KOGL Type 1, photo 27stEq (conlab.visitkorea.or.kr)"
 lastVerified: "2026-12-05"
 koUrl: "https://blog.sigorhaus.com/miryang-yeongnamnu-day/"
 ---
 
-![AI illustration of a wooden pavilion on a river cliff](/illustrations/miryang-yeongnamnu.jpg)
+![Yeongnamnu pavilion above the Miryang River, Miryang](/images/photokorea/miryang-yeongnamnu-day.jpg)
 
-*Illustration (AI): wooden pavilion above a river cliff in soft daylight — not a photograph.*
+*Photo: “밀양 영남루” (Yeongnamnu, Miryang) by 배근한 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-배근한, photo 27stEq](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=27stEq).*
 
 **Stay:** Daegu · **Car:** no · **Airport note:** none — metro lodging + Gyeongbu Line rail · **Not:** Miryang Eoreumgol (a different angle; this is the downtown pavilion day) · **Not:** a day trip from Busan
 

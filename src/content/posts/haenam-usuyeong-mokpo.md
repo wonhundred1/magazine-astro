@@ -2,7 +2,7 @@
 title: "Haenam Usuyeong day from a Mokpo stay — Myeongnyang park, cable, winter wind"
 description: "Haenam's Usuyeong site from a Mokpo hotel: free park hours, the Myeongnyang history cluster, cable-car fares, and reliable coach times."
 pubDate: 2026-11-26
-updatedDate: 2026-11-26
+updatedDate: 2026-12-11
 draft: false
 region: Haenam
 tags: ["jeolla", "haenam", "mokpo-hub", "myeongnyang", "cable-car", "public-transit", "day-trip"]
@@ -12,13 +12,14 @@ sources:
   - "VisitKorea Open Tourism — Usuyeong free entry, exhibition/skywalk notes"
   - "Myeongnyang Maritime Cable Car operator patterns (mrcablecar.com / public fare boards) — reconfirm day-of"
   - "Intercity coach pattern tables Mokpo ↔ Haenam / Usuyeong (terminal check the venue notice)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 이범수 (KTO), KOGL Type 1, photo t0dxha (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-26"
 koUrl: "https://blog.sigorhaus.com/haenam-usuyeong-mokpo-daytrip-transit/"
 ---
 
-![AI illustration of a coastal history park overlooking a swirling strait and bridge](/illustrations/haenam-usuyeong-compact.jpg)
+![The waterfront amphitheatre and lookout at Usuyeong, Haenam](/images/photokorea/haenam-usuyeong-mokpo.jpg)
 
-*Illustration (AI): coastal memorial park over a swirling strait — not a photograph.*
+*Photo: “우수영관광지” (Usuyeong, Haenam) by 이범수 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-이범수, photo t0dxha](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=t0dxha).*
 
 **Stay:** Mokpo · **Car:** no · **Return:** a night in Mokpo · **Not:** a day trip from Busan
 

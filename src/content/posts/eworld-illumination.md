@@ -2,6 +2,7 @@
 title: "E-World Illumination — paid winter lights and 83 Tower from a Daegu stay"
 description: "E-World Illumination in Daegu, 21 November 2026 – 28 February 2027: paid park entry, the 83 Tower, and a Line 2 ride from a Daegu hotel."
 pubDate: 2026-12-01
+updatedDate: 2026-12-11
 draft: false
 region: Daegu
 tags: ["gyeongsang", "daegu", "eworld", "illumination", "83-tower", "public-transit", "event", "winter", "paid"]
@@ -9,13 +10,14 @@ sources:
   - "VisitKorea EN — E-World Illumination (2026-11-21 ~ 2027-02-28; E-World venue; charged; inquiry +82-70-7549-8112; eworld.kr)"
   - "VisitKorea EN — E-World park page (hours subject to change; address 200 Duryugongwon-ro, Dalseo-gu)"
   - "eworld.kr official service pages — day-of operating calendar and ticket options beat third-party summaries"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 김지호 (KTO), KOGL Type 1, photo 1WxGKa (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-30"
 koUrl: "https://blog.sigorhaus.com/eworld-illumination-transit/"
 ---
 
-![AI illustration of a Korean theme-park winter night light tunnel with a tall tower silhouette](/illustrations/eworld-illumination.jpg)
+![Winter illumination trees and the 83 Tower at E-World, Daegu](/images/photokorea/eworld-illumination.jpg)
 
-*Illustration (AI): soft LED tunnels under a winter tower skyline — not a photograph.*
+*Photo: “이월드” (E-World, Daegu) by 김지호 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-김지호, photo 1WxGKa](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=1WxGKa).*
 
 **Stay:** Daegu (hotel-rich) · **Car:** no · **Return:** a night in Daegu · **Event:** 2026-11-21 ~ 2027-02-28 · **Entry:** charged (park ticket)
 

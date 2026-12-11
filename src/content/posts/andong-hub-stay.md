@@ -2,7 +2,7 @@
 title: "Andong as a stay hub — station tables, Woryeonggyo night, east-rail station"
 description: "Why Andong is the right place to sleep in inland Gyeongbuk: how to arrive by rail, a downtown river walk after dark, and a realistic Hahoe day from the hotel door."
 pubDate: 2026-11-26
-updatedDate: 2026-11-27
+updatedDate: 2026-12-11
 draft: false
 region: Andong
 tags: ["gyeongsang", "andong", "hub-stay", "east-rail", "public-transit", "winter"]
@@ -10,13 +10,14 @@ sources:
   - "Andong city tourism / VisitKorea accessible course materials (museum–Woryeonggyo–Hahoe spine)"
   - "Korail Jungang / KTX-Ieum patterns to Andong Station (reconfirm day-of)"
   - "Public Woryeonggyo / downtown river park access patterns"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 이범수 (KTO), KOGL Type 1, photo irCvQa (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-27"
 koUrl: "https://blog.sigorhaus.com/andong-hub-stay-transit/"
 ---
 
-![AI illustration of a curved wooden moon bridge lit at night over a river](/illustrations/andong-hub-compact.jpg)
+![Woryeonggyo Bridge lit at night over the river, Andong](/images/photokorea/andong-hub-stay.jpg)
 
-*Illustration (AI): moon bridge lights on a winter river — not a photograph.*
+*Photo: “월영교” (Woryeonggyo Bridge, Andong) by 이범수 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-이범수, photo irCvQa](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=irCvQa).*
 
 **Stay:** Andong · **Car:** no · **Airport note:** none required — rail station · **Not:** a day trip from Busan
 

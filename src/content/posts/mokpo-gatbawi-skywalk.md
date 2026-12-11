@@ -2,7 +2,7 @@
 title: "Mokpo Gatbawi & skywalk — in-city evening maps from a Mokpo hotel"
 description: "Gatbawi's sea bridge and 85 m glass skywalk, walked at dusk from a Mokpo hotel: maps, an evening plan, and where to eat."
 pubDate: 2026-11-25
-updatedDate: 2026-11-25
+updatedDate: 2026-12-11
 draft: false
 region: Mokpo
 tags: ["jeolla", "mokpo", "gatbawi", "skywalk", "evening", "hub-stay"]
@@ -10,13 +10,14 @@ sources:
   - "Mokpo city tourism — 목포랑 시티투어 stop notes (skywalk, Gatbawi sea walk, Yudalsan)"
   - "VisitKorea — Mokpo skywalk / Gatbawi public destination materials"
   - "Mokpo Marine Cable Car public line (visible from skywalk — pair piece)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 이범수 (KTO), KOGL Type 1, photo dtah2a (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-25"
 koUrl: "https://blog.sigorhaus.com/mokpo-gatbawi-skywalk-transit/"
 ---
 
-![AI illustration of a glass sea skywalk at dusk](/illustrations/mokpo-gatbawi.jpg)
+![The Gatbawi rock formations on the Mokpo waterfront](/images/photokorea/mokpo-gatbawi-skywalk.jpg)
 
-*Illustration (AI): glass sea walk and hat-shaped coastal rocks at dusk — not a photograph.*
+*Photo: “목포 갓바위” (Gatbawi, Mokpo) by 이범수 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-이범수, photo dtah2a](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=dtah2a).*
 
 **Stay:** Mokpo · **Car:** no · **Mode:** late-afternoon to evening walk from the hotel
 

@@ -2,7 +2,7 @@
 title: "Jindo day from a Mokpo stay — Uldolmok, tower hours, weekend city-tour window"
 description: "Jindo from a Mokpo hotel: the bridge and Uldolmok current, Jindo Tower winter hours and ₩1,000 entry, coach times, and the weekend city tour that ends 29 November."
 pubDate: 2026-11-25
-updatedDate: 2026-11-25
+updatedDate: 2026-12-11
 draft: false
 region: Jindo
 tags: ["jeolla", "jindo", "mokpo-hub", "uldolmok", "public-transit", "day-trip"]
@@ -10,13 +10,14 @@ sources:
   - "Jindo-gun tourism — jindo.go.kr/tour (Jindo Bridge / Tower, city tour pages)"
   - "VisitKorea EN — Jindo Tower hours, fee, address; Jindodaegyo Bridge overview"
   - "Jindo city tour 2026 operator page — weekend Mokpo Station pickup window through 2026-11-29"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 이범수 (KTO), KOGL Type 1, photo XzCJMa (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-25"
 koUrl: "https://blog.sigorhaus.com/jindo-mokpo-daytrip-transit/"
 ---
 
-![AI illustration of a narrow swirling sea strait under a long bridge](/illustrations/jindo-uldolmok-compact.jpg)
+![Jindo Bridge over the Uldolmok strait](/images/photokorea/jindo-mokpo-daytrip.jpg)
 
-*Illustration (AI): swirling strait under a long coastal bridge — not a photograph.*
+*Photo: “진도대교” (Jindo Bridge) by 이범수 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-이범수, photo XzCJMa](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=XzCJMa).*
 
 **Stay:** Mokpo · **Car:** no · **Return:** a night in Mokpo · **Not:** a day trip from Busan
 

@@ -2,7 +2,7 @@
 title: "Cheongsong Eoreumgol day — winter ice wall from an Andong stay"
 description: "Cheongsong Eoreumgol's frozen ice walls, free and open day and night in season: a day from an Andong hotel, with intercity buses and a long last mile."
 pubDate: 2026-12-03
-updatedDate: 2026-12-03
+updatedDate: 2026-12-11
 draft: false
 region: Cheongsong
 tags: ["gyeongsang", "cheongsong", "eoreumgol", "winter", "geopark", "andong-hub", "public-transit"]
@@ -10,13 +10,14 @@ sources:
   - "VisitKorea — Cheongsong Eoreumgol Valley (hours/fee, free, open 24 hr; inquiry +82-54-870-6111)"
   - "Cheongsong UNESCO Global Geopark (csgeop.cs.go.kr) / Cheongsong-gun tourism contact"
   - "Intercity coach pattern boards Andong↔Cheongsong / Dongdaegu↔Cheongsong (reconfirm day-of on terminal apps)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 두잇컴퍼니 정용현, KOGL Type 1, photo xttuXa (conlab.visitkorea.or.kr)"
 lastVerified: "2026-12-03"
 koUrl: "https://blog.sigorhaus.com/cheongsong-eoreumgol-daytrip-transit/"
 ---
 
-![AI illustration of a tall winter ice wall in a mountain gorge](/illustrations/cheongsong-eoreumgol.jpg)
+![The frozen ice wall at Cheongsong Eoreumgol in winter](/images/photokorea/cheongsong-eoreumgol-day.jpg)
 
-*Illustration (AI): frozen gorge ice wall in winter light — not a photograph.*
+*Photo: “청송 얼음골” (Cheongsong Eoreumgol) by 두잇컴퍼니 정용현 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-두잇컴퍼니 정용현, photo xttuXa](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=xttuXa).*
 
 **Stay:** Andong · **Car:** no · **Airport note:** none — inland rail/coach · **Not:** a day trip from Busan
 
