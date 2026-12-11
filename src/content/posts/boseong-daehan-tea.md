@@ -2,7 +2,7 @@
 title: "Boseong Daehan tea fields day — winter hours, fees, and Suncheon as the base"
 description: "The Daehan Dawon tea terraces in winter, 09:00–17:00, ₩4,000 adult entry: cedar paths and hilltop views, reached by coach from a Suncheon or Gwangju hotel."
 pubDate: 2026-11-26
-updatedDate: 2026-11-26
+updatedDate: 2026-12-11
 draft: false
 region: Boseong
 tags: ["jeolla", "boseong", "tea", "suncheon-hub", "public-transit", "day-trip", "winter"]
@@ -10,13 +10,14 @@ sources:
   - "Boseong-gun tourism — Daehan tea plantation / 9 scenic views fee table (boseong.go.kr/tour)"
   - "VisitKorea EN — Daehan Dawon Tea Plantation hours, fees, address, phone"
   - "Intercity coach patterns Gwangju/Suncheon ↔ Boseong (terminal check the venue notice)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 이범수 (KTO), KOGL Type 1, photo ONaqTa (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-26"
 koUrl: "https://blog.sigorhaus.com/boseong-daehan-tea-daytrip-transit/"
 ---
 
-![AI illustration of rolling green tea terraces with a cedar path](/illustrations/boseong-tea-compact.jpg)
+![Green tea terraces with a tree windbreak at Daehan Tea Plantation, Boseong](/images/photokorea/boseong-daehan-tea.jpg)
 
-*Illustration (AI): misty tea terraces and cedar windbreak — not a photograph.*
+*Photo: “보성대한다원 제2농장” (Daehan Tea Plantation, Boseong) by 이범수 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-이범수, photo ONaqTa](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=ONaqTa).*
 
 **Stay:** Suncheon (Gwangju OK) · **Car:** no · **Return:** a night at the hub · **Not:** a rushed day trip from Busan
 

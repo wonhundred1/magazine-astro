@@ -2,7 +2,7 @@
 title: "Yeongju Museom Village day — single-log bridge, thin buses, base"
 description: "Museom village in Yeongju: a free heritage walk, the single-log bridge, weekend tourist buses, and how it pairs with Sosu and Buseoksa."
 pubDate: 2026-11-26
-updatedDate: 2026-11-26
+updatedDate: 2026-12-11
 draft: false
 region: Yeongju
 tags: ["gyeongsang", "yeongju", "museom", "hub-stay", "public-transit", "day-trip"]
@@ -10,13 +10,14 @@ sources:
   - "Yeongju-si culture tourism — Museom Village (Sudo-ri) national folk heritage overview"
   - "Yeongju city bus public listings — local routes toward Museom; weekend tourist-bus notes (reconfirm)"
   - "VisitKorea / heritage summaries of Museom single-log bridge landscape"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 윤석운, KOGL Type 1, photo 6LKJV1 (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-26"
 koUrl: "https://blog.sigorhaus.com/yeongju-museom-village-transit/"
 ---
 
-![AI illustration of a narrow wooden single-log bridge over a quiet river bend](/illustrations/yeongju-museom-compact.jpg)
+![The single-log bridge over the river bend at Museom Village, Yeongju](/images/photokorea/yeongju-museom-village.jpg)
 
-*Illustration (AI): single-log bridge over a misted river bend — not a photograph.*
+*Photo: “영주 무섬마을” (Museom Village, Yeongju) by 윤석운 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-윤석운, photo 6LKJV1](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=6LKJV1).*
 
 **Stay:** Yeongju · **Car:** no · **Return:** a night in Yeongju · **Mode:** slow village walk
 

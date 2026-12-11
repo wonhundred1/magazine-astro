@@ -2,7 +2,7 @@
 title: "Namwon Gwanghalluwon day — Chunhyang garden from a Jeonju stay"
 description: "Gwanghalluwon garden in Namwon: the Joseon pavilion and pond, hours and fees including free entry after 18:00, and coaches in about an hour from Jeonju."
 pubDate: 2026-12-05
-updatedDate: 2026-12-07
+updatedDate: 2026-12-11
 draft: false
 region: Namwon
 tags: ["jeolla", "namwon", "gwanghalluwon", "chunhyang", "garden", "jeonju-hub", "public-transit"]
@@ -10,13 +10,14 @@ sources:
   - "VisitKorea — Gwanghalluwon Garden (hours Apr–Oct 08:00–21:00 / Nov–Mar 08:00–20:00; free after 18:00; fees adults ₩4,000 / teens ₩2,000 / children ₩1,500; inquiry +82-63-620-8907; address 1447 Yocheon-ro, Namwon)"
   - "Namwon-si tourism / namwon.go.kr tour pages (hours, free evening window, inquiry +82-63-625-4861)"
   - "Intercity coach pattern boards Jeonju ↔ Namwon (~1h, frequent daytime — reconfirm day-of on terminal apps)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 황성훈, KOGL Type 1, photo 3xQvB9 (conlab.visitkorea.or.kr)"
 lastVerified: "2026-12-05"
 koUrl: "https://blog.sigorhaus.com/namwon-gwanghallu-day/"
 ---
 
-![AI illustration of Gwanghallu pavilion over a pond garden in soft light](/illustrations/namwon-gwanghallu.jpg)
+![Gwanghalluwon pavilion and pond seen from above, Namwon](/images/photokorea/namwon-gwanghallu-day.jpg)
 
-*Illustration (AI): Joseon pavilion and pond garden — not a photograph.*
+*Photo: “광한루원” (Gwanghalluwon, Namwon) by 황성훈 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-황성훈, photo 3xQvB9](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=3xQvB9).*
 
 **Stay:** Jeonju · **Car:** no · **Airport note:** none — inland coach / rail feeder · **Not:** a day trip from Busan
 

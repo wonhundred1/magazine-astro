@@ -2,7 +2,7 @@
 title: "Gyeongju downtown night walk — Woljeonggyo, Cheomseongdae, Wolji from a local stay"
 description: "An evening in downtown Gyeongju: free Woljeonggyo bridge, the ticketed Donggung and Wolji pond at night, and an easy walk back to a downtown hotel."
 pubDate: 2026-11-25
-updatedDate: 2026-11-25
+updatedDate: 2026-12-11
 draft: false
 region: Gyeongju
 tags: ["gyeongsang", "gyeongju", "hub-stay", "night-walk", "wolji", "public-transit", "evening"]
@@ -10,13 +10,14 @@ sources:
   - "Gyeongju city tourism — Woljeonggyo hours/fee; Donggung and Wolji hours/fees; night-walk course materials"
   - "Gyeongju facility pages / gjpass ticket orientation for historic sites"
   - "Prior Sigorhaus Bulguksa day-trip pair — linked as daytime contrast, not duplicate angle"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 이범수 (KTO), KOGL Type 1, photo 1py6Va (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-25"
 koUrl: "https://blog.sigorhaus.com/gyeongju-downtown-night-walk-transit/"
 ---
 
-![AI illustration of a Silla palace pond with pavilion lights at night](/illustrations/gyeongju-night-walk-compact.jpg)
+![Donggung Palace and Wolji pond with pavilion lights at dusk, Gyeongju](/images/photokorea/gyeongju-downtown-night-walk.jpg)
 
-*Illustration (AI): cool night lights on a palace pond pavilion — not a photograph.*
+*Photo: “동궁과 월지(안압지)” (Donggung Palace and Wolji, Gyeongju) by 이범수 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-이범수, photo 1py6Va](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=1py6Va).*
 
 **Stay:** Gyeongju · **Car:** no · **Mode:** in-city evening walk · **Not:** a night squeeze from Busan
 

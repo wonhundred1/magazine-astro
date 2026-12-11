@@ -2,7 +2,7 @@
 title: "Suncheon Naganeupseong day — fortress village from a Suncheon stay"
 description: "Naganeupseong, a Joseon fortress town people still live in: seasonal ticket hours, ₩4,000 adult entry, buses 63 and 68 from Suncheon, and manners first."
 pubDate: 2026-12-03
-updatedDate: 2026-12-03
+updatedDate: 2026-12-11
 draft: false
 region: Suncheon
 tags: ["jeolla", "suncheon", "naganeupseong", "folk-village", "fortress", "suncheon-hub", "public-transit"]
@@ -10,13 +10,14 @@ sources:
   - "Suncheon City — Naganeupseong official site (suncheon.go.kr/nagan): ticketing hours, admission table, inquiry +82-61-749-8831"
   - "VisitKorea destination — Naganeupseong Folk Village / 순천 낙안읍성 (hours, fees, address 30 Chungmin-gil)"
   - "Suncheon Naganeupseong city-bus page (routes 16/61/63/68 pattern — reconfirm on its.sc.go.kr day-of)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 유상진, KOGL Type 1, photo Tz0DWd (conlab.visitkorea.or.kr)"
 lastVerified: "2026-12-03"
 koUrl: "https://blog.sigorhaus.com/suncheon-naganeupseong-daytrip-transit/"
 ---
 
-![AI illustration of thatched roofs inside a stone fortress wall](/illustrations/naganeupseong.jpg)
+![Thatched roofs of Naganeupseong fortress village under snow at dusk](/images/photokorea/suncheon-naganeupseong-day.jpg)
 
-*Illustration (AI): stone fortress wall and thatched roofs under soft daylight — not a photograph.*
+*Photo: “눈내린 낙안읍성” (Naganeupseong, Suncheon) by 유상진 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-유상진, photo Tz0DWd](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=Tz0DWd).*
 
 **Stay:** Suncheon · **Car:** no · **Airport note:** none — rail/coach into Suncheon · **Not:** a day trip from Busan · **Angle:** living fortress village (not wetland/garden)
 
