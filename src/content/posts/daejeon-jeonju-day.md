@@ -2,7 +2,7 @@
 title: "Jeonju day from a Daejeon stay — express tables, Hanok village maps"
 description: "Jeonju Hanok Village as a day trip from a Daejeon hotel: express coaches from Complex Terminal in about 90 minutes, village etiquette, maps and dinner."
 pubDate: 2026-11-26
-updatedDate: 2026-11-27
+updatedDate: 2026-12-11
 draft: false
 region: Jeonju
 tags: ["jeolla", "jeonju", "daejeon-hub", "hanok", "day-trip", "public-transit"]
@@ -11,13 +11,14 @@ sources:
   - "VisitKorea — Jeonju Hanok Village public pages"
   - "KOBUS / public express patterns Daejeon Complex to Jeonju (~1h30; fare bands reconfirm)"
   - "Daejeon Complex Terminal boarding guides"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 이범수 (KTO), KOGL Type 1, photo s0Dkqa (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-27"
 koUrl: "https://blog.sigorhaus.com/daejeon-jeonju-daytrip-transit/"
 ---
 
-![AI illustration of a winter hanok alley with soft afternoon light and travelers](/illustrations/daejeon-jeonju-day.jpg)
+![Hanok roofs and lit lanes of Jeonju Hanok Village seen from above at dusk](/images/photokorea/daejeon-jeonju-day.jpg)
 
-*Illustration (AI): winter hanok lane from a station-city day trip — not a photograph.*
+*Photo: “전주한옥마을” (Jeonju Hanok Village) by 이범수 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-이범수, photo s0Dkqa](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=s0Dkqa).*
 
 **Stay:** Daejeon · **Car:** no · **Return:** a night in Daejeon · **Pair:** [Daejeon hub guide](/posts/daejeon-hub-gate/)
 

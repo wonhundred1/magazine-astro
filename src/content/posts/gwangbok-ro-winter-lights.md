@@ -2,7 +2,7 @@
 title: "Gwangbok-ro winter light trees — free Nampo evening from a Busan stay"
 description: "Gwangbok-ro's winter light trees in Busan, 4 December 2026 – 31 January 2027: free street lights, the 17:30 switch-on, and a metro ride from a Busan hotel."
 pubDate: 2026-11-25
-updatedDate: 2026-11-25
+updatedDate: 2026-12-11
 draft: false
 region: Busan
 tags: ["busan", "festival", "winter-lights", "gwangbok-ro", "nampo", "public-transit", "evening"]
@@ -10,13 +10,14 @@ sources:
   - "Busan Jung-gu Office SNS — 2026 Gwangbok-ro Winter Light Tree Festival period and lighting ceremony"
   - "Busan Jung-gu culture tourism — Gwangbok-ro winter light tree festival overview (venue, season)"
   - "Busan Metro — Jagalchi / Nampo Station access patterns"
+  - "Photo — Busan Tourism Archive (Busan Metropolitan City / Busan Tourism Organization), photographer (주)써머트리, 이음미디어(주), KOGL Type 1, METADATA004233 (archive.visitbusan.net)"
 lastVerified: "2026-11-25"
 koUrl: "https://blog.sigorhaus.com/gwangbok-ro-winter-lights-busan-night-transit/"
 ---
 
-![AI illustration of a winter old-downtown street under warm tree lights](/illustrations/gwangbok-ro-lights-compact.jpg)
+![A Christmas tree and light trees over the crowd on the Gwangbok-ro shopping street in Busan](/images/photokorea/gwangbok-ro-winter-lights.jpg)
 
-*Illustration (AI): warm tree lights on an old-downtown winter street — not a photograph.*
+*Photo: “크리스마스트리축제” (Christmas tree festival on Gwangbok-ro, Busan) by (주)써머트리, 이음미디어(주) / Busan Metropolitan City & Busan Tourism Organization (Busan Tourism Archive), KOGL Type 1 (Attribution). Source: [Busan Tourism Archive, 크리스마스트리축제, METADATA004233](https://archive.visitbusan.net/dataSearch/view.nm?dataSid=METADATA004233&menuCd=36).*
 
 **Stay:** Busan · **Car:** no · **Hotel:** stay in Busan · **Mode:** evening walk (Nampo / Jung-gu)
 

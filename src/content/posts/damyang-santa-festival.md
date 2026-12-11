@@ -2,6 +2,7 @@
 title: "Damyang Santa Festival — Metasequoia Land Christmas Eve nights from a Gwangju stay"
 description: "The 8th Damyang Santa Festival, 24–25 December 2026 at Metasequoia Land: opening at 18:00, night lights, a shuttle, and a Gwangju hotel to come back to."
 pubDate: 2026-12-24
+updatedDate: 2026-12-11
 draft: false
 region: Damyang
 tags: ["jeolla", "damyang", "christmas", "santa", "metasequoia", "public-transit", "event", "winter", "gwangju-hub"]
@@ -9,13 +10,14 @@ sources:
   - "Damyang-gun official blog (damyanggun) — 8th Damyang Santa Festival 2026-12-24~12-25; Metasequoia Land; opening 12/24 18:00; host Damyang Santa Festival Committee; shuttle Meta Land·Yeonhwachon·Dambit Art Warehouse·county office·bus terminal ~30 min"
   - "VisitKorea EN — Damyang Metasequoia-lined Road / Metasequoia Land (address Metasequoia-ro 12; Sep–Apr 09:00–18:00; inquiry +82-61-380-3149; adult admission 2,000 won)"
   - "Damyang County tourism / public press — theme 'Damyang-bound Christmas'; fireworks/laser Eve; carols/bubble/magic family stages 12/25"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 송민영, KOGL Type 1, photo Ct7Gmm (conlab.visitkorea.or.kr)"
 lastVerified: "2026-12-02"
 koUrl: "https://blog.sigorhaus.com/damyang-santa-festival-transit/"
 ---
 
-![AI illustration of a winter metasequoia tree tunnel with warm Christmas lights and a giant tree glow](/illustrations/damyang-santa-festival.jpg)
+![Snow falling on the metasequoia-lined road at Damyang](/images/photokorea/damyang-santa-festival.jpg)
 
-*Illustration (AI): winter metasequoia tunnel under soft Christmas lights — not a photograph.*
+*Photo: “담양의 겨울” (Damyang in winter) by 송민영 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-송민영, photo Ct7Gmm](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=Ct7Gmm).*
 
 **Stay:** Gwangju (hotel-rich) · **Car:** no · **Return:** a night in Gwangju · **Event:** 2026-12-24 ~ 2026-12-25 · **Venue ticket:** Metasequoia Land admission (reconfirm day-of)
 

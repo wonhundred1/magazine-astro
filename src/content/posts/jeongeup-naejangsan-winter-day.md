@@ -2,7 +2,7 @@
 title: "Jeongeup Naejangsan winter day — quiet park from a Jeonju stay"
 description: "Naejangsan and Naejangsa after the foliage crowds: quiet winter trails, temple and cable-car hours, a Jeonju hotel, and bus 171 to the gate."
 pubDate: 2026-12-03
-updatedDate: 2026-12-03
+updatedDate: 2026-12-11
 draft: false
 region: Jeongeup
 tags: ["jeolla", "jeongeup", "naejangsan", "naejangsa", "winter", "national-park", "jeonju-hub", "public-transit"]
@@ -11,13 +11,14 @@ sources:
   - "Public tourism / data.go.kr- temple fee boards (adults ~₩3,000 / teens ~₩1,200 / children ~₩700 — reconfirm at station)"
   - "Naejangsan cable car operator notices (winter hours weekdays 10:00–17:00 / weekends 09:00–17:00; adult round-trip fare band ~₩8,000–11,000 — ticket window +82-63-538-8120)"
   - "Intercity coach pattern boards Jeonju Terminal ↔ Jeongeup Terminal; Jeongeup city bus 171- toward Naejangsan (sparse — reconfirm day-of)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 정재영, KOGL Type 1, photo t5Shla (conlab.visitkorea.or.kr)"
 lastVerified: "2026-12-03"
 koUrl: "https://blog.sigorhaus.com/jeongeup-naejangsan-winter-daytrip-transit/"
 ---
 
-![AI illustration of a quiet snowy Naejangsan valley with temple roofs and bare winter maples](/illustrations/naejangsan-winter.jpg)
+![Snow on the temple wall and a persimmon tree at Naejangsa, Jeongeup](/images/photokorea/jeongeup-naejangsan-winter-day.jpg)
 
-*Illustration (AI): quiet winter valley after foliage season — not a photograph.*
+*Photo: “내장사 설경” (Naejangsa in snow, Jeongeup) by 정재영 / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-정재영, photo t5Shla](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=t5Shla).*
 
 **Stay:** Jeonju · **Car:** no · **Airport note:** none — inland coach / KTX feeder · **Not:** a day trip from Busan; this is not an autumn maple-peak piece
 

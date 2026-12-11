@@ -2,7 +2,7 @@
 title: "Mokpo as a stay hub — station tables, harbor maps, not a day trip from Busan"
 description: "Mokpo as the place to sleep on the west Jeolla coast: how to arrive by rail or coach, what sits inside the walkable centre, and a realistic day radius to Jindo and Haenam."
 pubDate: 2026-11-25
-updatedDate: 2026-11-25
+updatedDate: 2026-12-11
 draft: false
 region: Mokpo
 tags: ["jeolla", "hub-stay", "mokpo", "namdo-west", "public-transit"]
@@ -10,13 +10,14 @@ sources:
   - "Mokpo city tourism — citytour / attraction index (mokpo.go.kr/tour)"
   - "VisitKorea — Mokpo port city / marine cable / skywalk course materials"
   - "Korail / express coach patterns to Mokpo Station & Mokpo Bus Terminal (reconfirm day-of)"
+  - "Photo — Korea Tourism Organization (Photo Korea), photographer 이범수 (KTO), KOGL Type 1, photo V1jE3a (conlab.visitkorea.or.kr)"
 lastVerified: "2026-11-25"
 koUrl: "https://blog.sigorhaus.com/mokpo-hub-stay-transit/"
 ---
 
-![AI illustration of Mokpo harbor under a low mountain](/illustrations/mokpo-hub.jpg)
+![Mokpo town and its harbour seen from Yudalsan](/images/photokorea/mokpo-hub-stay.jpg)
 
-*Illustration (AI): port city under a low mountain at dusk — not a photograph.*
+*Photo: “유달산” (Yudalsan, Mokpo) by 이범수 (KTO) / Korea Tourism Organization (Photo Korea), KOGL Type 1 (Attribution). Source: [ⓒ한국관광콘텐츠랩-이범수, photo V1jE3a](https://conlab.visitkorea.or.kr/TAP/#/hubTourSearchPhotoDetail?contentId=V1jE3a).*
 
 **Stay:** Mokpo · **Car:** no · **Airport note:** Muan (MWX) → ground transfer into Mokpo · **Not:** a day trip from Busan
 
