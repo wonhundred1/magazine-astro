@@ -66,6 +66,7 @@ export const affiliateTemplates = {
 |---|---|---|
 | Hotels | `https://www.stay22.com/allez/roam?aid={aid}&address={query}%2C%20South%20Korea&campaign=sigorhaus_magazine_stay` | `aid: sigorhaus` |
 | Tours & tickets | `https://www.klook.com/en-US/search/?query={query}&aid={klookaid}` | `klookaid: 147206` |
+| Tours, second option | `https://www.getyourguide.com/{query}/?partner_id={gygaid}&utm_medium=online_publisher&cmp=sigorhaus_magazine` (`{query}` = a destination path from `GYG_BY_REGION`) | `gygaid: G97XLOH` |
 
 - Stay22 Allez parameters are documented at `dev.stay22.com/docs/allez/parameters`.
   `roam` lets Stay22 pick the provider (Agoda, Booking.com, Expedia…) per reader.
@@ -73,6 +74,20 @@ export const affiliateTemplates = {
 - Klook: the partner dashboard states that `www.klook.com/...?aid=<AID>` is a valid tracked
   link (`s.klook.com` short links do not track). Checked 2026-12-09: the search URL rewrites
   itself with `utm_campaign=147206`.
+- GetYourGuide: `?partner_id=<ID>` on any `getyourguide.com` URL is the manual deep-link form
+  in their partner docs (Partner Resource Center, *Deep links 101*); `utm_medium=online_publisher`
+  and `cmp=` are their optional campaign parameters. Partner ID `G97XLOH` (8% base commission)
+  was activated on 2026-12-12. Checked the same day: an Andong destination link keeps
+  `partner_id=G97XLOH` while the page opens in the reader's locale and currency
+  (Korean / ₩ for a Korean visitor), and lists 13 bookable Andong activities.
+- GetYourGuide is the **second** tour option, and it is not offered on every region: the box
+  only links a destination page listed in `GYG_BY_REGION` (Andong, Busan, Daegu, Geoje,
+  Gwangju, Gyeongju, Hadong, Jinhae, Jeonju, Pohang, Suncheon, Tongyeong, Ulsan, Yeosu).
+  Places with nothing to book there (Mokpo, Jinju, Daejeon, Yeongju, Namhae and the small
+  counties that hub on them) show the Stay22 and Klook links only. Reason: GetYourGuide has
+  no empty-result page — a search for a place it does not sell answers with 500+ tours from
+  other countries (checked 2026-12-12 with `Cheongsong Eoreumgol` and `Geoje`), so only
+  verified destination URLs are used, never a bare search term.
 
 ### Stay22 site script
 
@@ -89,6 +104,8 @@ the script is registered for the whole domain. In the Stay22 Hub: Lift on, Spark
   2024-12-01), and Google's "clear and conspicuous" requirement.
 - `Affiliate variant="box"` — after the article body, before *Sources*.
 - Links carry `rel="sponsored nofollow noopener"`.
+- Order inside the box: hotels (Stay22), tours (Klook), then the GetYourGuide tour link when
+  the region has one.
 
 ### Fair-trade wording that must not drift
 

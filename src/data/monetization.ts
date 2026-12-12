@@ -35,6 +35,7 @@ export const adsenseEnabled = /^ca-pub-\d{10,}$/.test(adsense.client);
  * approved, then paste it here. Examples of the shapes providers hand out:
  *   Stay22  (Allez)     https://www.stay22.com/allez/<provider>?aid=<AID>&...&destination={query}
  *   Klook               https://www.klook.com/en-US/search/?query={query}&aid=<AID>
+ *   GetYourGuide        https://www.getyourguide.com/<destination>/?partner_id=<ID>
  *   Trip.com            https://www.trip.com/hotels/list?...&Allianceid=<ID>&Sid=<SID>&trip_sub1={query}
  *   MyRealTrip          deeplinks are generated per product in the partner console (no stable pattern)
  *
@@ -46,11 +47,17 @@ export const affiliateTemplates = {
   stay: 'https://www.stay22.com/allez/roam?aid={aid}&address={query}%2C%20South%20Korea&campaign=sigorhaus_magazine_stay',
   // Klook affiliate: a plain klook.com URL plus `?aid=` is the partner's own tracked form.
   tour: 'https://www.klook.com/en-US/search/?query={query}&aid={klookaid}',
+  // GetYourGuide: `?partner_id=` on any getyourguide.com URL is the form their partner
+  // docs give for a manually built deep link (Deep links 101, updated 2024-07-03);
+  // `utm_medium=online_publisher` and `cmp=` are their optional campaign parameters.
+  // `{query}` is a destination path from GYG_BY_REGION, e.g. `busan-l32281`.
+  gyg: 'https://www.getyourguide.com/{query}/?partner_id={gygaid}&utm_medium=online_publisher&cmp=sigorhaus_magazine',
 };
 
 export const affiliateVars: Record<string, string> = {
   aid: 'sigorhaus', // Stay22 AID
   klookaid: '147206', // Klook affiliate ID
+  gygaid: 'G97XLOH', // GetYourGuide partner ID (8% base commission, active 2026-12-12)
   allianceid: '', // Trip.com
   sid: '', // Trip.com
 };
@@ -153,6 +160,53 @@ function fill(template: string, vars: Record<string, string>): string {
   return /\{\w+\}/.test(filled) ? '' : filled;
 }
 
+/**
+ * GetYourGuide destination page for each region that has bookable activities there.
+ * `path` is the destination part of the URL, `label` is what the reader sees.
+ *
+ * Checked on 2026-12-12: every path below is a live destination page listing activities.
+ * A place that is not here (Mokpo, Jinju, Daejeon, Yeongju, Namhae and the county-sized
+ * places that hub on them) has nothing to book on GetYourGuide, and GetYourGuide answers
+ * an unmatched search with tours from other countries, so those regions get no
+ * GetYourGuide link at all. County-sized day trips point at the hub city their hotel
+ * search already uses (Boseong -> Suncheon-si, Mungyeong -> Andong).
+ */
+export const GYG_BY_REGION: Record<string, { path: string; label: string }> = {
+  Andong: { path: 'andong-l90678', label: 'Andong' },
+  Bonghwa: { path: 'andong-l90678', label: 'Andong' },
+  Boseong: { path: 'suncheon-si-l156248', label: 'Suncheon' },
+  Busan: { path: 'busan-l32281', label: 'Busan' },
+  'Changwon-Jinhae': { path: 'jinhae-l188112', label: 'Jinhae' },
+  Changnyeong: { path: 'daegu-l136583', label: 'Daegu' },
+  Cheongsong: { path: 'andong-l90678', label: 'Andong' },
+  Chilgok: { path: 'daegu-l136583', label: 'Daegu' },
+  Daegu: { path: 'daegu-l136583', label: 'Daegu' },
+  Damyang: { path: 'gwangju-l150339', label: 'Gwangju' },
+  Geoje: { path: 'geoje-si-l151190', label: 'Geoje' },
+  Gimhae: { path: 'busan-l32281', label: 'Busan' },
+  Gochang: { path: 'gwangju-l150339', label: 'Gwangju' },
+  Goheung: { path: 'yeosu-l90801', label: 'Yeosu' },
+  Gokseong: { path: 'gwangju-l150339', label: 'Gwangju' },
+  Goseong: { path: 'tongyeong-l91325', label: 'Tongyeong' },
+  Gurye: { path: 'suncheon-si-l156248', label: 'Suncheon' },
+  Gwangju: { path: 'gwangju-l150339', label: 'Gwangju' },
+  Gyeongju: { path: 'gyeongju-l90389', label: 'Gyeongju' },
+  Hadong: { path: 'hadong-l217556', label: 'Hadong' },
+  Hampyeong: { path: 'gwangju-l150339', label: 'Gwangju' },
+  Imsil: { path: 'jeonju-l32323', label: 'Jeonju' },
+  Jeongeup: { path: 'jeonju-l32323', label: 'Jeonju' },
+  Jeonju: { path: 'jeonju-l32323', label: 'Jeonju' },
+  Miryang: { path: 'daegu-l136583', label: 'Daegu' },
+  Mungyeong: { path: 'andong-l90678', label: 'Andong' },
+  Namwon: { path: 'jeonju-l32323', label: 'Jeonju' },
+  Pohang: { path: 'pohang-si-l152243', label: 'Pohang' },
+  Suncheon: { path: 'suncheon-si-l156248', label: 'Suncheon' },
+  Tongyeong: { path: 'tongyeong-l91325', label: 'Tongyeong' },
+  Ulsan: { path: 'ulsan-l150340', label: 'Ulsan' },
+  Yangsan: { path: 'busan-l32281', label: 'Busan' },
+  Yeosu: { path: 'yeosu-l90801', label: 'Yeosu' },
+};
+
 export function offersForRegion(region: string): AffiliateOffer[] {
   const plan = REGION_PLANS[region];
   if (!plan) return [];
@@ -176,6 +230,20 @@ export function offersForRegion(region: string): AffiliateOffer[] {
       network: 'Klook / MyRealTrip',
       url: tourUrl,
     });
+  }
+
+  // GetYourGuide runs second, as an alternative to the Klook search above, and only for
+  // regions whose destination page has activities (see GYG_BY_REGION).
+  const gyg = GYG_BY_REGION[region];
+  if (gyg) {
+    const gygUrl = fill(affiliateTemplates.gyg, { ...vars, query: gyg.path });
+    if (gygUrl) {
+      offers.push({
+        label: `More tours — ${gyg.label}`,
+        network: 'GetYourGuide',
+        url: gygUrl,
+      });
+    }
   }
 
   return offers;
