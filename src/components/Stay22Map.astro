@@ -1,0 +1,56 @@
+---
+/**
+ * Stay22 map for the region of the post (created in the Stay22 Hub 2026-12-17).
+ *
+ * The Hub hands out this iframe snippet for each map:
+ *   <iframe id="stay22-widget" width="100%" height="428" src="https://www.stay22.com/embed/<id>" frameborder="0"></iframe>
+ * Rendered by src/pages/posts/[slug].astro after the body and before the affiliate box.
+ */
+import { stay22Maps } from '../data/monetization';
+
+interface Props {
+  region: string;
+}
+
+const { region } = Astro.props;
+const map = stay22Maps[region];
+---
+
+{map && (
+  <section class="stay22-map" aria-label={`Stay22 map: ${map.label}`}>
+    <h2 class="stay22-map__title">Where to stay around {map.label}</h2>
+    <p class="stay22-map__hint">
+      Move the map to look around the stays nearby. Bookings made through it earn Sigorhaus a commission at no extra cost to you.
+    </p>
+    <iframe
+      id="stay22-widget"
+      class="stay22-map__frame"
+      width="100%"
+      height="428"
+      src={`https://www.stay22.com/embed/${map.id}`}
+      frameborder="0"
+      loading="lazy"
+      title={`Stay22 map — ${map.label}`}></iframe>
+  </section>
+)}
+
+<style>
+  .stay22-map {
+    margin: 2.25rem 0 1rem;
+  }
+  .stay22-map__title {
+    margin: 0 0 0.35rem;
+    font-size: 1.15rem;
+  }
+  .stay22-map__hint {
+    margin: 0 0 0.8rem;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  .stay22-map__frame {
+    display: block;
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+  }
+</style>
