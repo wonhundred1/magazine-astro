@@ -85,6 +85,25 @@ export const stay22Snippet = stay22Enabled
 })(window, document, 'script', 'https://lma.stay22.com/letmeallez.js');`
   : '';
 
+/**
+ * Stay22 Maps created in the Hub on 2026-12-17 (hub.stay22.com/en/maps).
+ * Keyed by the `region` frontmatter value; a region without an entry gets no map.
+ * The id is the one in the Hub's embed code: https://www.stay22.com/embed/<id>
+ */
+export const stay22Maps: Record<string, { id: string; label: string }> = {
+  Geoje: { id: '6b233345a8e2aeb7717b211c', label: 'Geoje' },
+  Tongyeong: { id: '6b23348ca8e2aeb7717b24d3', label: 'Tongyeong' },
+  Yeosu: { id: '6b233605a8e2aeb7717b2802', label: 'Yeosu' },
+  Gwangju: { id: '6b23379fa8e2aeb7717b2c47', label: 'Gwangju' },
+  Daegu: { id: '6b2338cea8e2aeb7717b2fe2', label: 'Daegu' },
+  Mokpo: { id: '6b233a43a8e2aeb7717b350a', label: 'Mokpo' },
+  Busan: { id: '6b233ce23af9d2595575018c', label: 'Busan' },
+  Suncheon: { id: '6b233e3c3af9d25955750567', label: 'Suncheon' },
+  Jeonju: { id: '6b233f6e3af9d2595575084e', label: 'Jeonju' },
+  Jinju: { id: '6b2340763af9d25955750b59', label: 'Jinju' },
+  Andong: { id: '6b2341613af9d25955750d76', label: 'Andong' },
+};
+
 export const disclosure = {
   en:
     'This article contains affiliate links. If you book or buy through them, Sigorhaus earns a commission at no extra cost to you. Places and prices are checked independently of those links.',
