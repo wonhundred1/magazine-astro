@@ -109,6 +109,11 @@ export const stay22Maps: Record<string, { id: string; label: string }> = {
   Gyeongju: { id: '6b2344ba3af9d25955751be2', label: 'Gyeongju' },
   Gimhae: { id: '6b2346f33af9d2595575234c', label: 'Gimhae' },
   Ulsan: { id: '6b2347a83af9d25955752516', label: 'Ulsan' },
+  Namwon: { id: '6b23486c3af9d2595575274a', label: 'Namwon' },
+  Mungyeong: { id: '6b234914a8e2aeb7717b63e6', label: 'Mungyeong' },
+  Yeongju: { id: '6b2349bba8e2aeb7717b66b7', label: 'Yeongju' },
+  Hadong: { id: '6b234a59a8e2aeb7717b6880', label: 'Hadong' },
+  Geochang: { id: '6b234b01a8e2aeb7717b6a63', label: 'Geochang' },
 };
 
 export const disclosure = {
