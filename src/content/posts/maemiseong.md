@@ -2,7 +2,7 @@
 title: "Geoje Maemiseong day trip from Busan — transit tables, cafés, multi-maps"
 description: "Geoje's Maemiseong sea walls without a car: bus 2000 from Busan, the arch and wall views, and a café stop in Sibang."
 pubDate: 2026-11-24
-updatedDate: 2026-12-11
+updatedDate: 2026-12-19
 draft: false
 region: Geoje
 tags: ["busan-hub", "day-trip", "public-transit", "maemiseong", "cafes", "geoje"]

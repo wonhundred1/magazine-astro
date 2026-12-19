@@ -2,7 +2,7 @@
 title: "Where to stay on the southern coast — Busan, Geoje, Tongyeong, Suncheon, Jeonju or Daegu, by the first morning"
 description: "Six bases from a Gimhae landing, chosen by what your first morning needs — station rooms, harbour nights, hanok courtyards — with the bands this magazine has checked."
 pubDate: 2026-12-10
-updatedDate: 2026-12-11
+updatedDate: 2026-12-19
 draft: false
 region: Busan
 tags: ["where-to-stay", "busan", "geoje", "tongyeong", "suncheon", "jeonju", "daegu", "southern-coast", "public-transit", "before-you-go"]

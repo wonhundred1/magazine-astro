@@ -4,6 +4,7 @@ import AdSlot from '../../components/AdSlot.astro';
 import Affiliate from '../../components/Affiliate.astro';
 import BeforeYouGo from '../../components/BeforeYouGo.astro';
 import Stay22Map from '../../components/Stay22Map.astro';
+import MapaeDemo from '../../components/MapaeDemo.astro';
 import { getCollection, render } from 'astro:content';
 
 export async function getStaticPaths() {
@@ -85,6 +86,7 @@ const related = all
     <Affiliate region={post.data.region} variant="note" />
     <AdSlot placement="articleTop" />
     <Content />
+    <MapaeDemo slug={post.id} />
     <BeforeYouGo />
     <Stay22Map region={post.data.region} />
     <Affiliate region={post.data.region} variant="box" />
