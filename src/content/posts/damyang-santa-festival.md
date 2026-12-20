@@ -1,7 +1,7 @@
 ---
 title: "Damyang Santa Festival — Metasequoia Land Christmas Eve nights from a Gwangju stay"
 description: "The 8th Damyang Santa Festival, 24–25 December 2026 at Metasequoia Land: opening at 18:00, night lights, a shuttle, and a Gwangju hotel to come back to."
-pubDate: 2026-12-24
+pubDate: 2026-12-05
 updatedDate: 2026-12-11
 draft: false
 region: Damyang
