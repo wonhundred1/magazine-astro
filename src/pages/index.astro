@@ -16,6 +16,15 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
 
   {posts.map((post) => (
     <a class="card" href={`/posts/${post.id}/`}>
+      <img
+        class="card-thumb"
+        src={`/thumbs/${post.id}.jpg`}
+        alt=""
+        width="600"
+        height="400"
+        loading="lazy"
+        decoding="async"
+      />
       <p class="meta">{post.data.region} · {post.data.pubDate.toISOString().slice(0, 10)}{post.data.updatedDate ? ` · updated ${post.data.updatedDate.toISOString().slice(0, 10)}` : ''}</p>
       <h2>{post.data.title}</h2>
       <p>{post.data.description}</p>
