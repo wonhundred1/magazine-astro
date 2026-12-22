@@ -48,6 +48,16 @@ main { padding: 2rem 0 3rem; }
   color: inherit;
   box-shadow: 0 10px 30px rgba(70, 45, 15, 0.05);
 }
+.card-thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  margin: 0 0 1rem;
+  border-radius: 10px;
+  background: #efe9df;
+}
 .card h2 { margin: 0 0 0.5rem; font-size: 1.35rem; }
 .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 0.7rem; }
 .article h1 { font-size: clamp(1.7rem, 3.5vw, 2.3rem); line-height: 1.25; }
