@@ -214,24 +214,41 @@ function fill(template: string, vars: Record<string, string>): string {
  * GetYourGuide destination page for each region that has bookable activities there.
  * `path` is the destination part of the URL, `label` is what the reader sees.
  *
- * Checked on 2026-12-12: every path below is a live destination page listing activities.
- * A place that is not here (Mokpo, Jinju, Daejeon, Yeongju, Namhae and the county-sized
- * places that hub on them) has nothing to book on GetYourGuide, and GetYourGuide answers
- * an unmatched search with tours from other countries, so those regions get no
- * GetYourGuide link at all. County-sized day trips point at the hub city their hotel
- * search already uses (Boseong -> Suncheon-si, Mungyeong -> Andong).
+ * Checked on 2026-12-12; the nine regions added below were checked again on 2026-12-22.
+ * Every path here is a live destination page listing bookable activities. A county-sized
+ * day trip points at the hub city its hotel search already uses (Boseong -> Suncheon-si,
+ * Mungyeong -> Andong, Haenam/Jindo -> Gwangju). GetYourGuide answers an unmatched search
+ * with tours from other countries (a search for Yeongju returns London and Kyoto), so a
+ * region without a destination page or a hub must stay out of this map.
+ *
+ * 2026-12-22 additions (13 posts that had no GetYourGuide link):
+ *   Jinju    -> jinju-si-l156768  live destination, 4 activities (e.g. Namgang Yudeung ticket)
+ *   Namhae   -> jinju-si-l156768  county hub of Jinju (already stayCity: Jinju)
+ *   Changwon -> jinhae-l188112    same destination as Changwon-Jinhae, 5 activities
+ *   Daejeon  -> daejeon-l150338   live destination with 1 activity; also links the
+ *                                 Gongju & Buyeo Baekje tour that stops in Daejeon
+ *   Haenam / Jindo / Mokpo -> gwangju-l150339
+ *                                 Mokpo-si (l157428) exists but shows "No results found";
+ *                                 Gwangju's private car charter lists Mokpo, Haenam and
+ *                                 Jindo itineraries, and Gwangju is already the hub for
+ *                                 Damyang/Gochang/Gokseong/Hampyeong
+ *   Yeongju  -> andong-l90678     Andong is the hub for Bonghwa, Mungyeong and Cheongsong
+ *   Geochang -> jinju-si-l156768  no Geochang page; nearest destination (~52 km, same province)
  */
 export const GYG_BY_REGION: Record<string, { path: string; label: string }> = {
   Andong: { path: 'andong-l90678', label: 'Andong' },
   Bonghwa: { path: 'andong-l90678', label: 'Andong' },
   Boseong: { path: 'suncheon-si-l156248', label: 'Suncheon' },
   Busan: { path: 'busan-l32281', label: 'Busan' },
+  Changwon: { path: 'jinhae-l188112', label: 'Jinhae' },
   'Changwon-Jinhae': { path: 'jinhae-l188112', label: 'Jinhae' },
   Changnyeong: { path: 'daegu-l136583', label: 'Daegu' },
   Cheongsong: { path: 'andong-l90678', label: 'Andong' },
   Chilgok: { path: 'daegu-l136583', label: 'Daegu' },
   Daegu: { path: 'daegu-l136583', label: 'Daegu' },
+  Daejeon: { path: 'daejeon-l150338', label: 'Daejeon' },
   Damyang: { path: 'gwangju-l150339', label: 'Gwangju' },
+  Geochang: { path: 'jinju-si-l156768', label: 'Jinju' },
   Geoje: { path: 'geoje-si-l151190', label: 'Geoje' },
   Gimhae: { path: 'busan-l32281', label: 'Busan' },
   Gochang: { path: 'gwangju-l150339', label: 'Gwangju' },
@@ -242,18 +259,24 @@ export const GYG_BY_REGION: Record<string, { path: string; label: string }> = {
   Gwangju: { path: 'gwangju-l150339', label: 'Gwangju' },
   Gyeongju: { path: 'gyeongju-l90389', label: 'Gyeongju' },
   Hadong: { path: 'hadong-l217556', label: 'Hadong' },
+  Haenam: { path: 'gwangju-l150339', label: 'Gwangju' },
   Hampyeong: { path: 'gwangju-l150339', label: 'Gwangju' },
   Imsil: { path: 'jeonju-l32323', label: 'Jeonju' },
   Jeongeup: { path: 'jeonju-l32323', label: 'Jeonju' },
   Jeonju: { path: 'jeonju-l32323', label: 'Jeonju' },
+  Jindo: { path: 'gwangju-l150339', label: 'Gwangju' },
+  Jinju: { path: 'jinju-si-l156768', label: 'Jinju' },
   Miryang: { path: 'daegu-l136583', label: 'Daegu' },
+  Mokpo: { path: 'gwangju-l150339', label: 'Gwangju' },
   Mungyeong: { path: 'andong-l90678', label: 'Andong' },
+  Namhae: { path: 'jinju-si-l156768', label: 'Jinju' },
   Namwon: { path: 'jeonju-l32323', label: 'Jeonju' },
   Pohang: { path: 'pohang-si-l152243', label: 'Pohang' },
   Suncheon: { path: 'suncheon-si-l156248', label: 'Suncheon' },
   Tongyeong: { path: 'tongyeong-l91325', label: 'Tongyeong' },
   Ulsan: { path: 'ulsan-l150340', label: 'Ulsan' },
   Yangsan: { path: 'busan-l32281', label: 'Busan' },
+  Yeongju: { path: 'andong-l90678', label: 'Andong' },
   Yeosu: { path: 'yeosu-l90801', label: 'Yeosu' },
 };
 
