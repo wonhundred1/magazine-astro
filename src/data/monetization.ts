@@ -149,10 +149,10 @@ export interface AffiliateOffer {
 
 /** Region -> where to sleep and what to search for. Edit here, not in the pages. */
 interface RegionPlan {
-  /** City used for the hotel search. Day trips point at their hub city. */
-  stayCity: string;
-  /** Search term for tours and tickets. */
-  tourQuery: string;
+  /** City used for the hotel search. Day trips point at their hub city. Optional: leave out a city with no Stay22 hotel link yet. */
+  stayCity?: string;
+  /** Search term for tours and tickets. Optional: leave out when only a hotel link is wired. */
+  tourQuery?: string;
 }
 
 export const REGION_PLANS: Record<string, RegionPlan> = {
@@ -198,6 +198,10 @@ export const REGION_PLANS: Record<string, RegionPlan> = {
   Yangsan: { stayCity: 'Busan', tourQuery: 'Tongdosa' },
   Yeongju: { stayCity: 'Yeongju', tourQuery: 'Museom Village' },
   Yeosu: { stayCity: 'Yeosu', tourQuery: 'Yeosu' },
+  // Beyond the Hub (Japan), 2026-12-28: the Stay22 template is hard-wired to South Korea and
+  // there is no Stay22 map or GetYourGuide destination for Japan yet, so only the verified
+  // Klook search link is wired. The tour search points at the hub city, Fukuoka.
+  'Hita, Oita, Japan': { tourQuery: 'Fukuoka' },
 };
 
 function fill(template: string, vars: Record<string, string>): string {
@@ -287,7 +291,9 @@ export function offersForRegion(region: string): AffiliateOffer[] {
   const vars = { ...affiliateVars };
   const offers: AffiliateOffer[] = [];
 
-  const stayUrl = fill(affiliateTemplates.stay, { ...vars, query: plan.stayCity });
+  const stayUrl = plan.stayCity
+    ? fill(affiliateTemplates.stay, { ...vars, query: plan.stayCity })
+    : '';
   if (stayUrl) {
     offers.push({
       label: `Hotels in ${plan.stayCity}`,
@@ -296,7 +302,9 @@ export function offersForRegion(region: string): AffiliateOffer[] {
     });
   }
 
-  const tourUrl = fill(affiliateTemplates.tour, { ...vars, query: plan.tourQuery });
+  const tourUrl = plan.tourQuery
+    ? fill(affiliateTemplates.tour, { ...vars, query: plan.tourQuery })
+    : '';
   if (tourUrl) {
     offers.push({
       label: `Tours & tickets — ${plan.tourQuery}`,
